@@ -1,77 +1,77 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "stories": [
     {
-      "id": 1,
-      "headline": "RBI Issues Draft Amendment Directions on Suspected Money Mule Accounts",
-      "summary": "The Reserve Bank issued draft Know Your Customer Amendment Directions on September 11, 2026, to gather stakeholder feedback. These proposed directions include a Standard Operating Procedure establishing a uniform and time-bound process.",
+      "id": 72,
+      "headline": "Irdai Chairman Stresses Insurance Sector Expansion Linked to GDP",
+      "summary": "Expanding at a rate of 1.5 to 2 times GDP growth is necessary for the insurance sector, according to Irdai chairman Ajay Seth. Achieving transformative growth through wider coverage, faster claims settlement, greater transparency, and lower distribution costs is the objective of the regulator, he noted.",
       "category": "Regulatory",
-      "why_it_matters": "When a regulator proposes a new Standard Operating Procedure for account monitoring, banks must update their compliance and risk management systems to prevent cyber-enabled financial frauds effectively.",
+      "why_it_matters": "When regulators set ambitious growth targets linked to GDP, insurers may need to rethink their underwriting and distribution strategies to capture emerging market opportunities effectively.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/insurance/insurance-must-expand-at-1-5-2x-gdp-growth-rate-irdai-chairman-ajay-seth-126112701321_1.html"
+    },
+    {
+      "id": 71,
+      "headline": "Life Insurers Seek Phased Rollout of Proposed Distribution Reforms",
+      "summary": "To balance ongoing industry growth with cost cuts, life insurers are advocating for a gradual implementation of proposed distribution reforms by Irdai. This phased rollout was highlighted by industry experts as a key priority.",
+      "category": "Life",
+      "why_it_matters": "A phased approach to distribution rules can give life insurers more time to adjust commission structures and manage acquisition costs without hurting overall business volumes.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/insurance/life-insurers-seek-balance-between-agency-and-bancassurance-experts-126112900596_1.html"
+    },
+    {
+      "id": 70,
+      "headline": "Climate and Cyber Risks Prompt General Insurance Industry Rethink",
+      "summary": "Emerging threats such as cyber and climate risks were emphasized in discussions, alongside strong backing from General Insurance Panel leaders for Irdai's distribution reforms. Better cyber risk protection, stronger reinsurance capacity, and lower costs were also demanded by the insurance leaders.",
+      "category": "General",
+      "why_it_matters": "Enhanced focus on cyber risk protection and reinsurance capacity can help general insurers manage catastrophic losses and improve their overall loss ratios.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/insurance/climate-cyber-risks-prompt-insurance-rethink-general-insurance-panel-126112900664_1.html"
+    },
+    {
+      "id": 22,
+      "headline": "Health Insurance Premiums for ₹10 Lakh Cover Compared Across Insurers",
+      "summary": "Costs and benefits across seven major insurers, including Star Health, ICICI Lombard, Tata AIG, and Niva Bupa, are compared using available data. A ₹10 lakh cover requires health insurance premiums ranging between ₹7,182 and ₹14,290.",
+      "category": "Health",
+      "why_it_matters": "Wide premium variations for identical coverage can intensify pricing competition, forcing health insurers to balance underwriting margins with customer acquisition.",
+      "source": "Mint Money",
+      "link": "https://www.livemint.com/money/health-insurance-premiums-what-icici-lombard-tata-aig-star-health-niva-bupa-charge-for-10-lakh-cover-11795975816912.html"
+    },
+    {
+      "id": 1,
+      "headline": "RBI Issues Amendment Directions on Suspected Money Mule Accounts",
+      "summary": "Stakeholder feedback was sought on September 11, 2026, when the draft Reserve Bank of India (Know Your Customer) Amendment Directions, 2026 were issued by the Reserve Bank. Preventing cyber-enabled financial frauds through a uniform, time-bound procedure was proposed in the draft via a Standard Operating Procedure.",
+      "category": "Banking",
+      "why_it_matters": "When final KYC amendment directions take effect, banks and financial institutions must update their standard operating procedures to detect and freeze suspected money mule accounts promptly.",
       "source": "RBI Press Releases",
       "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062"
     },
     {
-      "id": 68,
-      "headline": "Digit Insurance Settles Over 6 Lakh Claims in H1 FY27",
-      "summary": "Digit Insurance settled more than six lakh claims during the first half of the financial year 2027. The company also recorded an average health cashless approval time of 25 minutes during this period.",
+      "id": 84,
+      "headline": "Weather-Based Insurance Pays Davanagere Farmers Record ₹88.5 Crore",
+      "summary": "Weather-based crop insurance has paid a record ₹88.5 crore to farmers in Davanagere. The payout provides significant financial relief to agricultural policyholders facing adverse weather conditions.",
       "category": "General",
-      "why_it_matters": "Faster cashless approvals and higher claim settlement volumes can improve customer trust, lower loss ratios, and strengthen competitive positioning across the general insurance industry.",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZXBVY1FrRjV5a1NIa21OMHhxQjNaV2M4TU96OVo2LVpIeEpjOUZYQ1JyZk1CSjg0N1NEc0pkRjdQOUlDdlpLTkl5NFdPTkJPT2txbm5xVkxrT1VZUU5fTkV0SEc2QjIxNWhfWkNHY1o4cHlSTDFBTks2NHkyRXR5aE0xMnozVHpRUXF0MGw2aTN5YVc4Q1ZDNHNqdFg4cVBsVXQ1ZjUtUG4wcDlqLXhpbVNPRlFJZEZ1SVV3dTFEUUljc2VET0NzaHdTbFFOejN3OFVvWUF1Q0oxOFV1cThYQ2s4bVJNY0RXWldZRk1BaDRsUjZTYlNncFRMNEFDd9IBgwJBVV95cUxOT3k3WXZYMERxTjJZZFdCSVE2SnhDYVRWVG00djNxVWZZWllwYmdSd0RIRDFidWtyakhvTmVBWGU3Rk5HRnJHSU5BSGYzVThhbTRGYm1mS2lvSzZRa21XY1dRRWV0YWstS0d1SjRodVhJQ00tUVY2UlJGLWxuTDhxdDZPTWZWOEhzMkdBTExwODBvMkFrZ21KNjFIUFg2M2V4VVV4WFk4V2NQVDVnRm9COHB0OVl2T2hhTTBCYXVxc0FVZnd1dEdSbmg3T2Z6VnpqdTZVM25YQjdqT2NTMkhfaFJ5X2pZeUQxcEY0c295Uld3SG5GYjhVVTdzb0J5T3FreWI0?oc=5"
+      "why_it_matters": "Large weather-based crop insurance payouts can temporarily strain agricultural insurers' loss ratios and highlight the critical importance of robust reinsurance arrangements.",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMW1ud0RGWngzSEtubUtwa0tCeUR2YmRGUzRFSlFqNDBfN281V0JKMW1DZXdyeG5raFpINlNueW9UanNEekFQNTIyWFV0eFVEQ1pTZWFIbGdwaW9LbzMwMk54Q3FLTWRUOXhFWTlMbFhURnJ1alFwYnlCczd1NGhBSnZyRnRaS0pmYndSUTlMNHB2S1BZaXgteUhhU3ZjaVpkRWZJcEN6TEZjOVRBLVE5V1RoNTlwaUFiZFBMaWhxODR5OUllRHBQSEQ1UVRGMThPZDNBSHlWd9IB3AFBVV95cUxNY2RfeTRkeEt5V0UyMklsV3BwTW56TTJSWVpRcWpjWDNGamY5T09wSFRpQnhNUDRoY3FfSlpZdVZROW5qZC1mUnJEdjlORFA3OE9LVEl3UzZha28yNy1GTFJnUDhPU2o2bHpOLTQtUUJXU0toNEtvQzZ3cFNtRHVFUVhJclZ4b1ByeW0tSGZBSTUxVU00R2dMRmw2RUE5dUZzcTNScWJLMWRvb0RKOGVQRXowSDdkQ3Z4aFdiSU1pa1otNzJRemV3ZFdaMXFmMElGYnJyMHRUMjd2UlNQ?oc=5"
     },
     {
-      "id": 31,
-      "headline": "Consumer Court Orders Full Claim Payment for Rejected Health Insurance",
-      "summary": "A Gurgaon consumer commission directed Oriental Insurance and its third-party administrator to pay Rs 1.02 lakh for a wrongfully rejected health claim. The insurer must pay the claim along with 9% interest, Rs 30,000 compensation, and Rs 11,000 in costs.",
-      "category": "Health",
-      "why_it_matters": "Strict consumer forum rulings on disputed documentation mean health insurers must tighten underwriting and claims processing standards to avoid costly legal penalties and reputational damage.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/health-insurer-rejects-man-s-1-lakh-claim-over-missing-papers-gurgaon-consumer-court-orders-full-payment-with-interest-11795874970947.html"
-    },
-    {
-      "id": 54,
-      "headline": "Nivara Announces Rs 2,500-Crore Investment in Healthcare Innovation",
-      "summary": "The Bajaj family's Nivara plans to deploy Rs 2,500 crore into healthcare innovation to build a coordinated network. This network will concentrate on prevention, early diagnosis, and long-term care instead of conventional hospital models.",
-      "category": "Health",
-      "why_it_matters": "Major private capital investments in preventive healthcare networks can alter medical inflation trends and shape future underwriting practices for health insurance providers.",
-      "source": "Mint Companies",
-      "link": "https://www.livemint.com/companies/news/looking-for-hospitals-near-me-wait-medical-services-will-come-to-you-bajajs-2-500-cr-bet-in-healthcare-innovation-11795853045677.html"
-    },
-    {
-      "id": 41,
-      "headline": "RBI Steps Up Gold Loan Scrutiny Amid Falling Bullion Prices",
-      "summary": "The Reserve Bank of India increased surveillance of the Rs 23 lakh crore gold loan market due to declining bullion prices. Falling asset values have strained collateral coverage and elevated repayment stress at lenders like IIFL Finance and Bajaj Finance.",
-      "category": "Banking",
-      "why_it_matters": "Heightened regulatory monitoring of gold-backed portfolios forces banks and NBFCs to re-evaluate loan-to-value limits and manage credit risk proactively during market downturns.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/personal-finance/gold-loan-stress-rises-as-prices-fall-rbi-steps-up-monitoring-of-banks-and-nbfcs-amid-collateral-risks-11795865178399.html"
-    },
-    {
-      "id": 14,
-      "headline": "Procol Expands AI-Led Procurement Automation Across BFSI Sector",
-      "summary": "Procol is deploying its multi-agent artificial intelligence procurement automation workflows across the BFSI sector. Prominent entities such as KFintech and CRISIL adopted this platform and achieved operational cost reductions of up to 10 percent.",
-      "category": "Fintech",
-      "why_it_matters": "AI-driven supply chain and procurement tools can help financial institutions optimize operational expenses and lower overhead costs through automated workflow management.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/procol-expands-ai-led-procurement-automation-across-indias-bfsi-sector/136240341"
-    },
-    {
-      "id": 22,
-      "headline": "Rajasthan High Court Directs Processing of Old Pension Scheme Request",
-      "summary": "Officials were directed by the Rajasthan High Court to process a widow's request because she applied on time. Penalising her for the state's failure to provide a Contributory Provident Fund account number is unfair.",
-      "category": "Life",
-      "why_it_matters": "Judicial directives regarding pension scheme transitions require state authorities and administrative bodies to adhere strictly to procedural timelines for employee benefits.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/cannot-be-made-to-suffer-rajasthan-hc-backs-widows-switch-from-cpf-to-opf-cites-states-lapse-what-did-it-say-11795885575658.html"
-    },
-    {
-      "id": 34,
-      "headline": "EPFO Announces Amnesty Scheme 2026 for Regularising PF Trusts",
-      "summary": "Before December 28, businesses can take advantage of an amnesty initiative by the Employees' Provident Fund Organisation. Eligible employers receive a one-time chance to review provident fund records and regularise past exemption status.",
+      "id": 81,
+      "headline": "IRDAI’s Bitter Pill For Insurtechs",
+      "summary": "Inc42 reported on IRDAI's recent regulatory steps affecting insurtech firms. The developments outline potential compliance challenges for technology-driven insurance intermediaries.",
       "category": "Regulatory",
-      "why_it_matters": "Amnesty windows provide employers with a critical compliance opportunity to clear historical provident fund discrepancies before statutory deadlines take effect.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/personal-finance/epfo-amnesty-scheme-2026-how-employers-can-regularise-pf-trusts-before-december-28-11795870585151.html"
+      "why_it_matters": "Stricter regulatory oversight can alter the business models of insurtechs, forcing them to increase compliance spending and reevaluate their partnership strategies with traditional insurers.",
+      "source": "Inc42",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1c0xsUy1EOTNERFFqeHJmOFJOa3hZcE0zU0ZsVjdTQ2VyaTRySzdnaVBCT0hEN0xGMUI5cmNzSUdZU2dCUEhnXzFMY2FsbWhDNEQwWFo0V2RDbzg2b1JoXzhKemtranJscHVUZGJ3?oc=5"
+    },
+    {
+      "id": 76,
+      "headline": "Motor TP Premium Hike Unlikely This Fiscal Despite Insurers' Demand",
+      "summary": "Despite mounting pressure from non-life insurers seeking higher third-party motor insurance premiums, an increase is unlikely to be approved by the government this fiscal year. Approaching assembly elections in states like Punjab and Uttar Pradesh make avoiding the risk of upsetting vehicle owners and transport operators a priority.",
+      "category": "General",
+      "why_it_matters": "Delaying third-party premium revisions can keep motor portfolio loss ratios elevated, squeezing underwriting profitability for general insurance companies throughout the fiscal year.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86540"
     }
   ]
 }
