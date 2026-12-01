@@ -1,77 +1,77 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "stories": [
     {
-      "id": 72,
-      "headline": "Irdai Chairman Stresses Insurance Sector Expansion Linked to GDP",
-      "summary": "Expanding at a rate of 1.5 to 2 times GDP growth is necessary for the insurance sector, according to Irdai chairman Ajay Seth. Achieving transformative growth through wider coverage, faster claims settlement, greater transparency, and lower distribution costs is the objective of the regulator, he noted.",
+      "id": 97,
+      "headline": "IRDAI distribution reforms and commission norms",
+      "summary": "An Emkay Report states that third-party motor insurance commissions may face near-elimination while own-damage commissions move lower. The regulator continues emphasizing the prevention of dark patterns as it shapes final regulations.",
       "category": "Regulatory",
-      "why_it_matters": "When regulators set ambitious growth targets linked to GDP, insurers may need to rethink their underwriting and distribution strategies to capture emerging market opportunities effectively.",
-      "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/insurance/insurance-must-expand-at-1-5-2x-gdp-growth-rate-irdai-chairman-ajay-seth-126112701321_1.html"
-    },
-    {
-      "id": 71,
-      "headline": "Life Insurers Seek Phased Rollout of Proposed Distribution Reforms",
-      "summary": "To balance ongoing industry growth with cost cuts, life insurers are advocating for a gradual implementation of proposed distribution reforms by Irdai. This phased rollout was highlighted by industry experts as a key priority.",
-      "category": "Life",
-      "why_it_matters": "A phased approach to distribution rules can give life insurers more time to adjust commission structures and manage acquisition costs without hurting overall business volumes.",
-      "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/insurance/life-insurers-seek-balance-between-agency-and-bancassurance-experts-126112900596_1.html"
-    },
-    {
-      "id": 70,
-      "headline": "Climate and Cyber Risks Prompt General Insurance Industry Rethink",
-      "summary": "Emerging threats such as cyber and climate risks were emphasized in discussions, alongside strong backing from General Insurance Panel leaders for Irdai's distribution reforms. Better cyber risk protection, stronger reinsurance capacity, and lower costs were also demanded by the insurance leaders.",
-      "category": "General",
-      "why_it_matters": "Enhanced focus on cyber risk protection and reinsurance capacity can help general insurers manage catastrophic losses and improve their overall loss ratios.",
-      "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/insurance/climate-cyber-risks-prompt-insurance-rethink-general-insurance-panel-126112900664_1.html"
-    },
-    {
-      "id": 22,
-      "headline": "Health Insurance Premiums for ₹10 Lakh Cover Compared Across Insurers",
-      "summary": "Costs and benefits across seven major insurers, including Star Health, ICICI Lombard, Tata AIG, and Niva Bupa, are compared using available data. A ₹10 lakh cover requires health insurance premiums ranging between ₹7,182 and ₹14,290.",
-      "category": "Health",
-      "why_it_matters": "Wide premium variations for identical coverage can intensify pricing competition, forcing health insurers to balance underwriting margins with customer acquisition.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/health-insurance-premiums-what-icici-lombard-tata-aig-star-health-niva-bupa-charge-for-10-lakh-cover-11795975816912.html"
-    },
-    {
-      "id": 1,
-      "headline": "RBI Issues Amendment Directions on Suspected Money Mule Accounts",
-      "summary": "Stakeholder feedback was sought on September 11, 2026, when the draft Reserve Bank of India (Know Your Customer) Amendment Directions, 2026 were issued by the Reserve Bank. Preventing cyber-enabled financial frauds through a uniform, time-bound procedure was proposed in the draft via a Standard Operating Procedure.",
-      "category": "Banking",
-      "why_it_matters": "When final KYC amendment directions take effect, banks and financial institutions must update their standard operating procedures to detect and freeze suspected money mule accounts promptly.",
-      "source": "RBI Press Releases",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062"
-    },
-    {
-      "id": 84,
-      "headline": "Weather-Based Insurance Pays Davanagere Farmers Record ₹88.5 Crore",
-      "summary": "Weather-based crop insurance has paid a record ₹88.5 crore to farmers in Davanagere. The payout provides significant financial relief to agricultural policyholders facing adverse weather conditions.",
-      "category": "General",
-      "why_it_matters": "Large weather-based crop insurance payouts can temporarily strain agricultural insurers' loss ratios and highlight the critical importance of robust reinsurance arrangements.",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMW1ud0RGWngzSEtubUtwa0tCeUR2YmRGUzRFSlFqNDBfN281V0JKMW1DZXdyeG5raFpINlNueW9UanNEekFQNTIyWFV0eFVEQ1pTZWFIbGdwaW9LbzMwMk54Q3FLTWRUOXhFWTlMbFhURnJ1alFwYnlCczd1NGhBSnZyRnRaS0pmYndSUTlMNHB2S1BZaXgteUhhU3ZjaVpkRWZJcEN6TEZjOVRBLVE5V1RoNTlwaUFiZFBMaWhxODR5OUllRHBQSEQ1UVRGMThPZDNBSHlWd9IB3AFBVV95cUxNY2RfeTRkeEt5V0UyMklsV3BwTW56TTJSWVpRcWpjWDNGamY5T09wSFRpQnhNUDRoY3FfSlpZdVZROW5qZC1mUnJEdjlORFA3OE9LVEl3UzZha28yNy1GTFJnUDhPU2o2bHpOLTQtUUJXU0toNEtvQzZ3cFNtRHVFUVhJclZ4b1ByeW0tSGZBSTUxVU00R2dMRmw2RUE5dUZzcTNScWJLMWRvb0RKOGVQRXowSDdkQ3Z4aFdiSU1pa1otNzJRemV3ZFdaMXFmMElGYnJyMHRUMjd2UlNQ?oc=5"
-    },
-    {
-      "id": 81,
-      "headline": "IRDAI’s Bitter Pill For Insurtechs",
-      "summary": "Inc42 reported on IRDAI's recent regulatory steps affecting insurtech firms. The developments outline potential compliance challenges for technology-driven insurance intermediaries.",
-      "category": "Regulatory",
-      "why_it_matters": "Stricter regulatory oversight can alter the business models of insurtechs, forcing them to increase compliance spending and reevaluate their partnership strategies with traditional insurers.",
-      "source": "Inc42",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1c0xsUy1EOTNERFFqeHJmOFJOa3hZcE0zU0ZsVjdTQ2VyaTRySzdnaVBCT0hEN0xGMUI5cmNzSUdZU2dCUEhnXzFMY2FsbWhDNEQwWFo0V2RDbzg2b1JoXzhKemtranJscHVUZGJ3?oc=5"
-    },
-    {
-      "id": 76,
-      "headline": "Motor TP Premium Hike Unlikely This Fiscal Despite Insurers' Demand",
-      "summary": "Despite mounting pressure from non-life insurers seeking higher third-party motor insurance premiums, an increase is unlikely to be approved by the government this fiscal year. Approaching assembly elections in states like Punjab and Uttar Pradesh make avoiding the risk of upsetting vehicle owners and transport operators a priority.",
-      "category": "General",
-      "why_it_matters": "Delaying third-party premium revisions can keep motor portfolio loss ratios elevated, squeezing underwriting profitability for general insurance companies throughout the fiscal year.",
+      "why_it_matters": "When commission rules change, insurers must adjust their distribution strategies and acquisition costs to maintain profitability under the new regulatory framework.",
       "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86540"
+      "link": "https://asiainsurancepost.com/archives/86543"
+    },
+    {
+      "id": 90,
+      "headline": "Pakistan insurance gap and India mass schemes",
+      "summary": "A report published by Dawn cited India's PMJJBY and PMSBY as successful mass insurance examples. Pakistan insurance premiums account for 0.7 percent of GDP, ranking among the lowest in the region.",
+      "category": "General",
+      "why_it_matters": "Studying successful mass insurance models can help policymakers and insurers design affordable schemes to bridge coverage gaps in developing markets.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86569"
+    },
+    {
+      "id": 104,
+      "headline": "Aon Q3 2026 report on commercial insurance pricing",
+      "summary": "The Aon Q3 2026 Report shows that commercial insurance pricing in India fell 1 percent to 10 percent amid rising competition. Insurers face shifting underwriting conditions as market rivalry intensifies across commercial lines.",
+      "category": "General",
+      "why_it_matters": "Falling commercial insurance prices can put pressure on profit margins and alter the loss ratio for underwriters operating in competitive segments.",
+      "source": "Telugu Times",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZmVDa0hxb205SFBQbUg0bDZ1NHVScjJGcXFkOTJSVzNBOEk2cmZQMjdvV0pVbXlxdGFya1Q1VFJ6dDhFcDNybi1vb2pEcno4b1FpM0d3QlhBaEFLOGtKMEw0SFo1UmEwWk5jVTNNMGViZy14NDhHbmFSMFJSUzdFQlE4akhacnZlRk91ZllVc1d3VFhIbWdTTS12cG1ubGgzd1hTNU1LVDdidmJ6STNKNkt2b1pGM2ViSVdtazFmOHRpWHVLMlFDSDNMMjNwRFFwSHFrY0pDWHdRaUNaTFRJS1l3?oc=5"
+    },
+    {
+      "id": 100,
+      "headline": "SBI Life grievance resolution camp in Ahmedabad",
+      "summary": "SBI Life hosted a Grievance Resolution Camp in Ahmedabad where 593 claims worth over INR 11 Crore were settled on the spot. Policyholders received immediate claim resolution during the outreach event.",
+      "category": "Life",
+      "why_it_matters": "Quick claims settlement can improve customer trust and reduce overall grievance redressal costs for life insurance companies.",
+      "source": "https://www.indiagazette.com/",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSDFhdEs3UEFYclVqa0JweDhuYTlreHNieWkxemZma0VTSnlzZXdIYWlSSDZ4RW5wd2FMNzBodHR4enFURHI3WGxfQ216cTlyMEtpbTVhbDdhZmVWb3ZRQjRnekVuSnVSUVVKVkNQSmptVExCX0Fvc3ZnSXVFUGpQVExvbXVpbVp2YTlrempxaDY4emZlMnJCb0ttdFlhbEpIN1psNWpSOHJXYTJPendQd3dQMXBvenl0MWxCWTBLdGNaT1hpaWViaG5RS1I0MXUtT2lFWHZ6N2FUU3dnWUl0YnFGYWtMcWs?oc=5"
+    },
+    {
+      "id": 11,
+      "headline": "MD post at LIC opened to private sector candidates",
+      "summary": "Applications for the post of Managing Director of Life Insurance Corporation of India were recently invited by the Financial Services Institutions Bureau. Private sector candidates are also eligible for this position now.",
+      "category": "Life",
+      "why_it_matters": "Opening public sector leadership roles to private candidates can change talent acquisition norms and strategic management styles in state-owned insurers.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/md-post-at-lic-thrown-open-to-private-sector-candidates-too/136311921"
+    },
+    {
+      "id": 43,
+      "headline": "Tamil Nadu health insurance scheme for seniors",
+      "summary": "Starting December 1, a health insurance scheme for residents aged 70 and above will be launched by Tamil Nadu. Around 38 lakh senior citizens are expected to benefit from this initiative, which offers cashless treatment at 2,168 empanelled hospitals.",
+      "category": "Health",
+      "why_it_matters": "Large state-backed health schemes can significantly expand hospital empanelment networks and alter claims utilization patterns for healthcare providers.",
+      "source": "Mint Money",
+      "link": "https://www.livemint.com/money/tamil-nadu-to-launch-health-insurance-scheme-for-all-residents-aged-70-and-above-from-december-1-check-benefits-11796040445706.html"
+    },
+    {
+      "id": 26,
+      "headline": "RBI sets criteria for new urban co-operative bank licences",
+      "summary": "On-tap banking licences can now be applied for by credit co-operative societies following a finalised framework for licensing new urban co-operative banks by the Reserve Bank of India. Applicants must maintain a minimum deposit base of Rs 10,000 crore and a net worth of at least Rs 300 crore.",
+      "category": "Regulatory",
+      "why_it_matters": "Stricter capital and deposit thresholds can ensure that only financially resilient cooperative societies transition into scheduled banking entities.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-sets-rs-10000-crore-deposit-rs-300-crore-net-worth-criteria-for-new-ucb-licences/136296332"
+    },
+    {
+      "id": 18,
+      "headline": "Banks raise lending rates ahead of RBI policy decision",
+      "summary": "Data from the RBI indicates that October saw the weighted average lending rate on outstanding rupee loans increase to 9.06 percent from 8.96 percent in September. Furthermore, the median one-year MCLR climbed from 8.55 percent in October to 8.70 percent in November.",
+      "category": "Banking",
+      "why_it_matters": "Higher lending rates can impact borrowing demand and alter the net interest margin for scheduled commercial banks across credit portfolios.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/banks-raise-lending-rates-ahead-of-rbis-december-policy-decision/136311248"
     }
   ]
 }
