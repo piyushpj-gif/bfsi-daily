@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "stories": [
     {
       "id": 101,
-      "headline": "IndiGo Aviation Insurance Premium Rises 10% to Over $17 Million",
-      "summary": "New India Assurance serves as the lead insurer for IndiGo while international reinsurers including GIC Re handle the policy's reinsurance. IndiGo's aviation insurance renewal cost has increased by about 10% to exceed $17 million.",
-      "category": "General",
-      "why_it_matters": "When aviation insurance premiums rise, airline operating costs could increase, affecting underwriting margins for participating insurers and reinsurers in the global market.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86596"
-    },
-    {
-      "id": 104,
-      "headline": "Swiss Re and a.s.r. Complete EUR 6 Billion Longevity Reinsurance Deal",
-      "summary": "To help pension providers meet future commitments, a new transaction covers EUR 6 billion of pensions liabilities. In exchange for an agreed premium, Swiss Re assumes the financial risk associated with retirees living longer than expected.",
-      "category": "General",
-      "why_it_matters": "Longevity reinsurance transactions can help pension providers manage long-term liabilities, while expanding risk transfer opportunities for major global reinsurers.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86581"
-    },
-    {
-      "id": 106,
-      "headline": "World Bank Group Taps 33 Reinsurers for $7 Billion Capacity",
-      "summary": "A new facility enables insurers to supply $7 billion in credit insurance capacity while sharing credit risk on eligible IFC loans. At least $10.8 billion in new lending is unlocked for the International Finance Corporation balance sheet through this capacity.",
-      "category": "General",
-      "why_it_matters": "Risk-sharing facilities can help global insurers diversify portfolios while enabling multilateral institutions to expand lending capacity in emerging markets.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86579"
-    },
-    {
-      "id": 108,
-      "headline": "Aon Launches Asia Data Centre Facility With $1 Billion Capacity",
-      "summary": "Up to $1 billion of pre-agreed insurance capacity is provided by a regional data centre facility launched by Aon in Asia. Solutions reflecting the insurance capacity, regulatory and placement requirements of each market are featured in the facility.",
-      "category": "General",
-      "why_it_matters": "Dedicated data centre insurance capacity can help digital infrastructure projects manage complex interconnected risks across different regional regulatory frameworks.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86572"
-    },
-    {
-      "id": 30,
-      "headline": "Tamil Nadu Launches Free Health Insurance Scheme for Seniors",
-      "summary": "Free medical treatment is provided to senior citizens aged 70 years and above across the state through a health insurance scheme launched by Tamil Nadu Chief Minister C. Joseph Vijay. Strengthening healthcare coverage for elderly residents is the goal of this initiative.",
-      "category": "Health",
-      "why_it_matters": "State-backed health insurance initiatives for seniors could increase healthcare utilization rates and expand business volumes for participating panel hospitals and insurers.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/cm-vijay-launches-free-health-insurance-scheme-for-senior-citizens-aged-70-and-above/136331379"
-    },
-    {
-      "id": 14,
-      "headline": "RBI Plans Digital E-Cheques Working Electronically From Start",
-      "summary": "Customers will no longer need to visit bank branches because traditional cheque characteristics are preserved by the proposed system. Lower cheque-clearing costs and improved fraud prevention are anticipated outcomes stated by the central bank for electronic cheques.",
+      "headline": "India’s insurance regulator forms expert committee for distribution reforms",
+      "summary": "India’s insurance regulator has formed an expert committee to review distribution reforms. This action follows the receipt of 2.18 lakh responses from stakeholders.",
       "category": "Regulatory",
-      "why_it_matters": "Introducing digital e-cheques could reduce processing overheads for banks while changing payment settlement timelines and fraud risk management practices.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-plans-digital-e-cheques-that-work-electronically-from-the-start-allowing-beneficiaries-to-claim-funds-within-a-specified-time-window-and-retaining-the-essential-features-of-conventional-cheques/136355756"
+      "why_it_matters": "When a regulator evaluates distribution models through expert committees, insurers and intermediaries must prepare for compliance changes that can alter commission structures and sales practices.",
+      "source": "MediaNama",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeHhzRU9ibHh2V3FoYnNwQUdKREVzZDk5REw5S1dDRXlwM05mX3RoWWs2YnhFVzBPRk1iUk9vX3FNeFBJYlhTbXA3dGMyT0dUQlJTeEVSdHFvS2Y3cWVFUlVGV0lJcEZwbGlZQzZ3LUtzUjV6SEFQXzBHMVBfMHhIRUMxUGZKQQ?oc=5"
     },
     {
-      "id": 87,
-      "headline": "Account Aggregator Network Moves to Common Economic Model",
-      "summary": "Fee payments and distribution are streamlined across the consent-based financial data-sharing network by a new framework. Consolidated billing and a published pricing matrix are utilized for the transition starting from December 1.",
-      "category": "Banking",
-      "why_it_matters": "Standardized pricing models can improve revenue predictability for participating financial information providers and users within the account aggregator ecosystem.",
+      "id": 86,
+      "headline": "Mahindra Manulife plans Q1 FY28 launch focusing on protection",
+      "summary": "Operating as a 50:50 joint venture between Canada-based Manulife and the Mahindra Group, the insurer is preparing for its Q1 FY28 launch. Its strategy focuses on building a digital-first and protection-led business that targets semi-urban and rural markets.",
+      "category": "Life",
+      "why_it_matters": "Entering the life insurance market with a digital-first protection focus could increase competitive pressure on existing underwriters operating in non-metro segments.",
       "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/news/account-aggregator-network-moves-to-common-economic-model-from-dec-1-126120101163_1.html"
+      "link": "https://www.business-standard.com/companies/people/mahindra-manulife-eyes-q1-fy28-launch-with-focus-on-protection-products-126120201016_1.html"
     },
     {
-      "id": 33,
-      "headline": "PFRDA Announces Four National Pension System Changes From Dec 1",
-      "summary": "Effective from December 1, 2026, four key changes to the National Pension System were announced by the Pension Fund Regulatory and Development Authority. A previously shared circular from the regulatory body serves as the basis for these updates.",
-      "category": "Regulatory",
-      "why_it_matters": "Regulatory updates to pension systems require intermediaries to adjust operational workflows and compliance procedures to meet new subscription standards.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/personal-finance/nps-rules-revised-from-dec-1-know-about-new-scheme-names-revised-pop-charges-digital-account-exemptions-and-more-11796149217704.html"
+      "id": 92,
+      "headline": "Nexus invests over $10 million in Kiwi General Insurance",
+      "summary": "Backing for Bengaluru-based Kiwi General Insurance has come from insurance industry veteran Neelesh Garg alongside private equity firm WestBridge Capital. Meanwhile, upcoming market entries from Jio Allianz General Insurance and NxSure General Insurance are anticipated by the Indian general insurance industry.",
+      "category": "General",
+      "why_it_matters": "New capital injections and fresh market entrants can alter loss ratios and underwriting capacity across the competitive general insurance sector.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86634"
+    },
+    {
+      "id": 98,
+      "headline": "SBI General Insurance reports H1 FY27 profit before tax of Rs 812 crore",
+      "summary": "Sustained growth momentum was cited by Naveen Chandra Jha, MD & CEO, SBI General Insurance, as the driver of the company's performance. Financial resilience and underwriting discipline were maintained to build a sustainable business model during the period.",
+      "category": "General",
+      "why_it_matters": "Strong profitability in a major general insurance firm demonstrates that disciplined underwriting can support healthy margins despite evolving claims experience.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86608"
+    },
+    {
+      "id": 97,
+      "headline": "Aditya Birla Health Insurance partners with HyugaLife for nutrition",
+      "summary": "Aditya Birla Health Insurance and Aditya Birla Wellness have selected HyugaLife as their preferred nutrition marketplace partner for supplements and proteins. A curated catalogue of independently lab-tested proteins and supplements is now accessible to customers through this collaboration.",
+      "category": "Health",
+      "why_it_matters": "Integrating wellness ecosystems with health insurance offerings may help insurers encourage preventive care, potentially lowering long-term claims costs.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86612"
+    },
+    {
+      "id": 110,
+      "headline": "Online CV Insurance Adoption rises 46% year-on-year",
+      "summary": "Online adoption of commercial vehicle insurance has increased significantly. The segment recorded a 46% rise compared to the previous period.",
+      "category": "General",
+      "why_it_matters": "Growing digital adoption in commercial vehicle insurance could reduce acquisition costs and alter loss ratio profiles for general insurers.",
+      "source": "Motorindia",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGppek1INDVhZjY5ZDczWFNhQ2k4SmFLanFBMENIRXBrOWxhMGk0X3B6YU0tMFp5TDY3U2E0dFFGSTZyMWJEMExNbkFJdmFPdklSMFdGd1ViclFTbjYwTDNkVlpzVGtYREhIbjJrcUkyMVRIdGVWU2VNRmhaQlczTU1ZVjlnWjVzMlE4?oc=5"
+    },
+    {
+      "id": 25,
+      "headline": "RBI proposes NBFCs alert depositors 14 days before fixed deposit maturity",
+      "summary": "Public deposit acceptance and repayment norms for non-banking financial companies have been subjected to tighter proposals from the Reserve Bank of India. A revised framework for premature withdrawal interest and a mandatory 14-day advance notice to depositors prior to maturity are included in the changes.",
+      "category": "Banking",
+      "why_it_matters": "Stricter deposit maturity communication rules can increase compliance obligations for non-banking financial companies managing retail fixed income portfolios.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-proposes-nbfcs-alert-depositors-14-days-before-fixed-deposit-maturity/136382017"
+    },
+    {
+      "id": 84,
+      "headline": "HSBC India rolls out Apple Pay for Visa and Mastercard cards",
+      "summary": "Credit card customers of the UK-headquartered lender can now use Apple's digital payments service. Following Axis Bank's debut as the platform's inaugural Indian banking partner, this rollout has taken place.",
+      "category": "Fintech",
+      "why_it_matters": "Expanding digital wallet integration allows international banks to capture higher transaction volumes and enhance customer engagement in digital retail payments.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/news/hsbc-india-rolls-out-apple-pay-for-visa-and-mastercard-credit-card-users-126120201143_1.html"
     }
   ]
 }
