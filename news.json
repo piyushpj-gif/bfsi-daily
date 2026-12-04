@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "stories": [
     {
-      "id": 101,
-      "headline": "India’s insurance regulator forms expert committee for distribution reforms",
-      "summary": "India’s insurance regulator has formed an expert committee to review distribution reforms. This action follows the receipt of 2.18 lakh responses from stakeholders.",
-      "category": "Regulatory",
-      "why_it_matters": "When a regulator evaluates distribution models through expert committees, insurers and intermediaries must prepare for compliance changes that can alter commission structures and sales practices.",
-      "source": "MediaNama",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeHhzRU9ibHh2V3FoYnNwQUdKREVzZDk5REw5S1dDRXlwM05mX3RoWWs2YnhFVzBPRk1iUk9vX3FNeFBJYlhTbXA3dGMyT0dUQlJTeEVSdHFvS2Y3cWVFUlVGV0lJcEZwbGlZQzZ3LUtzUjV6SEFQXzBHMVBfMHhIRUMxUGZKQQ?oc=5"
-    },
-    {
-      "id": 86,
-      "headline": "Mahindra Manulife plans Q1 FY28 launch focusing on protection",
-      "summary": "Operating as a 50:50 joint venture between Canada-based Manulife and the Mahindra Group, the insurer is preparing for its Q1 FY28 launch. Its strategy focuses on building a digital-first and protection-led business that targets semi-urban and rural markets.",
-      "category": "Life",
-      "why_it_matters": "Entering the life insurance market with a digital-first protection focus could increase competitive pressure on existing underwriters operating in non-metro segments.",
-      "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/companies/people/mahindra-manulife-eyes-q1-fy28-launch-with-focus-on-protection-products-126120201016_1.html"
-    },
-    {
-      "id": 92,
-      "headline": "Nexus invests over $10 million in Kiwi General Insurance",
-      "summary": "Backing for Bengaluru-based Kiwi General Insurance has come from insurance industry veteran Neelesh Garg alongside private equity firm WestBridge Capital. Meanwhile, upcoming market entries from Jio Allianz General Insurance and NxSure General Insurance are anticipated by the Indian general insurance industry.",
-      "category": "General",
-      "why_it_matters": "New capital injections and fresh market entrants can alter loss ratios and underwriting capacity across the competitive general insurance sector.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86634"
-    },
-    {
-      "id": 98,
-      "headline": "SBI General Insurance reports H1 FY27 profit before tax of Rs 812 crore",
-      "summary": "Sustained growth momentum was cited by Naveen Chandra Jha, MD & CEO, SBI General Insurance, as the driver of the company's performance. Financial resilience and underwriting discipline were maintained to build a sustainable business model during the period.",
-      "category": "General",
-      "why_it_matters": "Strong profitability in a major general insurance firm demonstrates that disciplined underwriting can support healthy margins despite evolving claims experience.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86608"
-    },
-    {
-      "id": 97,
-      "headline": "Aditya Birla Health Insurance partners with HyugaLife for nutrition",
-      "summary": "Aditya Birla Health Insurance and Aditya Birla Wellness have selected HyugaLife as their preferred nutrition marketplace partner for supplements and proteins. A curated catalogue of independently lab-tested proteins and supplements is now accessible to customers through this collaboration.",
-      "category": "Health",
-      "why_it_matters": "Integrating wellness ecosystems with health insurance offerings may help insurers encourage preventive care, potentially lowering long-term claims costs.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86612"
-    },
-    {
-      "id": 110,
-      "headline": "Online CV Insurance Adoption rises 46% year-on-year",
-      "summary": "Online adoption of commercial vehicle insurance has increased significantly. The segment recorded a 46% rise compared to the previous period.",
-      "category": "General",
-      "why_it_matters": "Growing digital adoption in commercial vehicle insurance could reduce acquisition costs and alter loss ratio profiles for general insurers.",
-      "source": "Motorindia",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGppek1INDVhZjY5ZDczWFNhQ2k4SmFLanFBMENIRXBrOWxhMGk0X3B6YU0tMFp5TDY3U2E0dFFGSTZyMWJEMExNbkFJdmFPdklSMFdGd1ViclFTbjYwTDNkVlpzVGtYREhIbjJrcUkyMVRIdGVWU2VNRmhaQlczTU1ZVjlnWjVzMlE4?oc=5"
-    },
-    {
       "id": 25,
-      "headline": "RBI proposes NBFCs alert depositors 14 days before fixed deposit maturity",
-      "summary": "Public deposit acceptance and repayment norms for non-banking financial companies have been subjected to tighter proposals from the Reserve Bank of India. A revised framework for premature withdrawal interest and a mandatory 14-day advance notice to depositors prior to maturity are included in the changes.",
-      "category": "Banking",
-      "why_it_matters": "Stricter deposit maturity communication rules can increase compliance obligations for non-banking financial companies managing retail fixed income portfolios.",
+      "headline": "SBI General Insurance Achieves Strong Q2 FY27 Growth",
+      "summary": "SBI General Insurance recorded a Gross Direct Premium of INR 5,183 crores, significantly outperforming the wider industry in Q2 FY27. The insurer sustained its strong business momentum through solid commercial performance during the quarter.",
+      "category": "General",
+      "why_it_matters": "When a major insurer outpaces industry growth, competitors may need to review their underwriting strategies and product pricing to protect market share.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-proposes-nbfcs-alert-depositors-14-days-before-fixed-deposit-maturity/136382017"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/sbi-general-insurance-reports-strong-momentum-in-q2-fy27-grows-4x-faster-than-the-industry/136419539"
     },
     {
-      "id": 84,
-      "headline": "HSBC India rolls out Apple Pay for Visa and Mastercard cards",
-      "summary": "Credit card customers of the UK-headquartered lender can now use Apple's digital payments service. Following Axis Bank's debut as the platform's inaugural Indian banking partner, this rollout has taken place.",
+      "id": 60,
+      "headline": "Generali Central Highlights Medical Inflation Pressures on Health Premiums",
+      "summary": "Upward pressure on health premiums is being driven by medical inflation running at 12 to 15 percent, according to managing director and CEO K.G. Krishnamoorthy Rao. Greater regulation and transparency in hospital pricing through government intervention could help improve the situation.",
+      "category": "Health",
+      "why_it_matters": "Rising medical inflation directly impacts the loss ratio for insurers, forcing them to adjust health insurance premiums to maintain adequate solvency margins.",
+      "source": "Mint Companies",
+      "link": "https://www.livemint.com/companies/news/health-premiums-face-upward-pressure-on-12-15-medical-inflation-generali-central-s-rao-11796298667901.html"
+    },
+    {
+      "id": 94,
+      "headline": "ICICI Life Insurance Launches Global Wealth Accelerator",
+      "summary": "ICICI Life Insurance has introduced the Global Wealth Accelerator product for investors. The new offering expands the insurer's portfolio in the wealth management segment.",
+      "category": "Life",
+      "why_it_matters": "Expanding into global wealth products allows life insurers to diversify fee income, though they must manage cross-border market risks carefully.",
+      "source": "https://www.metroindia.net/",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGQ2QlIwT1Itc2toUl9BMlEzTXlKd2hSVXpzMmpGWkVjdFRtcnNJdktkNm10ZXFESWRqN2JKc2NHWWtQY2lXeUtzQmVMcGlmR1hCOG1paDBRRnNJYUh5UjhUa1hpZXRtcXV1dWZzRHczUkFKN0pLT1p6NDFrSzJIS1RfM2NEZFkweE8tN3Y1cWtoNjhnRlBySXNZQkY5ajV2dXdTbWc0SWc?oc=5"
+    },
+    {
+      "id": 96,
+      "headline": "Insurer Rejects Rs 50 Lakh Accident Claim Following Haryana Incident",
+      "summary": "An insurer rejected a Rs 50 lakh accident claim after a Haryana man fell under a train subsequent to purchasing a railway ticket. The denial led to a dispute regarding the applicability of the policy coverage.",
+      "category": "General",
+      "why_it_matters": "Disputed claims highlight the importance of precise policy wording and rigorous claims settlement procedures to avoid costly legal challenges.",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxPRl93cUNVOWJjOXRfakFrenVMM1E0Q2NlOHpRc2lUYlUyX1VTdm52cVF5Tlg1VlE0bkplRlQzWEVFY0dDWFZobFZuMFdIX195M2ItdWdoVmtVR0FlRmpOYlQycl9FVHF5d3dZOXVqYmhRS1AwYUQ5T0JscWQzTzFCQ29xYUNlZGVFQWp1ZG5WbzN4WEVQaFRkNF9nVWxrd3lPcG52T01naFRCOGpYeGVVbV9JeUR1cm8xVnk3UjBObk42cHZKTzNzaWZRbldOdDdpbDNvS095dzNLT28yblpSTWV0ZE9yQXhuYms5U3pMb0pPcDlsdllLcFpOUmlNVTl5Y0hBRnh1NnFwcm5JdkVkVG5rdWZXbGhyb2xobEl4ZFEtZEpSYVNPdHAyaVdlU1hJSTdRUjgwNTZOeG5Bd1MteUFpUUtJNEdudXUyWU9xWmpHQUlrZzdKdGVQQVl0d0JJSkdQWER6dXU3YzVXVnR2VEQ2cjdVVkl4WldqYjF2WldDRUctWXlncXVuTkZ2ZHNwLVhkMUlhWkxQQTV3dmd5dDFmMFBodTNYelI4OGZDRXZsUEJmUjhvcDBBNDdXaXJOMFd6eFFibnNwRlA5bS040gHUA0FVX3lxTE9RYy12UnVXMGh0RFctZGdrTTU4RHZDRlBsenlKRmVLSGNmREtjMzlLMnF4UGZjUkpITi1Zai00SG5qUlRPUVotd2c4OGJRRjExOWwxWkpGY3lrVlY4dFZXY2wwZnhwbUdLclpWbEdrMWJQa01neXZyNE5yUFBUdnpSZ1NSejYwdXVsN190YlF5TnV3RUhJWG5tVVFFOWxjLVROS3J2dHF3bWpHZGNYTC0yT3hFMkZZUzY1ODFsODF4NzJUeEJISnBCeXFmWS1rU3BOVEN4Yl9LWE9BUmxCTjRWUWowdFpEMDQtQXRIRnNXT3BaOUJfTmNBOHVhY0ZjVWtQeXg3dzZrUzJDbW5VYXZsTk1yMWZsQjZoSmFLUmFJSFRMMmtsd1VVTHU1SVo4VS1jM2V1RWlGSHlrcDhUWE4zSkVEY0NaVDZkelZORFN5Z0l6bV9Xa05COVAtOWZSbzFnMndxQ045RGRZUXdIbnctUy1uSWRxNzVUcFhTUjZWM3BmQnFoNXExYk1xdThjZ1pxLTY0Y1dUejZfck5lQl9LajFScEVLY0ZGTUt0RjA0M0s0YXk0ak81OW1TYUVoUGJDOXo4RWFGd0dlLXAwMkR4YTVzbA?oc=5"
+    },
+    {
+      "id": 34,
+      "headline": "Ahmedabad Panel Orders Reliance General Insurance to Pay Audi Claim",
+      "summary": "Reliance General Insurance was directed by an Ahmedabad consumer commission to pay Rs 30,031 plus 8 percent interest to Audi Q3 owner Hemang Barot for repairs. Additionally, the panel ordered the insurer to pay Rs 4,000 for distress and legal expenses.",
+      "category": "General",
+      "why_it_matters": "Consumer forum rulings against insurers can influence customer grievance redressal practices and prompt tighter scrutiny of motor insurance claim payouts.",
+      "source": "Mint Money",
+      "link": "https://www.livemint.com/money/personal-finance/audi-damage-claim-ahmedabad-panel-orders-insurer-to-pay-30-031-plus-8-interest-heres-what-happened-11796313341361.html"
+    },
+    {
+      "id": 21,
+      "headline": "RBI Sets Rs 50,000 Crore Asset Threshold for Small Finance Banks",
+      "summary": "Small finance banks wishing to transition into universal banks must now meet a minimum average asset size of Rs 50,000 crore set by the Reserve Bank of India. Under its revised licensing framework, key profitability, asset quality, and track-record requirements are retained.",
+      "category": "Regulatory",
+      "why_it_matters": "Stricter asset thresholds for universal banking conversion mean small finance banks must carefully manage balance sheet growth to meet regulatory eligibility criteria.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-seeks-rs-50000-crore-asset-threshold-for-small-finance-banks-seeking-universal-bank-status/136421505"
+    },
+    {
+      "id": 14,
+      "headline": "Banks Increase Certificate of Deposit Borrowings Amid Widening Credit Gap",
+      "summary": "Public-sector banks raised Rs 1.05 trillion through certificates of deposit during the month, marking a 55 percent increase from Rs 677 billion in October. Meanwhile, private-sector banks raised Rs 510 billion, reflecting a 76 percent increase in fundraising.",
+      "category": "Banking",
+      "why_it_matters": "Increased reliance on certificate of deposit borrowings can raise the cost of funds for banks, potentially affecting their net interest margin.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/banks-step-up-cd-borrowings-as-credit-growth-widens-gap-with-deposit-mobilisation/136438143"
+    },
+    {
+      "id": 49,
+      "headline": "Finance Ministry Advances CKYC 2.0 to Support One Nation, One KYC",
+      "summary": "To advance the One Nation, One KYC initiative, CKYCRR 2.0 and interoperability with KYC Registration Agencies have been prioritized by the Finance Ministry. Simplification of verification processes for bank customers and mutual fund investors is the aim of these proposed changes.",
       "category": "Fintech",
-      "why_it_matters": "Expanding digital wallet integration allows international banks to capture higher transaction volumes and enhance customer engagement in digital retail payments.",
-      "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/news/hsbc-india-rolls-out-apple-pay-for-visa-and-mastercard-credit-card-users-126120201143_1.html"
+      "why_it_matters": "Interoperable KYC frameworks can significantly reduce customer onboarding friction and compliance overhead for regulated financial institutions.",
+      "source": "Mint Money",
+      "link": "https://www.livemint.com/money/personal-finance/one-nation-one-kyc-finance-ministry-pushes-ckyc-2-0-rollout-what-bank-customers-and-investors-should-know-11796294331241.html"
     }
   ]
 }
