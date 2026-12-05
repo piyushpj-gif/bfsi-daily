@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "stories": [
     {
-      "id": 25,
-      "headline": "SBI General Insurance Achieves Strong Q2 FY27 Growth",
-      "summary": "SBI General Insurance recorded a Gross Direct Premium of INR 5,183 crores, significantly outperforming the wider industry in Q2 FY27. The insurer sustained its strong business momentum through solid commercial performance during the quarter.",
+      "id": 73,
+      "headline": "IRDAI Imposes Rs 3 Crore Fine on Cholamandalam MS General Insurance",
+      "summary": "The IRDAI penalized Cholamandalam MS General Insurance Rs 3 crore for making payments other than commission to corporate agent banks during the financial years 2020-21, 2022-23 and 2023-24. The regulatory action follows an examination of commissions and other payments made by the general insurer.",
+      "category": "Regulatory",
+      "why_it_matters": "When regulators penalize insurers for irregular payments to corporate agents, companies must strengthen distribution compliance to protect solvency margins and avoid similar regulatory actions.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86737"
+    },
+    {
+      "id": 83,
+      "headline": "IRDAI Fines Star Health Rs 2 Crore Over Severe Lapses in Claim Handling",
+      "summary": "Rs 2 crore has been levied as a fine on Star Health by the IRDAI due to severe lapses in claim handling. Regulatory scrutiny of its claim settlement procedures resulted in this penalty for the health insurer.",
+      "category": "Health",
+      "why_it_matters": "Strict regulatory penalties for claim handling lapses can force health insurers to improve customer service quality and streamline their claims settlement processes.",
+      "source": "The 420.in",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnNZQVBJSWtDTDBqaDVuemt0TXlsNy1ZMjdab3pNUkFfSVBUTHZnUTlZaWowUlYwS2pOaGlzZllPd3RoOXNLdkx1UjRobUcxWFNoVlNmUjFnRWlqRlBwZU9rSVZubHUzZWFhZzA5bjZEMldvSXhQeWxIMjFSSVZ5eUpmY0IzazVPM0QyWmFkVHFSSzlpYVJieXo2UFA?oc=5"
+    },
+    {
+      "id": 72,
+      "headline": "IRDAI Issues Warnings to Landmark Insurance Brokers Over Regulatory Lapses",
+      "summary": "The IRDAI concluded its investigation into Landmark Insurance Brokers by issuing warnings regarding regulatory lapses. The broker solicited policies through unauthorized individuals and improperly attributed them to Point of Sales Persons.",
       "category": "General",
-      "why_it_matters": "When a major insurer outpaces industry growth, competitors may need to review their underwriting strategies and product pricing to protect market share.",
+      "why_it_matters": "Brokerages must tighten their solicitation protocols and oversight of intermediaries to prevent similar regulatory warnings from impacting their business operations.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86741"
+    },
+    {
+      "id": 77,
+      "headline": "FSIB Selects 6 General Managers as Executive Directors of 5 PSU Insurers",
+      "summary": "The FSIB selected six general managers to serve as executive directors across five public sector general insurance companies. The appointments include selections for New India Assurance, United India Insurance, National Insurance Company, GIC Re and Agriculture Insurance Company.",
+      "category": "General",
+      "why_it_matters": "Leadership appointments at state-owned insurers can influence strategic decision-making, underwriting policies, and overall governance within the public sector insurance segment.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86705"
+    },
+    {
+      "id": 75,
+      "headline": "Insurers Resolve Over One Lakh Grievances and Settle Rs 5,388 Crore in November",
+      "summary": "Insurers concentrated on long-pending disputes before judicial, quasi-judicial and other redressal forums during grievance resolution month in November. Before courts, 14,162 cases were resolved by companies, along with 10,269 before Insurance Ombudsmen and 57,403 before Motor Accident Claims Tribunals.",
+      "category": "General",
+      "why_it_matters": "High volumes of resolved grievances and settled claims can improve customer trust and reduce long-term litigation liabilities for general and motor insurers.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86729"
+    },
+    {
+      "id": 97,
+      "headline": "Bajaj Life Insurance Reaches Rs 1.5 Lakh Crore AUM Milestone",
+      "summary": "Bajaj Life Insurance has reached Rs 1.5 lakh crore in assets under management. The achievement marks a new growth milestone for the life insurance firm.",
+      "category": "Life",
+      "why_it_matters": "Asset accumulation milestones reflect robust business growth and enhanced investment management capabilities, which can strengthen market positioning for life insurers.",
+      "source": "The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTl9yMm40YThaWUJCcWFYUXVJM1FhRG9qZk56V05TcXFHUEZaVGFjNHQ3UlRSa01LcjhwbnczbUd1Ni1kSnMxWGxWeVFQcUxkbHNxTUVHYnd6LWZaRENiYmU3ZnFlQmFXVmxXeVBNNENmZFBWeU5FZUJocGdjbnVtQ25ueHJ2ZE5LRnB0eElwWnpOSHBJVFBQekhZQjlMMDNlU211OTVCMmxscms0TUV2Q0EzeXNpZ1VjZUI4S1JWTzB5eDBJY2Rz0gHMAUFVX3lxTE4yYkVxQUtyX1ZETXBIN0pFcFlSYXZfaGN0TGtuZnJLTEdZaUx1d3BhNDBlZTQxX2JmdGxlNkhBXzdocW13XzJuWURkVzJvT2psVUY0MDFIX0lVVEFNYTZoV29ZQzloNjFBdEtLWXlEVEROdkZzMWJQMExKMTJDUzZmdFRfRE84dmpzYlB5bThjU0J4cWFWNlJKMHo4Q2NOcDBYQURLM1drcDFQSmdXaGl4X3E2bmV0Y3FaMkZsZWJlX0E4NGRqRktvZTI1cg?oc=5"
+    },
+    {
+      "id": 1,
+      "headline": "RBI Proposes General-Purpose Bonds for Banks to Diversify Funding",
+      "summary": "The Reserve Bank of India has unveiled a proposal enabling banks to issue general-purpose bonds to diversify funding avenues. This initiative aims to alleviate pressure on deposits as credit growth outpaces deposit mobilization.",
+      "category": "Banking",
+      "why_it_matters": "New bond-issuing avenues can give banks greater flexibility in liquidity management and help bridge the widening gap between credit growth and deposit mobilization.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/sbi-general-insurance-reports-strong-momentum-in-q2-fy27-grows-4x-faster-than-the-industry/136419539"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/in-relief-to-banks-general-purpose-bonds-proposed/136469170"
     },
     {
       "id": 60,
-      "headline": "Generali Central Highlights Medical Inflation Pressures on Health Premiums",
-      "summary": "Upward pressure on health premiums is being driven by medical inflation running at 12 to 15 percent, according to managing director and CEO K.G. Krishnamoorthy Rao. Greater regulation and transparency in hospital pricing through government intervention could help improve the situation.",
-      "category": "Health",
-      "why_it_matters": "Rising medical inflation directly impacts the loss ratio for insurers, forcing them to adjust health insurance premiums to maintain adequate solvency margins.",
-      "source": "Mint Companies",
-      "link": "https://www.livemint.com/companies/news/health-premiums-face-upward-pressure-on-12-15-medical-inflation-generali-central-s-rao-11796298667901.html"
-    },
-    {
-      "id": 94,
-      "headline": "ICICI Life Insurance Launches Global Wealth Accelerator",
-      "summary": "ICICI Life Insurance has introduced the Global Wealth Accelerator product for investors. The new offering expands the insurer's portfolio in the wealth management segment.",
-      "category": "Life",
-      "why_it_matters": "Expanding into global wealth products allows life insurers to diversify fee income, though they must manage cross-border market risks carefully.",
-      "source": "https://www.metroindia.net/",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGQ2QlIwT1Itc2toUl9BMlEzTXlKd2hSVXpzMmpGWkVjdFRtcnNJdktkNm10ZXFESWRqN2JKc2NHWWtQY2lXeUtzQmVMcGlmR1hCOG1paDBRRnNJYUh5UjhUa1hpZXRtcXV1dWZzRHczUkFKN0pLT1p6NDFrSzJIS1RfM2NEZFkweE8tN3Y1cWtoNjhnRlBySXNZQkY5ajV2dXdTbWc0SWc?oc=5"
-    },
-    {
-      "id": 96,
-      "headline": "Insurer Rejects Rs 50 Lakh Accident Claim Following Haryana Incident",
-      "summary": "An insurer rejected a Rs 50 lakh accident claim after a Haryana man fell under a train subsequent to purchasing a railway ticket. The denial led to a dispute regarding the applicability of the policy coverage.",
-      "category": "General",
-      "why_it_matters": "Disputed claims highlight the importance of precise policy wording and rigorous claims settlement procedures to avoid costly legal challenges.",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxPRl93cUNVOWJjOXRfakFrenVMM1E0Q2NlOHpRc2lUYlUyX1VTdm52cVF5Tlg1VlE0bkplRlQzWEVFY0dDWFZobFZuMFdIX195M2ItdWdoVmtVR0FlRmpOYlQycl9FVHF5d3dZOXVqYmhRS1AwYUQ5T0JscWQzTzFCQ29xYUNlZGVFQWp1ZG5WbzN4WEVQaFRkNF9nVWxrd3lPcG52T01naFRCOGpYeGVVbV9JeUR1cm8xVnk3UjBObk42cHZKTzNzaWZRbldOdDdpbDNvS095dzNLT28yblpSTWV0ZE9yQXhuYms5U3pMb0pPcDlsdllLcFpOUmlNVTl5Y0hBRnh1NnFwcm5JdkVkVG5rdWZXbGhyb2xobEl4ZFEtZEpSYVNPdHAyaVdlU1hJSTdRUjgwNTZOeG5Bd1MteUFpUUtJNEdudXUyWU9xWmpHQUlrZzdKdGVQQVl0d0JJSkdQWER6dXU3YzVXVnR2VEQ2cjdVVkl4WldqYjF2WldDRUctWXlncXVuTkZ2ZHNwLVhkMUlhWkxQQTV3dmd5dDFmMFBodTNYelI4OGZDRXZsUEJmUjhvcDBBNDdXaXJOMFd6eFFibnNwRlA5bS040gHUA0FVX3lxTE9RYy12UnVXMGh0RFctZGdrTTU4RHZDRlBsenlKRmVLSGNmREtjMzlLMnF4UGZjUkpITi1Zai00SG5qUlRPUVotd2c4OGJRRjExOWwxWkpGY3lrVlY4dFZXY2wwZnhwbUdLclpWbEdrMWJQa01neXZyNE5yUFBUdnpSZ1NSejYwdXVsN190YlF5TnV3RUhJWG5tVVFFOWxjLVROS3J2dHF3bWpHZGNYTC0yT3hFMkZZUzY1ODFsODF4NzJUeEJISnBCeXFmWS1rU3BOVEN4Yl9LWE9BUmxCTjRWUWowdFpEMDQtQXRIRnNXT3BaOUJfTmNBOHVhY0ZjVWtQeXg3dzZrUzJDbW5VYXZsTk1yMWZsQjZoSmFLUmFJSFRMMmtsd1VVTHU1SVo4VS1jM2V1RWlGSHlrcDhUWE4zSkVEY0NaVDZkelZORFN5Z0l6bV9Xa05COVAtOWZSbzFnMndxQ045RGRZUXdIbnctUy1uSWRxNzVUcFhTUjZWM3BmQnFoNXExYk1xdThjZ1pxLTY0Y1dUejZfck5lQl9LajFScEVLY0ZGTUt0RjA0M0s0YXk0ak81OW1TYUVoUGJDOXo4RWFGd0dlLXAwMkR4YTVzbA?oc=5"
-    },
-    {
-      "id": 34,
-      "headline": "Ahmedabad Panel Orders Reliance General Insurance to Pay Audi Claim",
-      "summary": "Reliance General Insurance was directed by an Ahmedabad consumer commission to pay Rs 30,031 plus 8 percent interest to Audi Q3 owner Hemang Barot for repairs. Additionally, the panel ordered the insurer to pay Rs 4,000 for distress and legal expenses.",
-      "category": "General",
-      "why_it_matters": "Consumer forum rulings against insurers can influence customer grievance redressal practices and prompt tighter scrutiny of motor insurance claim payouts.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/personal-finance/audi-damage-claim-ahmedabad-panel-orders-insurer-to-pay-30-031-plus-8-interest-heres-what-happened-11796313341361.html"
-    },
-    {
-      "id": 21,
-      "headline": "RBI Sets Rs 50,000 Crore Asset Threshold for Small Finance Banks",
-      "summary": "Small finance banks wishing to transition into universal banks must now meet a minimum average asset size of Rs 50,000 crore set by the Reserve Bank of India. Under its revised licensing framework, key profitability, asset quality, and track-record requirements are retained.",
-      "category": "Regulatory",
-      "why_it_matters": "Stricter asset thresholds for universal banking conversion mean small finance banks must carefully manage balance sheet growth to meet regulatory eligibility criteria.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-seeks-rs-50000-crore-asset-threshold-for-small-finance-banks-seeking-universal-bank-status/136421505"
-    },
-    {
-      "id": 14,
-      "headline": "Banks Increase Certificate of Deposit Borrowings Amid Widening Credit Gap",
-      "summary": "Public-sector banks raised Rs 1.05 trillion through certificates of deposit during the month, marking a 55 percent increase from Rs 677 billion in October. Meanwhile, private-sector banks raised Rs 510 billion, reflecting a 76 percent increase in fundraising.",
-      "category": "Banking",
-      "why_it_matters": "Increased reliance on certificate of deposit borrowings can raise the cost of funds for banks, potentially affecting their net interest margin.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/banks-step-up-cd-borrowings-as-credit-growth-widens-gap-with-deposit-mobilisation/136438143"
-    },
-    {
-      "id": 49,
-      "headline": "Finance Ministry Advances CKYC 2.0 to Support One Nation, One KYC",
-      "summary": "To advance the One Nation, One KYC initiative, CKYCRR 2.0 and interoperability with KYC Registration Agencies have been prioritized by the Finance Ministry. Simplification of verification processes for bank customers and mutual fund investors is the aim of these proposed changes.",
+      "headline": "Walmart-Owned Companies Seek RBI Approval to Transfer NBFC Licence",
+      "summary": "Flipkart and PhonePe have jointly approached the Reserve Bank of India to transfer an NBFC licence. The move coincides with PhonePe's preparations for a proposed initial public offering.",
       "category": "Fintech",
-      "why_it_matters": "Interoperable KYC frameworks can significantly reduce customer onboarding friction and compliance overhead for regulated financial institutions.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/personal-finance/one-nation-one-kyc-finance-ministry-pushes-ckyc-2-0-rollout-what-bank-customers-and-investors-should-know-11796294331241.html"
+      "why_it_matters": "Regulatory approval for licence transfers can significantly alter corporate structures and facilitate compliance preparations ahead of major fintech initial public offerings.",
+      "source": "Mint Companies",
+      "link": "https://www.livemint.com/companies/news/flipkart-moves-to-hand-nbfc-licence-to-phonepe-duo-seek-rbi-nod-11796387071640.html"
     }
   ]
 }
