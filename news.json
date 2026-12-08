@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "stories": [
     {
-      "id": 65,
-      "headline": "Bombay HC upholds 10% cap on health premium hikes for senior citizens",
-      "summary": "An annual interest rate of 9 per cent applies to the refund of the excess 65 per cent premium ordered by the court. Universal Sompo must pay this amount because their hike exceeded the 10 per cent limit allowed by IRDAI’s January 30, 2025 circular.",
+      "id": 72,
+      "headline": "IRDAI penalizes Generali Central Insurance over Appointed Actuary vacancy",
+      "summary": "Generali Central Insurance was issued a penalty of Rs 1.89 crore by the insurance regulator through an order on December 4, 2026. Between October 17, 2025, and the approval of a consulting actuary on May 5, 2026, the insurer operated without an Appointed Actuary.",
+      "category": "Regulatory",
+      "why_it_matters": "When insurers operate without an appointed actuary, regulators can penalize them, so compliance with statutory key management positions remains critical for proper solvency oversight.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86856"
+    },
+    {
+      "id": 81,
+      "headline": "IRDAI issues guidelines for health insurance cover to epilepsy patients",
+      "summary": "The Insurance Regulatory and Development Authority of India has issued specific guidelines regarding health insurance cover for epilepsy patients. These instructions aim to direct insurers on underwriting individuals diagnosed with this medical condition.",
       "category": "Health",
-      "why_it_matters": "When courts enforce strict regulatory limits on pricing, health insurers must review their underwriting models to ensure premium adjustments comply with statutory circulars.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86791"
+      "why_it_matters": "When new underwriting guidelines are introduced, health insurers must adapt their risk assessment models to accommodate previously restricted medical conditions without increasing claim volatility.",
+      "source": "Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZmVSX2tkMXV4bWwwRFFKSUVoV0Flc2ZVZHQwaldaaFo5bkRIcU85WVdveldKaWpNYWtVY3k2SFR1S3VrN01iaFRoV1ZZSVNFUjZoRDhmZ21UTDdQdkptWTdRQ2pndU80MHpMZWU0UGh3Z0JabmpJUmNzSVBGSGtKSy0tSzYwRzhkSkdOanFldXJmbGQ2VUw3cF9ibG9OM2hTWl8yWm56RW9VdE9ONEFkX0JORkR5cndEVzNfTEJwc0szcFlYc3hLRXpYbWpNSHdJZlRaV1FpMzhOd9IB3wFBVV95cUxOUllTcnNRTl9LUDJkNFZxSTFXUmFpM1FIN295QXJTb0VMdGJUcUFvU2wyOUU1WFc1Qm9uSTdPQXRYQmVfMXV0VmhOZmtERUktV2RDdXVDUHVYSm9OdXJlWnlHYktxOTJpNjVSVlYwWmpMLXBtbHBZT1gwdEFER0JzeFhFbVdfS1FHMkh1cjNRQlJVeW1ieGFBVnFYV0d0YnV6eVljZUlBTTVGQWJxWWhPS0M5ZFlSYXNYVDhtQUNGYTM1VXBCU1hWMnAyNFd5TjRaeld6elhaZG5aa2hLbW5V?oc=5"
     },
     {
-      "id": 64,
-      "headline": "Maharashtra Consumer Commission directs Oriental Insurance to pay Rs 94.94 lakh",
-      "summary": "Rejecting the insurer's objection on maintainability, Rs 94.94 lakh was ordered to be paid to BSE by Oriental Insurance for a software failure claim by the Maharashtra Consumer Commission.",
-      "category": "General",
-      "why_it_matters": "Disputes over software failure claims can increase loss ratios for general insurers when consumer commissions reject commercial exclusion arguments.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86793"
-    },
-    {
-      "id": 73,
-      "headline": "Insurance agents of United India Insurance Company upset over zero commission",
-      "summary": "Insurance agents of United India Insurance Company expressed dissatisfaction over receiving zero commission. The situation highlights ongoing agent concerns regarding remuneration structures.",
-      "category": "General",
-      "why_it_matters": "Commission disputes can affect distribution networks and sales productivity for public sector insurers relying heavily on traditional agency channels.",
-      "source": "The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa0F4QmdYeUZKcmRBU3RMSVpfbTVycjNtX1ZHbVowS21RNk93ZktzYmFURy01cVhzMGRFVXZUcE9qVmJTSkdSbzFFcF9VX1pHVGQyaWZVcVRmNWd4MEZlMHFnYk92dVRWanhkQTVOYXc4bUh0VmxDeFJIc0dUNGVDQWQzaEdQNS1vS092X1dfYmJDRjBjbER5UTVhSUpYNF9CMkxCSmhPSm1xcFdQZVo3SEVuLWtBZmZudFQ5TFBZaEZqd0JOdlVGMEoybXF3QkRHZEd5VmwyRdIB5AFBVV95cUxQeVFoY2YxcURaTWowRG1zTU1JdVlrNGNfVHRrUWh5cWJadHd0QWRyV2t0ZWc5dTlhSnN6bGs0cENLZFhlck55VmdsZEtSMWtzMThCTWU1Q2Nxbi1iVTNYSVQ0dkZ5ekYxWDhIMm9sdWhSb1ltRzIwalIwVHZsMWctdU5lS0lLMUtNTzFIb2l0T0JvZFNPOXpJd1ROajhWVGNFcHBUR3BDc19pd2thR2dvS1o0X0NGNUl0VGFITVNyRktUUElaSFVtLVk5RGZJeXNKZUR3NW5HaTJpeHVtVnU1ZG1oaUk?oc=5"
+      "id": 25,
+      "headline": "Generali Central Business Cycle Fund launched under unit-linked policy",
+      "summary": "The Generali Central Prestige Plan now offers the Business Cycle Fund to customers. This individual, non-participating, unit-linked life insurance policy integrates life insurance protection with market-linked investment exposure.",
+      "category": "Life",
+      "why_it_matters": "When life insurers offer unit-linked products tied to market cycles, policyholders can participate in equity gains while underwriting expenses affect the insurer's acquisition cost structure.",
+      "source": "Mint Money",
+      "link": "https://www.livemint.com/money/personal-finance/generali-central-business-cycle-fund-launched-check-nfo-closing-date-and-other-details-11796663041326.html"
     },
     {
       "id": 74,
-      "headline": "Mumbai scooter owner told to pay ₹95 lakh after fatal accident",
-      "summary": "A Mumbai scooter owner was ordered to pay ₹95 lakh after a friend died in a 2019 accident. The liability arose because a fake insurance policy was blamed for leaving the vehicle uninsured.",
+      "headline": "GIC Re enters global cat bond market via Lloyd's Syndicate for retrocession",
+      "summary": "Through Bermuda special purpose insurance 1947 Re Ltd and its Series 2026-1 issuance, GIC Re entered the catastrophe bond market. To ensure payouts during a claim, the Lloyd's Syndicate is utilizing cat bonds for retrocession protection to raise funds.",
       "category": "General",
-      "why_it_matters": "Vehicle owners relying on fake insurance policies face catastrophic personal financial liabilities when third-party claims arise in motor accidents.",
-      "source": "Business Today",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONm4zeTF6VE5XZkZ4YXlicXUwTjN5MjItYjMzTjVYZTlTQU96Nloyc3dwSy1aQU5GdjB0SmJaQllMdHdDb09ubUdua3QzVzE4WVVCSFhyY0FRa3FRS3pGOHA0ZkNzd3pXSVYzVXNXTG1BZkJRTm1GQm5ZQk9rZlhyU3o1OVdMbGMxTFVWLUdNaF83ZUtfY0dWQzNqQWtGSzV0ck5HcjFpcFVvbGl6R1lMV2NzeTRmc3ZZR0NCcGxEa0MxTmZCdDdDb2plY3BNcE03bWw4WXJUYjJobm5XZTl1bHNZUnVQMHVFTlpwb0tkUExIdUZjYWl2Q9IB_gFBVV95cUxNQ21ZdzlLaE42NHhVYzFHUVZkU0I3dDFEVnJhV1NUa3Q4N0lFTUtYRUwyTXNNeFJOQmxyYnF6UldlanBVb2JGc0Jja0ZrLTA5bEZibXdQVkxBWWdEbkZ3S3NyOVpoV0FpNnBQUE5xbVhvRlNNWnRHVXNuWG9ZMGpQdDR1azR3NjZVVUpsV0ZKT24yeGJuR2I3bEsxYmxLWTloS1VOLW5yeWRxSDNVakN6MXJreWlaQndhU2d4blBmajVmTEhnMkNpMkt1d0JoLVhTQl9pR0ZGZS1maEpyNUtVTnlHdS1ENGNKN1E4cFNBSmhYd2Y1RGN5cE1wazAydw?oc=5"
-    },
-    {
-      "id": 75,
-      "headline": "Consumer commission orders Niva Bupa after accident insurance denial",
-      "summary": "A Chhattisgarh woman was denied accident insurance after her husband's death. The consumer commission subsequently ordered Niva Bupa regarding the claim dispute.",
-      "category": "Health",
-      "why_it_matters": "Claim repudiation challenges before consumer forums can lead to adverse rulings and reputational risks for health insurance providers.",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQVXBDMjJTX2MxOEtiZUp6Ym9vcnJWOG1sU25oM0xFWlZfM3loTzFaR2ZQMmdEcXMwVE1kZmJsWWZoTFBuNVFCWVNvRGhOS3hIb2RockdYcE15bWQ5NTVhemhpNFl5TTlMUTRiXzF5NEhnMUlCa3B2dnhKOWd6MXktb1pkYkZrTTB1cUV5QmcxS0FiVnFNcUoxeFQxamk4STQxWHI0SGg2T21zLWV3Y3JHdElkQ243UXBWdjUzNlIwYUdMZzZ1MzJ3WW45Y01iOG9Tang4SHFyMGg5SVNsVEstTXd2ZjFZMTY1QlljUGVpbzZocDVMeFNFeGF5NUVWTnI3aURIQTV6OHpLdlVyX0drU3hLQzFNdTZuSm93ZXotaE9KZmlFdWxwbGlrREJfT0RkZ3M0d1hGaXRLUnBPbE0xNWc1UkRBTUZudkNqUUJsMnZWR0RoOVJoTi1hZVpHX1lD0gHmAkFVX3lxTE9jOTdHQTRmV3BEOVlUaXZjU0RsRWJQX1V5X1BwYW9nUGhRS0J0Mkh6WVMwMS03b2RFYjBYcE1Hckt2ekNqX1I4RGJ1a0pTak1ZVE9iTTNWdm1ta2NPbVhyY3o2cWg5aUJhTENiVDA3YkR5M3BkWVlVa3Y5SHROTVc5cmhiU2JOeGNISVBhbk1VZ0RRMm9jMmZuWEtsUmJ0WWxtdTlUV3RrTXRXR09TYXIzTENRNC02ZXZvTThmWmFoWEJmRWtmNVBOVDliNzJJOElGd2R4amlScG4ybGFOUjRYVWtTNmlFR1pRS1JTQWlOOGlvRll4OTAyZGp4ZEFmei1nTWhtSlFQQk0yd2NGd2NkTmVYZExCR2JLX2lqeHFHYTBYUjJvUU1GNEF4ZHpXMmJKS0ZnbDdJSDFWdlk4RGR4eVkzcGI2N0d3QzhybVRIdFFocVRfS0I1Z3U1MjcxdUUtUWlmNUE?oc=5"
-    },
-    {
-      "id": 1,
-      "headline": "RBI invites public comments on draft Framework for Issuance of Bonds by banks",
-      "summary": "Public comments on the draft Framework for Issuance of Bonds by banks have been sought by the Reserve Bank of India. Debt capital instruments and Long Term Bonds for infrastructure are covered under the existing regulatory framework.",
-      "category": "Regulatory",
-      "why_it_matters": "Proposed changes to bank funding rules could alter capital market instruments and refinancing options available across the financial sector.",
-      "source": "RBI Press Releases",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132"
-    },
-    {
-      "id": 62,
-      "headline": "Razorpay IPO drafts reveal cyber losses and regulatory flags",
-      "summary": "Razorpay draft papers revealed that an unauthorized access at its Malaysian subsidiary resulted in MYR 21.67 million being fraudulently diverted in October 2026. The documents also noted RBI flags regarding violations.",
-      "category": "Fintech",
-      "why_it_matters": "Cyber security incidents and regulatory flags during public issue preparations can delay fintech offerings and increase compliance scrutiny.",
+      "why_it_matters": "When reinsurers utilize catastrophe bonds for retrocession, they can transfer peak disaster risks to capital markets, directly improving their overall loss ratio and underwriting capacity.",
       "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86802"
+      "link": "https://asiainsurancepost.com/archives/86839"
     },
     {
-      "id": 17,
-      "headline": "RBI's general-purpose bonds for banks to be costlier, carry refinancing risks",
-      "summary": "Managing elevated credit-deposit ratios more effectively through additional funding via general-purpose bonds has been proposed by the Reserve Bank of India. Refinancing risks and higher costs are anticipated by experts regarding these instruments.",
+      "id": 78,
+      "headline": "ICICI Life Insurance disburses over ₹660 crore as traditional policy loans",
+      "summary": "During FY2027, customers of ICICI Life Insurance received over ₹660 crore in loans against traditional policies. Sarang Gokhale, Chief, Underwriting Life & Health, highlighted a 99.31% claim settlement ratio and a 1.1-day turnaround time for non-investigated claims.",
+      "category": "Life",
+      "why_it_matters": "When policyholders borrow against traditional life policies, insurers must balance liquidity demands with long-term investment yields to maintain stable policyholder bonus distributions.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86823"
+    },
+    {
+      "id": 79,
+      "headline": "Chaucer launches specialist energy storage insurance consortium",
+      "summary": "Providing up to $100mn in capacity per project, the CHESS energy storage insurance consortium has been formed by Chaucer. Underwriting operations for brokers and clients are planned to commence on January 1, 2027, delivering material lead capacity.",
+      "category": "General",
+      "why_it_matters": "When specialized syndicates form dedicated underwriting consortia, commercial insurers can expand capacity for complex industrial risks while managing individual exposure thresholds.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86820"
+    },
+    {
+      "id": 12,
+      "headline": "RBI highlights need to adapt supervision for agentic AI, says deputy governor",
+      "summary": "As artificial intelligence shifts from an advisory tool to acting on behalf of customers, lender supervision must be rethought by the Reserve Bank of India. According to a central bank speech published on Monday, these points were raised by Deputy Governor Swaminathan J.",
       "category": "Banking",
-      "why_it_matters": "Higher borrowing costs from general-purpose bonds may impact net interest margins for commercial banks seeking alternative funding sources.",
+      "why_it_matters": "When central banks modernize supervision for advanced artificial intelligence applications, financial institutions must upgrade internal compliance controls and audit trails to prevent systemic operational risks.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbis-general-purpose-bonds-for-banks-to-be-costlier-carry-refinancing-risks-experts/136495095"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-needs-to-adapt-supervision-for-agentic-ai-deputy-governor-says/136530169"
+    },
+    {
+      "id": 10,
+      "headline": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
+      "summary": "In September, the confidential pre-filing route was utilized by the Bengaluru-based company to submit initial public offering papers. Approval for the public float has currently been granted by the Securities and Exchange Board of India.",
+      "category": "Fintech",
+      "why_it_matters": "When fintech platforms receive regulatory clearance for public listings, early investors gain exit routes while the firms face heightened disclosure standards and market scrutiny.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/stockgro-parent-assetgro-fintech-gets-sebi-nod-to-float-ipo/136531810"
     }
   ]
 }
