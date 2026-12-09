@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "stories": [
     {
-      "id": 72,
-      "headline": "IRDAI penalizes Generali Central Insurance over Appointed Actuary vacancy",
-      "summary": "Generali Central Insurance was issued a penalty of Rs 1.89 crore by the insurance regulator through an order on December 4, 2026. Between October 17, 2025, and the approval of a consulting actuary on May 5, 2026, the insurer operated without an Appointed Actuary.",
+      "id": 75,
+      "headline": "IRDAI penalises Generali Central Insurance ₹1.89 crore for operating without Appointed Actuary",
+      "summary": "IRDAI penalised Generali Central Insurance ₹1.89 crore in an order dated December 4, 2026. The insurer operated without an Appointed Actuary from October 17, 2025, to May 5, 2026.",
       "category": "Regulatory",
-      "why_it_matters": "When insurers operate without an appointed actuary, regulators can penalize them, so compliance with statutory key management positions remains critical for proper solvency oversight.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86856"
+      "why_it_matters": "When a regulator penalizes a firm for lacking an appointed actuary, insurers must prioritize statutory compliance to avoid severe financial penalties and governance scrutiny.",
+      "source": "Mint Companies",
+      "link": "https://www.livemint.com/companies/news/generali-central-insurance-penalised-1-89-crore-for-operating-without-appointed-actuary-compliance-lapse-flagged-again-11796724002545.html"
     },
     {
       "id": 81,
-      "headline": "IRDAI issues guidelines for health insurance cover to epilepsy patients",
-      "summary": "The Insurance Regulatory and Development Authority of India has issued specific guidelines regarding health insurance cover for epilepsy patients. These instructions aim to direct insurers on underwriting individuals diagnosed with this medical condition.",
-      "category": "Health",
-      "why_it_matters": "When new underwriting guidelines are introduced, health insurers must adapt their risk assessment models to accommodate previously restricted medical conditions without increasing claim volatility.",
-      "source": "Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZmVSX2tkMXV4bWwwRFFKSUVoV0Flc2ZVZHQwaldaaFo5bkRIcU85WVdveldKaWpNYWtVY3k2SFR1S3VrN01iaFRoV1ZZSVNFUjZoRDhmZ21UTDdQdkptWTdRQ2pndU80MHpMZWU0UGh3Z0JabmpJUmNzSVBGSGtKSy0tSzYwRzhkSkdOanFldXJmbGQ2VUw3cF9ibG9OM2hTWl8yWm56RW9VdE9ONEFkX0JORkR5cndEVzNfTEJwc0szcFlYc3hLRXpYbWpNSHdJZlRaV1FpMzhOd9IB3wFBVV95cUxOUllTcnNRTl9LUDJkNFZxSTFXUmFpM1FIN295QXJTb0VMdGJUcUFvU2wyOUU1WFc1Qm9uSTdPQXRYQmVfMXV0VmhOZmtERUktV2RDdXVDUHVYSm9OdXJlWnlHYktxOTJpNjVSVlYwWmpMLXBtbHBZT1gwdEFER0JzeFhFbVdfS1FHMkh1cjNRQlJVeW1ieGFBVnFYV0d0YnV6eVljZUlBTTVGQWJxWWhPS0M5ZFlSYXNYVDhtQUNGYTM1VXBCU1hWMnAyNFd5TjRaeld6elhaZG5aa2hLbW5V?oc=5"
+      "headline": "IRDAI forms panel headed by Girija Subramanian to reform insurance distribution training",
+      "summary": "IRDAI constituted a committee headed by Girija Subramanian, Member, Distribution, to review the existing framework. The panel will strengthen the knowledge and competencies of insurance sales personnel.",
+      "category": "Regulatory",
+      "why_it_matters": "Regulatory committee reviews can alter distribution standards, so insurers and intermediaries may need to update training programs for sales personnel to maintain compliance.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86929"
+    },
+    {
+      "id": 21,
+      "headline": "Life insurers' new business premium rises 19.8% to Rs 3.22 lakh crore in April-November",
+      "summary": "Life Insurance Council data shows private life insurers reported 20.9% growth, ahead of LIC's 19% expansion during the eight-month period. However, the industry's total number of policies and schemes fell 0.95%.",
+      "category": "Life",
+      "why_it_matters": "Growth in new business premiums alongside a falling policy count could signal shifts in average ticket sizes, influencing underwriting strategies and overall business mix for life insurers.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/life-insurers-new-business-premium-rises-19-8-to-rs-3-22-lakh-crore-in-april-november-policy-count-declines-1/136563241"
     },
     {
       "id": 25,
-      "headline": "Generali Central Business Cycle Fund launched under unit-linked policy",
-      "summary": "The Generali Central Prestige Plan now offers the Business Cycle Fund to customers. This individual, non-participating, unit-linked life insurance policy integrates life insurance protection with market-linked investment exposure.",
+      "headline": "Non-life insurance premiums rise 9.75% to Rs 2.43 lakh crore in April-November",
+      "summary": "General insurers recorded 9.88% growth in premiums, while standalone health insurers reported 26.67% expansion during the eight-month period. A sharp 53.6% decline in Agriculture Insurance Company's premiums weighed on overall industry growth.",
+      "category": "General",
+      "why_it_matters": "Divergent growth rates across segments can impact loss ratios, forcing general insurers to reevaluate pricing models and loss reserves for underperforming product lines.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/non-life-insurance-premiums-rise-9-75-to-rs-2-43-lakh-crore-in-april-november-health-insurers-grow-26-7/136560442"
+    },
+    {
+      "id": 84,
+      "headline": "LIC and Digital India BHASHINI sign MoU to enhance digital services with AI",
+      "summary": "LIC and Digital India BHASHINI Division signed an MoU in Mumbai to leverage AI-powered language technologies. The partnership aims to make LIC’s digital services and insurance information more accessible.",
       "category": "Life",
-      "why_it_matters": "When life insurers offer unit-linked products tied to market cycles, policyholders can participate in equity gains while underwriting expenses affect the insurer's acquisition cost structure.",
+      "why_it_matters": "Adopting multilingual AI tools can improve customer acquisition and service delivery, helping insurers expand reach across diverse linguistic demographics in India.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86912"
+    },
+    {
+      "id": 83,
+      "headline": "Marsh launches $300 million property insurance facility for nuclear energy expansion",
+      "summary": "Marsh launched a $300 million property insurance facility covering hot zone property damage and business interruption risks. The facility supports global nuclear energy expansion and day-to-day operations.",
+      "category": "General",
+      "why_it_matters": "Specialized high-value facilities allow insurers and brokers to underwrite complex industrial risks, shaping capacity management and underwriting standards for hazardous sectors.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/86918"
+    },
+    {
+      "id": 36,
+      "headline": "IRDAI may review insurers' investment rules to include gold ETFs and commodity derivatives",
+      "summary": "IRDAI may set up a committee to review insurers' investment norms and consider allowing investments in gold ETFs and commodity derivatives. The move aims to improve investment returns and potentially benefit policyholders.",
+      "category": "Regulatory",
+      "why_it_matters": "Expanding permitted asset classes could alter investment strategies and risk management frameworks for insurers seeking higher yields in changing market environments.",
       "source": "Mint Money",
-      "link": "https://www.livemint.com/money/personal-finance/generali-central-business-cycle-fund-launched-check-nfo-closing-date-and-other-details-11796663041326.html"
+      "link": "https://www.livemint.com/money/personal-finance/irdai-may-review-insurers-investment-rules-consider-gold-etfs-and-commodity-derivatives-to-boost-returns-11796740478340.html"
     },
     {
-      "id": 74,
-      "headline": "GIC Re enters global cat bond market via Lloyd's Syndicate for retrocession",
-      "summary": "Through Bermuda special purpose insurance 1947 Re Ltd and its Series 2026-1 issuance, GIC Re entered the catastrophe bond market. To ensure payouts during a claim, the Lloyd's Syndicate is utilizing cat bonds for retrocession protection to raise funds.",
-      "category": "General",
-      "why_it_matters": "When reinsurers utilize catastrophe bonds for retrocession, they can transfer peak disaster risks to capital markets, directly improving their overall loss ratio and underwriting capacity.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86839"
-    },
-    {
-      "id": 78,
-      "headline": "ICICI Life Insurance disburses over ₹660 crore as traditional policy loans",
-      "summary": "During FY2027, customers of ICICI Life Insurance received over ₹660 crore in loans against traditional policies. Sarang Gokhale, Chief, Underwriting Life & Health, highlighted a 99.31% claim settlement ratio and a 1.1-day turnaround time for non-investigated claims.",
-      "category": "Life",
-      "why_it_matters": "When policyholders borrow against traditional life policies, insurers must balance liquidity demands with long-term investment yields to maintain stable policyholder bonus distributions.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86823"
-    },
-    {
-      "id": 79,
-      "headline": "Chaucer launches specialist energy storage insurance consortium",
-      "summary": "Providing up to $100mn in capacity per project, the CHESS energy storage insurance consortium has been formed by Chaucer. Underwriting operations for brokers and clients are planned to commence on January 1, 2027, delivering material lead capacity.",
-      "category": "General",
-      "why_it_matters": "When specialized syndicates form dedicated underwriting consortia, commercial insurers can expand capacity for complex industrial risks while managing individual exposure thresholds.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86820"
-    },
-    {
-      "id": 12,
-      "headline": "RBI highlights need to adapt supervision for agentic AI, says deputy governor",
-      "summary": "As artificial intelligence shifts from an advisory tool to acting on behalf of customers, lender supervision must be rethought by the Reserve Bank of India. According to a central bank speech published on Monday, these points were raised by Deputy Governor Swaminathan J.",
+      "id": 2,
+      "headline": "RBI issues Draft Amendment Directions for interest rate disclosures by regulated entities",
+      "summary": "The Reserve Bank issued instructions on matters related to the disclosure of interest rates on loans extended by banks. Specific instructions on microfinance loans were also issued to all regulated entities.",
       "category": "Banking",
-      "why_it_matters": "When central banks modernize supervision for advanced artificial intelligence applications, financial institutions must upgrade internal compliance controls and audit trails to prevent systemic operational risks.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-needs-to-adapt-supervision-for-agentic-ai-deputy-governor-says/136530169"
-    },
-    {
-      "id": 10,
-      "headline": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
-      "summary": "In September, the confidential pre-filing route was utilized by the Bengaluru-based company to submit initial public offering papers. Approval for the public float has currently been granted by the Securities and Exchange Board of India.",
-      "category": "Fintech",
-      "why_it_matters": "When fintech platforms receive regulatory clearance for public listings, early investors gain exit routes while the firms face heightened disclosure standards and market scrutiny.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/stockgro-parent-assetgro-fintech-gets-sebi-nod-to-float-ipo/136531810"
+      "why_it_matters": "When a regulator proposes disclosure changes, banks must adapt their transparency practices, which can influence customer acquisition costs and credit demand in retail segments.",
+      "source": "RBI Press Releases",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150"
     }
   ]
 }
