@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "stories": [
     {
-      "id": 82,
-      "headline": "IRDAI may dilute proposed insurance distribution reforms",
-      "summary": "After facing pushback from insurers, banks, brokers and foreign investors, India's insurance regulator is considering diluting parts of its proposed overhaul of how policies are sold. Three industry executives reported these potential changes.",
+      "id": 101,
+      "headline": "Irdai may ease proposed insurance distribution reforms following industry pushback",
+      "summary": "The insurance regulator may ease proposed distribution reforms after receiving pushback from the industry. Stakeholders had raised concerns regarding the potential impact of the draft changes.",
       "category": "Regulatory",
-      "why_it_matters": "When regulators consider softening proposed distribution rules, insurers and distributors could alter their compliance strategies and commission planning to align with the final framework.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86939"
+      "why_it_matters": "When a regulator reconsiders proposed changes due to feedback, insurers and intermediaries must adjust their compliance planning for new distribution rules.",
+      "source": "Outlook Money",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdUZWSkhpV3djcldsQU5vc0ZxVzBTUlU3VVFFUFc2NEVFY3NXRnh2RmdhVzQ2QmZtc0IxZkJqek9MdHRJNk1nb21QNzROdFdxeTRwSkhxSmFGMHdJM3FNaXZpNTBKcXRMT3FnTVVBbWlXSHVqbVJ6b0MxMGNDa0VtaFNNRmZlaGNtRXZzcVNMM21qYVlFb3hYdWV0c2FIejBjeXBScnBOQXpCMEYxZUM4SGV6OGstQzVBOFFsTHQyNnhUd9IBzwFBVV95cUxQQ09jTW1qbkFybWVwNkNqMUluSE5udjVQV190RG5qa2ZfYTY2aUZmVVVpczRKd1p5MmZucmVpNDFZX0ktOER4YW9Jem5FRW91NUFEQXlxOU1vNzFMOGZmQmRuSl9MWUd1bHV6ZGprTnhUYVE2NThZOFhpVzJNSUlMdkRPVkJkMUgyMy1IeW95N0JMQldfQm9HWUZ3T0ptcHJZY3V1MWVFMFNya0NEY2g5aVBrblNseTFEOU9ocU9OalpweGVPVXVEYU1BQjFpbEk?oc=5"
     },
     {
-      "id": 89,
-      "headline": "IRDAI sets up panel to overhaul insurance agents training",
-      "summary": "IRDAI sets up a panel to overhaul insurance agents training and examination framework. The committee will review existing standards for insurance agents across the industry.",
-      "category": "Regulatory",
-      "why_it_matters": "Changes in training frameworks could affect how new agents enter the market, influencing acquisition cost and overall distribution efficiency for life and general insurers.",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUXNvaW9UekJjRG53Z3ZaT0M4NWxHdnljUGl2WUlSWTJiT0U2QTBiUzJOVzRhVHk0RlpSMmxlZVozZmVHUzVSTnV5b0tGc0llMXRBeV9iV3FRUnZJZ1dVdHNPc3JyTDRHVFhuODdyemlKQ1R6bHdBbjhOQTdESHd3aEQxanR3eEwyWW9hVXBSQ2Y0RTJnYzNsN1gtc3cybW9rUWlnTjg2d0ZJT0RwUFFVY29SVG9acGZoa1JqX0drUGVyWTBQRWtXa2xER1pBa2loM05ac0FYN3FTOWxm0gHcAUFVX3lxTE5Rc29pb1R6QmNEbndndlpPQzg1bEd2eWNQaXZZSVJZMmJPRTZBMGJTMk5XNGFUeTRGWlIybGVlWjNmZUdTNVJOdXlvS0ZzSWUxdEF5X2JXcVFSdklnV1V0c09zcnJMNEdUWG44N3J6aUpDVHpsd0FuOE5BN0RId3doRDFqdHd4TDJZb2FVcFJDZjRFMmdjM2w3WC1zdzJtb2tRaWdOODZ3RklPRHBQUVVjb1JUb1pwZmhrUmpfR2tQZXJZMFBFa1drbERHWkFraWgzTlpzQVg3cVM5bGY?oc=5"
-    },
-    {
-      "id": 29,
-      "headline": "India life insurance industry seen growing 9-10% in FY27",
-      "summary": "Retail Annualised Premium Equivalent for FY27 in India's life insurance sector is projected to see a growth of around 9-10%. Significant challenges and a decline in retail APE by approximately 5% year-on-year were indicated by recent performance in November.",
-      "category": "Life",
-      "why_it_matters": "Slowing retail growth rates could impact top-line projections for life insurers, prompting companies to re-evaluate their underwriting cycle and sales strategies.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/indias-life-insurance-industry-seen-growing-9-10-in-fy27-as-november-slowdown-weighs-on-outlook-report/136588372"
-    },
-    {
-      "id": 15,
-      "headline": "Health insurers face test of renewal persistency",
-      "summary": "In November, premium growth among health insurers slowed to 11.3 per cent year on year, which is around half the pace recorded in October. Growth began to weigh as the high base created by last year's post-GST demand surge took effect.",
-      "category": "Health",
-      "why_it_matters": "A sudden drop in health insurance premium growth may challenge renewal persistency metrics, forcing insurers to monitor policyholder retention closely in upcoming quarters.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/health-insurers-face-a-test-of-renewal-persistency-as-post-gst-boom-fades/136603583"
-    },
-    {
-      "id": 97,
-      "headline": "BHASHINI partners with LIC to bring Indic language AI",
-      "summary": "To bring Indic language AI to insurance, BHASHINI has partnered with LIC. Voice-first multilingual artificial intelligence capabilities are aimed to be introduced to the insurer through this initiative.",
-      "category": "Life",
-      "why_it_matters": "Adopting multilingual voice-first artificial intelligence tools could help life insurers expand policy access across diverse regional markets and improve customer engagement.",
-      "source": "Analytics India Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGVYZkVJblZCdE5fSG11U1N5NFowSDBfaUZuVVhPNTB5OGJXTUxUT3ZzZnJ3dUpydEM2aWlHUzI2RmlLTmVYMHIzLUVmMTlIczZCaU5faWFmNEc2VE1QcUJQMUwyeXF3aXBSSTBsSmxFcFZDTFFzcmJsd0xzYkhCY3VEc19Hd1lXSmVpM0VoZlZ0azRNZS1GWFRkSXdOcGozVDhDc0ZnblU?oc=5"
-    },
-    {
-      "id": 83,
-      "headline": "AM Best upgrades credit ratings of ICICI Lombard",
-      "summary": "AM Best upgraded the credit ratings of ICICI Lombard General Insurance Company Limited. The ratings reflect the company's very strong balance sheet strength, strong operating performance, and appropriate enterprise risk management.",
+      "id": 96,
+      "headline": "Global watchdogs make fresh bid to scrutinize AI insurance risks",
+      "summary": "Insurers' business models changing with artificial intelligence will be the focus of the next special report, according to Gerry Cross, Secretary General of the International Association of Insurance Supervisors. Exposures to artificial intelligence liabilities, cyber liabilities and cyber threats will also be examined in this report.",
       "category": "General",
-      "why_it_matters": "An improved credit rating could enhance market confidence in the general insurer's solvency position and support its competitive standing in commercial underwriting.",
+      "why_it_matters": "Increased scrutiny from global bodies could force carriers to reevaluate their underwriting cycle and risk models for emerging liabilities.",
       "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86935"
+      "link": "https://asiainsurancepost.com/archives/86965"
     },
     {
-      "id": 38,
-      "headline": "RBI proposes tighter loan rate disclosure rules from April 2027",
-      "summary": "Requiring banks to specify benchmarks, spreads and reset frequency for floating-rate loans, stricter loan rate disclosures have been proposed by the RBI. Starting April 1, 2027, lenders may also have to publish current and quarterly interest rates across loan products.",
+      "id": 103,
+      "headline": "Godfrey Phillips India received 2.20 billion rupees against fire insurance claim",
+      "summary": "Against a total fire insurance claim of 3.44 billion rupees, Godfrey Phillips India received 2.20 billion rupees. Following the incident, the company disclosed the partial recovery of its property claim.",
+      "category": "General",
+      "why_it_matters": "Claim settlement recoveries of this scale directly impact the loss ratio and financial reserves of corporate property insurers.",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVnJ2bmFnWElRa3BfdkxRWjdmSVExeEFQa1JEenFveTRzMXNERVFpbVhzOXNEWUpSZHVFUnJsNjFPX0phY09hdGZWYVVhZnlONmJFUXM1UkFVYUtTbExFSkE5VjhZVUVfVnYwX1pJVGY5Q01qREl2dE5aWTMwSG9YR2o2RmNTb2R3dXVoeDZndWxaUlppLTE1QS1rRTZoMmNldGE2ZlQ0cTNaV1o0cWZHeEJ1aERSMlJVZTJmWE5BN2dLdk82eFhnREpLRXd0V3J6Y1lOUFlFTmRSUXRraERDV3JlWG5UZ1NNejBBNEpqdmFfenY5SkljVEt1NmxMMVE?oc=5"
+    },
+    {
+      "id": 109,
+      "headline": "MP woman denied insurance claim after husband’s death, Tata AIA claims he hid kidney disease",
+      "summary": "A Madhya Pradesh woman was denied an insurance claim following her husband's death. Tata AIA stated that the policyholder concealed his kidney disease and dialysis history.",
+      "category": "Life",
+      "why_it_matters": "Strict underwriting disclosures and medical history verification remain critical for life insurers to manage mortality risk and contest fraudulent claims.",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxOa3cySGs2cnVfeUpxbGxjcEdNekExc1l0V29zR1ktRUFLYWtrMVhsRWlfSWxRR2ROZGpOZjJHSWZhaXpyRGdfOVBlRUV0bTZkeVBwRkpUd3E5MWt3ZGoybWdUYzk4QWlZSmtieVFfcmx2T0xsX0dvR0RLTXJXVWo3NWIycGExUWpBRkhFWmJkcGdvNk56QmhIQ0ZiTlZaVjRWWWpIbi1VSFZqNTZCYm4yV0JmMlU5WFN4ZlloT29UbmRGRU5hc1ZSVWU0Y0tYWndnRXpzelVFejZPaUZFRFFqV2UtTENPTlpweVBLQk9vRmFNMURqZXZrRTdKbXdITmdIdXg4THRMSG9TQVZ5aUt1TjJ1M0xpVjZPWXFUSno5cVV4Z3ZZY0YzZEQ0NENyOXJWbFJpNzJmRVgxUWtuXzd1dVpUTml6Sl96SVRrZlBXRW9hRHl1NXVTN3JjMG5JTHE0ME5yaXdHX1U4Z0V2M2ZpQURQY1ZQUXZKaEVGd1FLZ2c4NEhqMUYwLXltMVZnWlVNb0VvWVh2elJOa3NuVlHSAaMDQVVfeXFMTXNETHhyTnNDa19fR0hyem5ISjMyRlJEWWk5RmJBN20zcm9UVGJiakNoVzhsYlVtRU9aa0g5eU4yNllIRkZaVm5fWEU1NnFkVXRaOXFBXzZ5R0pkWFhQajU5ZVRpRkNPSmZxbC1HSGZzQ0VjelFCbjlubU1rS0xUVEk1QjU3dEcwRWxXTEtFWWVfNWUwSGo2THlIVEgySUhFdFlpZkJrLVZJS3NFT3dRUnVpZXk1NWl3c2p5LVFEcWIwM3ZCYmNRaDFTY045SlR0blVDRTJvTVlMSVZXVUNPNXVqR0NWYmhGRHQtM1pNZlZYQlN6dEd1dl9jRWkwSzBHZzJYbkdNSTZTSFU5Qnc4TDViak1QeVIxTjdfSUNiU3pWX3JneVUyZ20tSkowTnh1VjN6M05faFE2OXpUZjRJSUg2ODI3QTl0d1FFbWRjbGozTmZ1NE1kZDVxQlA2RVBLSkNidlVpLXNMTzZ0WnlZTUhUNGNyeEUxcmlRWGJVTG5kbDV1eDZoYmgwVTdmTjdMeENYeVBPQ0l2Q2ZIYmJOakNDc1k?oc=5"
+    },
+    {
+      "id": 105,
+      "headline": "UP widow wins 9-year insurance battle after company rejects claim over breadwinner status",
+      "summary": "Arguing that her unmarried son was not the family's breadwinner, the company had previously rejected the claim in a nine-year insurance battle won by a Uttar Pradesh widow. A payout of 5 lakh rupees with 7 percent interest was ordered by the consumer forum.",
+      "category": "Life",
+      "why_it_matters": "Legal precedents regarding claim validity can increase litigation costs and force insurers to review their claims settlement guidelines.",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQbms5cUZiVkFrMDVFZXpNckJheW0tdmZjcDVlak9zSThXVk1udXV3NmFuYmd6M3BrQWFHT2cwU3RWcThmNjkySXFucGFZekl0TkhPUFgzTlVham54ZzFMSUcxd20tQ292ZFFELUtlaDVtRTdELVoyX0lYZUhQRW5ZOEt4cHltWGJ1UmFYV19LSVJvZ1Z1OVFpSzhOQ1JPVHN1LUd3QlNUSW05NEZuUmctNEkzUzdTS3RlZWtCR2Qyay1RMkx4TG9EcVBYWm1XRGRvV0FZcWUyd1FKeTFrakp2NjU4dld6NzQzb0Z6aWtOMTVnTlJ2MnJVSGRmY1cwZ1ZLUlpUbFhna1h1dWhWbHY1UFcyOUx2bUZNWnBIVlF1anZXU0ZGLTFzSXhaWDJTUzNZLTJYaGFhcW4tdEtvMTZyTklxTEZYdm8wNldpZDRB?oc=5"
+    },
+    {
+      "id": 106,
+      "headline": "Punjab widow's Rs 2 lakh insurance claim rejected over unpaid Rs 12 premium",
+      "summary": "A Punjab widow faced the rejection of a 2 lakh rupee insurance claim due to an unpaid 12 rupee premium. A consumer commission intervened to examine the dispute regarding the lapsed policy.",
+      "category": "General",
+      "why_it_matters": "Consumer disputes over minor premium shortfalls highlight the need for clear communication on policy lapses and grace periods.",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNUElyX0ZWRmdvWWl1c0tld0tVb2k1M1dua2ZjVjhXTXI0c1FlRURIT2dxcFZueUZyTUV3M0pkZUR4V1FhT1FPb2xUZ2txUHVPbG5OYVFSLWNjYl9iMzhGaV9RYUFEdEpIMEVybVJKaFFWWEEzanh5TmptWmthbE1vY2w5Y0xzYjJxbGJFUURLRU9KazlMdU42OS1NS1ZXel9EZWg0b0NWMkxJZU5CTXo5cFNEZDJmMER5N2laTHNCLUxRSk5nY2tLc0tpVlNrTGE4MmlXUFhhMWVncFRnX3dyUU11ek1SWWRXOW5BUE9sbF9TR3F6XzA5bm11WGt5YWJqMzFvODZFVzlMdWFCS29LNFlZekF2ZjNkeUI4U2pxNjlGc2FGclNXWHByMlRiRHJxVFFCNHZrRW1Xc0tnVnpqaWR4SklMZjBMR0ZLVXFjNDZDeTlkMnYwTG9XbHJyVkNXS1lwVmFfODF0LWhGTjF0VTFzT1IyR1ZSTGwzNUxZcno4bTFXZVJkbU14MlZDcnRZZ3hDY0dHcnR2UWNwYlU40gGkA0FVX3lxTE5HOW9QWEV5bEF2R1JSRTd2VDR1UHRWNjA4NVQtM3FCSmFiQzBPNmRuZTZjdk03TUVWTURpRFh6ckNmRkhuRV9FMGRVREFUR1lac3hlQVlxZ0xpOXBENnVqckJwZ2NvYXl3bjFUeEdqZEVPcUtoRk85Qy1xdFgyRTQ1ZF9mdXdQVHZBNFBaNWQ4a2FUazd2cmlIMWotZDVyQTdDSEh4Sm9YN3l6MEJfejFIZ0hkdzZHel9WMDZYa01RMVpNZTBrVGVWOGlnRFMtRmg5Uk12WFIzSFZGTlZTTnhRby0wSTZmdGZLYU8zYlBPOFVRMGdmX21iclY3c0NxcHJ4MHFnb1NrS09uRll4dk5aU2kyS3ROQnl1MnljeFBsdzVvQmdsRjNyTi1Wem9qaDZZMWIyUHNBdlc2V2swVkVTQXktNzBkXzZrT3Y1Nkw3aEJKdG5pdmNWUnhZWmNyeE9hU2hCWlVvdUlONS1kS2VsRS1Pb2pzRm9FMlJqOE1MN0ZTcGRaOWxRVkN6UVd4bGpiNDBMalBPNDRoelRCeG04Q0NNcQ?oc=5"
+    },
+    {
+      "id": 18,
+      "headline": "RBI issues AI framework for financial sector, signals possible regulations",
+      "summary": "For the responsible adoption of artificial intelligence in the financial sector, a comprehensive framework was issued on Thursday by the Reserve Bank of India. As artificial intelligence usage grows across institutions, the central bank signaled the possibility of introducing formal regulations.",
       "category": "Regulatory",
-      "why_it_matters": "Enhanced transparency mandates could require banks to upgrade their core lending systems, changing how retail borrowers evaluate floating-rate credit products.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/rbi-proposes-tighter-loan-rate-disclosure-rules-what-banks-may-have-to-tell-borrowers-from-april-2027-11796829859448.html"
+      "why_it_matters": "Regulated entities must prepare for potential compliance burdens as guidelines on artificial intelligence adoption transition into binding rules.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-issues-ai-framework-for-financial-sector-signals-possible-regulations-as-adoption-grows/136621807"
     },
     {
-      "id": 76,
-      "headline": "PhonePe's changing business mix offers investors a new IPO story",
-      "summary": "As lending and merchant services gained ground, the fintech turned profitable in H1 FY27. Ahead of its proposed public listing, this shift reduced payments' share of revenue.",
-      "category": "Fintech",
-      "why_it_matters": "Diversification into lending can improve margins for digital payments firms, creating a more attractive valuation profile for upcoming fintech public offerings.",
-      "source": "Mint Companies",
-      "link": "https://www.livemint.com/companies/news/phonepe-turns-profitable-h1-fy27-ipo-plans-lending-revenue-growth-11796797977530.html"
+      "id": 17,
+      "headline": "ICICI, Canara Bank, others hike FD rates following RBI's policy move",
+      "summary": "Following the Reserve Bank of India's decision to increase the repo rate, interest rates on fixed deposits were raised by several public and private sector banks. On select investment tenures, depositors can now earn higher returns.",
+      "category": "Banking",
+      "why_it_matters": "Higher deposit rates increase the cost of funds for banks, which can pressure their net interest margins in a competitive lending environment.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/icici-canara-bank-others-hike-fd-rates-following-rbis-policy-move/136622115"
     }
   ]
 }
