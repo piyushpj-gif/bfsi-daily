@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "stories": [
     {
-      "id": 57,
-      "headline": "IRDAI Imposes Rs 2 Crore Penalty on HDFC ERGO",
-      "summary": "The insurance regulator penalized HDFC ERGO for charging loan customers 20% to 70% above filed rates under the Sarv Suraksha Plan. HDFC ERGO also paid Rs 44.76 crore to its corporate agent HDFC Bank.",
-      "category": "Regulatory",
-      "why_it_matters": "When regulators penalize insurers for excessive pricing and distribution practices, compliance teams must review underwriting controls and partner commissions to avoid financial losses.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86986"
-    },
-    {
-      "id": 59,
-      "headline": "ICICI Prudential Mutual Fund Gets IRDAI Approval for HDFC Life Stake",
-      "summary": "ICICI Prudential Mutual Fund received approval from the insurance regulator to acquire up to 9.95% in HDFC Life Insurance Company Ltd. The acquisition involves a significant stake in a major life insurer.",
+      "id": 83,
+      "headline": "ICICI Prudential Mutual Fund Secures IRDAI Approval for HDFC Life Stake",
+      "summary": "Approval was granted by IRDAI allowing ICICI Prudential Mutual Fund to buy a stake of up to 9.95 percent in HDFC Life. Within six months, this acquisition must be completed.",
       "category": "Life",
-      "why_it_matters": "Institutional stake acquisitions require careful regulatory clearance, so this approval could encourage further cross-holding investments within the financial sector.",
+      "why_it_matters": "When a major fund manager takes a substantial equity position in a life insurer, regulatory oversight ensures the investment complies with ownership limits and long-term solvency requirements.",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWHRJZ2N6YXFHLTItOFBHVEhRcmpuVzNtRVdSSl9DUkYyWjFlMi1Ra21LY3liT0R4cEhuc3FlLWFLcmlfVHNzOGRHMGtlSmxmWHVrUkxaSWdvYmxpa0pNUWhEa0pMZFlNa3I4V0FSOUphRXJLb1l3LWRvaC1xby15Q253LVdSdlpuNDRFTVAtRVkwODEtWmNBbkg3VjlKZS1sdWtnTzJjWGoxbjd0NHZUS2p4V2R4ZGotbG0yUzV0ZkFUeXNvTjkweEZJNnVVMTBRN3ZUVzZBYmszdW1nd010S0xUTDk?oc=5"
+    },
+    {
+      "id": 85,
+      "headline": "IRDAI Fines HDFC Ergo ₹2 Crore for Overcharging and Orders Refunds",
+      "summary": "The Insurance Regulatory and Development Authority of India fined HDFC Ergo ₹2 crore for overcharging policyholders. The regulator also ordered the insurer to issue refunds to affected customers.",
+      "category": "General",
+      "why_it_matters": "Regulatory penalties for pricing errors can increase compliance costs and compel general insurers to overhaul their premium calculation systems to protect consumer interests.",
       "source": "Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA4RGduUWRiT0Zha05RQkRBYkFoRkVzU1RCb1c0Mjdha1RCSW81bDNQb3czQlFWZmJLTUdF?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1jekVPcGIzN0RZbWF4dFBQMDFLaExhYzN2b2JIVUdZWUV2STNYS1daZHI1aWUyQ2ZsYXdB?oc=5"
     },
     {
-      "id": 60,
-      "headline": "IRDAI Clears ICICI Prudential Mutual Fund for ICICI Lombard Stake",
-      "summary": "Up to a 9.95% stake in ICICI Lombard has been cleared for acquisition by ICICI Prudential Mutual Fund by the insurance regulator. Building a substantial holding in the general insurer is permitted by this approval.",
-      "category": "General",
-      "why_it_matters": "As mutual funds take larger positions in non-life insurers, monitoring ownership thresholds helps maintain transparency in the insurance underwriting market.",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbTJNZ2FUVXdNT2tsbjF0MDhKRFdBSVBERkhUSmNJbE9tWjNXY2Y1VHRCTGlLc19sVHhkU0VBb2dGSVlyNXFzQnc4NXpLVTEwN09hWWZUcl9JLW1OYUo3YmtldkdfdGdGX0EtR19uYmQtRGhFNnNERjlITDdCeTlQbUtiQ05qd19Ic2o1bEZJUHVnMzBuaU1DT0w0SzJaWmxrQVJxWUFiN0hlS2hrTElpUlp5emY5RW4tMmZYSXFqS3ZlS0VwaEtvVEpvMFVseVFhYVI3WnI0ZkNxdjlKV3lSY01pOW1qUdIB6wFBVV95cUxOa2pXWGdfQ0FrYkRhTW5pX0xUS0J4UU5keU5hRW5IakdlMmwxNzlvZ045RmFxZ1VJMlN2Rjg3a2Q2SWJ5WFRaOHFES0JjRzJMcGw5OFh2VjIwVmswcldXQlFMdVN2RzM5YmJORTlQRmE2U0RnT05DUFlpMFpHOFNjUlI1eUd4bnRMTEplM0lLNlR4S21kXzVQenJjV090ZVRwRy1paWowMzdaVC1ESy1nS0l6VWNNWENRamY2czk1R0VGanZWSW1SSGpKOXFQaDFPNkMzUF91SjJzS3hhRjEtc3YtRkFwTy1ONkdZ?oc=5"
+      "id": 40,
+      "headline": "Seven Major Insurance Rule Changes Take Effect Before End of 2026",
+      "summary": "India's 2026 insurance reforms introduce stricter penalties for mis-selling, seller identification requirements, and tighter cybersecurity rules. Additional changes cover a policyholder protection fund and clearer motor policy pricing.",
+      "category": "Regulatory",
+      "why_it_matters": "Comprehensive regulatory overhauls force insurers to update underwriting and compliance frameworks, directly altering operational costs and customer protection standards across the industry.",
+      "source": "Mint Money",
+      "link": "https://www.livemint.com/money/before-2026-ends-7-major-insurance-rule-changes-every-policyholder-must-know-motor-rules-penalties-and-more-11797164742349.html"
     },
     {
-      "id": 56,
-      "headline": "Go Digit Faces Rs 204-Crore Arbitration Claim from Girnar",
-      "summary": "Girnar has brought an arbitration claim of Rs 204 crore against Go Digit General Insurance regarding unpaid brokerage. The claim has been categorically disputed by Go Digit, which stated that no amount is payable against the invoices.",
+      "id": 93,
+      "headline": "Out-of-Pocket Health Spending Falls as Health Insurance Coverage Rises",
+      "summary": "Families experienced a decline in out-of-pocket health spending alongside an increase in health insurance coverage across India. This trend is highlighted in a National Health Authority report.",
+      "category": "Health",
+      "why_it_matters": "Shifting consumer healthcare expenditure patterns can influence health insurance claim ratios and prompt insurers to redesign products for broader market penetration.",
+      "source": "Jharkhand State News",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR1dBY20yMlR6djRleERZUzhkeWNrOEJrbGVYc1FuOEVHVXJtZS1YOFd3MXlBbjJfNjZzWVJKTlpna2J5SlJ4NnlfRGFmMXJzQ0hPX0NFU3V4UmxGY2I0QUZTalVLaGg4TWdKNHl5LUZzZWtOZGtVWXVnSzRhaFpBM1JPbHBRVGR5V3MyY2NtaVptTndXR3lUUTlNbW4xV3JEbFUzdnVfVkhlMTR2TXBicG1BMHBUSzhZR083SUY1b1BhT1BxbXhrY0hQTGRqNDdRTEd1V3l6VU5DSzdEMzhhT2YtemFaOEhVWXFjdnpldXU?oc=5"
+    },
+    {
+      "id": 88,
+      "headline": "Mother Arrested in Andhra Pradesh for Son's Murder Over Insurance Payout",
+      "summary": "A mother was held in India over her son's murder for a Rs 69m insurance policy. The case highlights fraudulent claims investigated by authorities.",
+      "category": "Life",
+      "why_it_matters": "Fraudulent death claims directly inflate loss ratios and compel life insurers to strengthen underwriting verification protocols and beneficiary screening procedures.",
+      "source": "Gulf News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWNwWlA5LWNZODZXRGdkSWVhZHlCamI1Y2hvSVFYaVJOM2tHQVdsMGhjaDVBLU5TTU9WUWNJTUNwbFJ6dVIwXzNJRzBGMnl5MEpIaUtzazNvSEl2eW5BYzRLaXJIakZmcG8zYnFjcTZkUm5XaVd6R1N1dm1Bd3piY1BMeWt0aFJMY2c4VDc5QVFMR3VwY0laamlEUWRkNjllQnVTNEtENNIBvAFBVV95cUxPdE0xdjV0U05tR0tDVGtNRU5rZHNVVU5LTzk1T0s2ODM3ZEVESGFOTGsyb1pzcWFuY0Y4RDZPbEFFejNXX2VtN3E2S3FOaml3T3RhZGNNY0ZTUnUtRnNoalNSc2c3Q2YtWHQwOGxQb3B1NkZhMUJJSEFYY2FFOUdjcWVySHBDS0FIOGhDMXFVZlM1UTQ3TU5QbG1oMExKWGxBSHpLdktUQXM3c1ZNU19iMF9GeTcxU1YyMlFVXw?oc=5"
+    },
+    {
+      "id": 79,
+      "headline": "India's Road Deaths Reach Record High of 1.85 Lakh in Year 2025",
+      "summary": "During 2025, the annual road death toll in India reached a record high of 1,84,769 fatalities. Representing 25.9 per cent of total accidents, hit-from-back incidents formed the largest share.",
       "category": "General",
-      "why_it_matters": "Large brokerage disputes can impact an insurer's loss ratio and financial provisioning, making legal risk management crucial for general insurance firms.",
+      "why_it_matters": "Surging road fatalities can severely impact motor insurance claims frequency and severity, forcing underwriters to reevaluate premium pricing for commercial and private vehicle policies.",
       "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/86991"
-    },
-    {
-      "id": 69,
-      "headline": "IndusInd General Insurance Launches Wedding Insurance Cover",
-      "summary": "IndusInd General Insurance has introduced a new wedding insurance cover product to the market. The policy provides specialized protection tailored for wedding events and ceremonies.",
-      "category": "General",
-      "why_it_matters": "Expanding into niche specialty products allows insurers to diversify their portfolios and capture growing consumer demand beyond standard motor and property policies.",
-      "source": "Campaign India",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeXZSZUN2T3liRy03MWhNeHFoT25yX0w0QkR2T3RCZml0VU9weExLNlYyaFhMb1NibVI3ek9rREpMNUZycnZKdzNQTHVvdGxOSXAxcHBPMmlqSUtnWjZuZ0R3QlBRZzNaVF91bVU5aUhqVzZfb0p1TVNmWWtPNWdQa2Rid0IzSTJhWVB2ay1yWkVGUlBRYUFKNmhLbnFPX281a25YbHVhMkVSSVpUOHMwaWtfcl84ZFliX043S0dGMFk?oc=5"
-    },
-    {
-      "id": 67,
-      "headline": "India’s Insured Population Jumps to Nearly 40 Crore in a Decade",
-      "summary": "A recent report states that India's insured population has jumped to nearly 40 crore over the past decade. This growth highlights expanding insurance penetration across the country.",
-      "category": "General",
-      "why_it_matters": "Higher penetration rates can drive long-term business growth for insurers, prompting companies to scale up their underwriting capacity and distribution channels.",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxQVThnWUVtbElzODg4N2M1dm02NFdoME12RnV2UjRSNEF1NHI1Nk5vT2RlcTh0MWFTZVlqLVdibmVfaUI2N1pzM1BwSlh6QjdITWNYd0RUMjB3SlhQTGVDdVlWdFNNcDRjUTVyVHBhWDJDa3Z5ZllsUV9ja0x6TDVUUnR5RWVNSG1jS3dTVFRBZ0Nqa1JOUm1vUG9iR2gzYk5ENUZQUVRlWGNWcDBubDZKQ1l4dFd1ZmJLZVhGTjNEaXljUi1TakNkcXBBd2s2MEFDQkN0aDZ4VE0wSHBzaG1HbWVOUkFZdlRXTXVpWU9ZWXVxbDdYdVhaZTlDSHdDZlEwYlNGLWV6TnRyX1RXcFh1WmlhaW5ISjBGZ2ppNi0tT2hYQmt0OXBSSFFheXdib2VwMjJQUEFXVVNWWDQyV3dqZFQ5M3pUam52V2MtVTVZMHVKWkw4OHU1RnR6RDJ1aGhlNE0wSTN0Nl9WX2phTmhNQURhVENwaEYyUmduR01QUDFnQTdWLVlkWFRkT0FWUWFsZldiQVVCUk9zMkpxZkdUbVRCNzd0WGQxQnVGUDJqMUJXTVlaeHBuVWdIcVdjUzBpUlduUWZkTTQxOUhtc0szVWhHcTB1RTAw?oc=5"
+      "link": "https://asiainsurancepost.com/archives/87001"
     },
     {
       "id": 3,
-      "headline": "RBI Issues Draft Amendment Directions on Internal Grievance Redress",
-      "summary": "The Reserve Bank issued draft amendment directions regarding the Internal Grievance Redress Mechanism for regulated entities. The central bank emphasized that effective grievance redress is integral to consumer protection.",
-      "category": "Banking",
-      "why_it_matters": "When a regulator moves from draft to final rules, financial institutions must update their customer service processes to maintain compliance and protect consumer confidence.",
+      "headline": "Reserve Bank of India Issues Draft Amendment Directions on Grievance Redress",
+      "summary": "The Reserve Bank issued draft amendment directions on the Internal Grievance Redress Mechanism for regulated entities. An effective mechanism remains integral to consumer protection and customer confidence in the financial system.",
+      "category": "Regulatory",
+      "why_it_matters": "Proposed grievance framework changes require banks and financial institutions to upgrade internal dispute resolution systems before final implementation dates arrive.",
       "source": "RBI Press Releases",
-      "link": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187"
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187"
     },
     {
-      "id": 47,
-      "headline": "Whistleblower Flags Data Privacy Risks in PNB Truecaller SMS Deal",
-      "summary": "Transactional alerts of Punjab National Bank were routed through Truecaller by Tanla subsidiaries without required approval, according to allegations from a whistleblower. Concerns regarding data privacy, contract compliance, and billing were raised by this arrangement.",
-      "category": "Fintech",
-      "why_it_matters": "Data privacy breaches in customer communication channels can trigger regulatory scrutiny and operational risks for banks outsourcing critical messaging services.",
-      "source": "Mint Companies",
-      "link": "https://www.livemint.com/companies/news/pnb-customers-banking-alerts-routed-through-truecaller-whistleblower-flags-data-privacy-risks-in-176-crore-sms-deal-11797057074459.html"
+      "id": 13,
+      "headline": "Shriram Finance Raises Fixed Deposit Rates by Up to 40 Basis Points",
+      "summary": "An increase of up to 40 basis points was applied to fixed deposit rates by Shriram Finance. Bringing the annual interest rate to 8.25 per cent, the 31-to-60-month tenure received the largest increase.",
+      "category": "Banking",
+      "why_it_matters": "Upward revisions in deposit rates can increase the cost of funds for non-banking financial companies, narrowing net interest margins across retail lending operations.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/shriram-finance-raises-fixed-deposit-rates-by-up-to-40-basis-points/136714170"
     }
   ]
 }
