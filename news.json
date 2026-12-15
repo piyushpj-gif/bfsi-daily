@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "stories": [
     {
-      "id": 83,
-      "headline": "ICICI Prudential Mutual Fund Secures IRDAI Approval for HDFC Life Stake",
-      "summary": "Approval was granted by IRDAI allowing ICICI Prudential Mutual Fund to buy a stake of up to 9.95 percent in HDFC Life. Within six months, this acquisition must be completed.",
-      "category": "Life",
-      "why_it_matters": "When a major fund manager takes a substantial equity position in a life insurer, regulatory oversight ensures the investment complies with ownership limits and long-term solvency requirements.",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWHRJZ2N6YXFHLTItOFBHVEhRcmpuVzNtRVdSSl9DUkYyWjFlMi1Ra21LY3liT0R4cEhuc3FlLWFLcmlfVHNzOGRHMGtlSmxmWHVrUkxaSWdvYmxpa0pNUWhEa0pMZFlNa3I4V0FSOUphRXJLb1l3LWRvaC1xby15Q253LVdSdlpuNDRFTVAtRVkwODEtWmNBbkg3VjlKZS1sdWtnTzJjWGoxbjd0NHZUS2p4V2R4ZGotbG0yUzV0ZkFUeXNvTjkweEZJNnVVMTBRN3ZUVzZBYmszdW1nd010S0xUTDk?oc=5"
-    },
-    {
-      "id": 85,
-      "headline": "IRDAI Fines HDFC Ergo ₹2 Crore for Overcharging and Orders Refunds",
-      "summary": "The Insurance Regulatory and Development Authority of India fined HDFC Ergo ₹2 crore for overcharging policyholders. The regulator also ordered the insurer to issue refunds to affected customers.",
-      "category": "General",
-      "why_it_matters": "Regulatory penalties for pricing errors can increase compliance costs and compel general insurers to overhaul their premium calculation systems to protect consumer interests.",
-      "source": "Howl.Link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1jekVPcGIzN0RZbWF4dFBQMDFLaExhYzN2b2JIVUdZWUV2STNYS1daZHI1aWUyQ2ZsYXdB?oc=5"
-    },
-    {
-      "id": 40,
-      "headline": "Seven Major Insurance Rule Changes Take Effect Before End of 2026",
-      "summary": "India's 2026 insurance reforms introduce stricter penalties for mis-selling, seller identification requirements, and tighter cybersecurity rules. Additional changes cover a policyholder protection fund and clearer motor policy pricing.",
+      "id": 96,
+      "headline": "IRDAI Fines HDFC ERGO ₹2 Crore for Violations",
+      "summary": "The Insurance Regulatory and Development Authority of India fined HDFC ERGO ₹2 crore for charging excess premiums, mis-selling, and making improper payments to HDFC Bank. Moneylife reported the penalty following regulatory findings against the insurer.",
       "category": "Regulatory",
-      "why_it_matters": "Comprehensive regulatory overhauls force insurers to update underwriting and compliance frameworks, directly altering operational costs and customer protection standards across the industry.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/before-2026-ends-7-major-insurance-rule-changes-every-policyholder-must-know-motor-rules-penalties-and-more-11797164742349.html"
+      "why_it_matters": "When a regulator penalizes an insurer for mis-selling and improper payments, compliance and bancassurance oversight could face stricter internal audits across the industry.",
+      "source": "Moneylife",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYUlETXQySDZsV1RpdDE4ZUJLVzV5bThZWXhnR25Xc2FBVzBnSE9USmFrSi1tbE5ueXF1OFZ1ZFRyR184b1Z5VE5NMmZNbGVJT1B3ZHBTVzZOZzVXWW5XM2hGcmNPQW5wWHFkc1pZS19rTGdGdVhWOGttSnBjajBSdFhjM3JOLTNjSHZMQ3NOWndJS0FvVXQ2UGVXNnNldGpNQ3BBNUIyeWxJZ1k0akt6T1dxNlM4N1hheVg5TXYzM3o2VUlIS0Z4aWJqYVNqRUhFSGpDS1pGNlI5NXFuTlU3cm1EUQ?oc=5"
     },
     {
-      "id": 93,
-      "headline": "Out-of-Pocket Health Spending Falls as Health Insurance Coverage Rises",
-      "summary": "Families experienced a decline in out-of-pocket health spending alongside an increase in health insurance coverage across India. This trend is highlighted in a National Health Authority report.",
-      "category": "Health",
-      "why_it_matters": "Shifting consumer healthcare expenditure patterns can influence health insurance claim ratios and prompt insurers to redesign products for broader market penetration.",
-      "source": "Jharkhand State News",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOR1dBY20yMlR6djRleERZUzhkeWNrOEJrbGVYc1FuOEVHVXJtZS1YOFd3MXlBbjJfNjZzWVJKTlpna2J5SlJ4NnlfRGFmMXJzQ0hPX0NFU3V4UmxGY2I0QUZTalVLaGg4TWdKNHl5LUZzZWtOZGtVWXVnSzRhaFpBM1JPbHBRVGR5V3MyY2NtaVptTndXR3lUUTlNbW4xV3JEbFUzdnVfVkhlMTR2TXBicG1BMHBUSzhZR083SUY1b1BhT1BxbXhrY0hQTGRqNDdRTEd1V3l6VU5DSzdEMzhhT2YtemFaOEhVWXFjdnpldXU?oc=5"
-    },
-    {
-      "id": 88,
-      "headline": "Mother Arrested in Andhra Pradesh for Son's Murder Over Insurance Payout",
-      "summary": "A mother was held in India over her son's murder for a Rs 69m insurance policy. The case highlights fraudulent claims investigated by authorities.",
-      "category": "Life",
-      "why_it_matters": "Fraudulent death claims directly inflate loss ratios and compel life insurers to strengthen underwriting verification protocols and beneficiary screening procedures.",
-      "source": "Gulf News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWNwWlA5LWNZODZXRGdkSWVhZHlCamI1Y2hvSVFYaVJOM2tHQVdsMGhjaDVBLU5TTU9WUWNJTUNwbFJ6dVIwXzNJRzBGMnl5MEpIaUtzazNvSEl2eW5BYzRLaXJIakZmcG8zYnFjcTZkUm5XaVd6R1N1dm1Bd3piY1BMeWt0aFJMY2c4VDc5QVFMR3VwY0laamlEUWRkNjllQnVTNEtENNIBvAFBVV95cUxPdE0xdjV0U05tR0tDVGtNRU5rZHNVVU5LTzk1T0s2ODM3ZEVESGFOTGsyb1pzcWFuY0Y4RDZPbEFFejNXX2VtN3E2S3FOaml3T3RhZGNNY0ZTUnUtRnNoalNSc2c3Q2YtWHQwOGxQb3B1NkZhMUJJSEFYY2FFOUdjcWVySHBDS0FIOGhDMXFVZlM1UTQ3TU5QbG1oMExKWGxBSHpLdktUQXM3c1ZNU19iMF9GeTcxU1YyMlFVXw?oc=5"
-    },
-    {
-      "id": 79,
-      "headline": "India's Road Deaths Reach Record High of 1.85 Lakh in Year 2025",
-      "summary": "During 2025, the annual road death toll in India reached a record high of 1,84,769 fatalities. Representing 25.9 per cent of total accidents, hit-from-back incidents formed the largest share.",
-      "category": "General",
-      "why_it_matters": "Surging road fatalities can severely impact motor insurance claims frequency and severity, forcing underwriters to reevaluate premium pricing for commercial and private vehicle policies.",
+      "id": 90,
+      "headline": "IRDAI to Host 21st AFIR Annual Meeting in Hyderabad",
+      "summary": "In Hyderabad, the 21st annual meeting and conference of the Asian Forum of Insurance Regulators will be hosted by the Insurance Regulatory and Development Authority of India. Regional insurance regulators will gather under the leadership of Ajay Seth, chairman of the Insurance Regulatory and Development Authority of India.",
+      "category": "Regulatory",
+      "why_it_matters": "International regulatory meetings can shape cross-border standards, so insurance supervisors may adjust domestic oversight frameworks to align with regional developments.",
       "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87001"
+      "link": "https://asiainsurancepost.com/archives/87031"
     },
     {
-      "id": 3,
-      "headline": "Reserve Bank of India Issues Draft Amendment Directions on Grievance Redress",
-      "summary": "The Reserve Bank issued draft amendment directions on the Internal Grievance Redress Mechanism for regulated entities. An effective mechanism remains integral to consumer protection and customer confidence in the financial system.",
-      "category": "Regulatory",
-      "why_it_matters": "Proposed grievance framework changes require banks and financial institutions to upgrade internal dispute resolution systems before final implementation dates arrive.",
-      "source": "RBI Press Releases",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187"
+      "id": 81,
+      "headline": "Bima Sugam to Launch Motor Insurance on Dec 15",
+      "summary": "Motor insurance policies are anticipated to be provided by roughly 18 to 19 insurers via the Bima Vahan platform of Bima Sugam. Compliance with the new four-tier motor insurance framework guides this planned launch.",
+      "category": "General",
+      "why_it_matters": "Digital distribution platforms can alter customer acquisition channels, so insurers must adapt their underwriting and distribution processes to meet new marketplace standards.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/insurance/bima-sugam-likely-to-launch-motor-insurance-with-18-19-insurers-on-dec-15-126121401266_1.html"
     },
     {
-      "id": 13,
-      "headline": "Shriram Finance Raises Fixed Deposit Rates by Up to 40 Basis Points",
-      "summary": "An increase of up to 40 basis points was applied to fixed deposit rates by Shriram Finance. Bringing the annual interest rate to 8.25 per cent, the 31-to-60-month tenure received the largest increase.",
+      "id": 84,
+      "headline": "Demand for ₹10-Crore-Plus Term Insurance Doubles in Two Years",
+      "summary": "Demand for term insurance covers of ₹10 crore and above surged 97% over a two-year period. Affluent millennials are driving this growth by opting for covers worth 7 to 8 times their annual income.",
+      "category": "Life",
+      "why_it_matters": "Shifting consumer demographics toward high-value policies could increase underwriting risks and alter reinsurance strategies for life insurance providers.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/personal-finance/term-insurance-demand-for-rs-10-crore-plus-covers-jumps-97-in-2-years-126121400710_1.html"
+    },
+    {
+      "id": 100,
+      "headline": "India's Health Insurance Premiums Cross ₹1.2 Lakh Crore",
+      "summary": "India's health insurance premiums crossed ₹1.2 lakh crore, with the sector recording a growth rate of 9%. DD News highlighted the milestone for the health insurance industry.",
+      "category": "Health",
+      "why_it_matters": "Expanding premium volumes may increase claims management pressures, requiring health insurers to carefully monitor their loss ratios and pricing adequacy.",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb0YtTkNOQ0RyZjBpQlQyVm5LNGZzemZySjdwNVZqZWZIZmlRblpHWnlDeTdNUklCdkFaRnBEaDJXZUZVREZCMVlIZS1TSVFBeENFdVNXM2dqZ3RFUWNIYTJVQkdpTFlxWDU0RnI3UEc3Q0N6cFV6SlB5OTFJVTdINk9Cbml3S2ZEeDl5STlPbVQ1REVXcExCM2k5WUNmN2FPUy16c0FXbDhqdw?oc=5"
+    },
+    {
+      "id": 102,
+      "headline": "India's Out-of-Pocket Health Spending Falls to 42.7%",
+      "summary": "Between 2013-14 and 2023-24, India experienced a drop in out-of-pocket health spending from 64.2% down to 42.7%. Documentation of this drop in out-of-pocket medical expenditure was provided by Asia Insurance Review.",
+      "category": "Health",
+      "why_it_matters": "Reducing out-of-pocket expenses can reflect broader health insurance adoption, which may encourage insurers to design more accessible retail health products.",
+      "source": "Asia Insurance Review",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWUQ3UG04bXJ0SGgtUmRsajIxVlNVTmdRM2hFb1VHS3ljdzZPb3VEaktZWkl1YlZmNTdRb0gzWS1ubEdyblZReE1oZUlRekdqVVN2clpjeEg2Y3lTclo1N2xZS0pCVklEVTZZcEVpZ0V1NXZIYVgzWHlGcTFLLXZfLW80QWM2d0tsc3NKWkhjcnRJNXZYam9STWFkRFlQR2NJcVdoekFRRFo3dXJSaTNpUnZtZGV2UzB1SEZqTDhrT1Npd3Z1aUtsZlFySl9mSUtZdmQyekExY0FTMnZ1V0NBNWFFZnlvSHg4OG1zWllxeElYN2tHMXNJ?oc=5"
+    },
+    {
+      "id": 86,
+      "headline": "RBI Proposes ₹50 Lakh Wilful Default Limit",
+      "summary": "The Reserve Bank of India proposed a ₹50 lakh limit for classifying wilful defaults by borrowers. The draft rules clarify when a missed repayment constitutes wilful default and outline the associated penalties.",
       "category": "Banking",
-      "why_it_matters": "Upward revisions in deposit rates can increase the cost of funds for non-banking financial companies, narrowing net interest margins across retail lending operations.",
+      "why_it_matters": "Clearer default definitions could improve asset quality recognition, prompting banks to strengthen their risk management and credit monitoring frameworks.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/personal-finance/rbi-proposes-rs-50-lakh-wilful-default-limit-what-changes-for-borrowers-126121400518_1.html"
+    },
+    {
+      "id": 23,
+      "headline": "Indian Fintechs Raise $2.65 Billion in Equity Funding in 2026",
+      "summary": "Across 181 funding rounds between January 1 and December 8, 2026, equity funding for India's fintech sector reached $2.65 billion. Major fundraisers included CRED, which topped the charts with a $539.6 million Series H round.",
+      "category": "Fintech",
+      "why_it_matters": "Continued venture capital inflows can accelerate digital lending innovation, forcing traditional banks to enhance their own technology offerings to retain customers.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/shriram-finance-raises-fixed-deposit-rates-by-up-to-40-basis-points/136714170"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/year-ender-2026-indian-fintechs-raise-2-65-billion-in-equity-funding-in-2026-181-rounds-recorded/136726436"
     }
   ]
 }
