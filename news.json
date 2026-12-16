@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "stories": [
     {
-      "id": 96,
-      "headline": "IRDAI Fines HDFC ERGO ₹2 Crore for Violations",
-      "summary": "The Insurance Regulatory and Development Authority of India fined HDFC ERGO ₹2 crore for charging excess premiums, mis-selling, and making improper payments to HDFC Bank. Moneylife reported the penalty following regulatory findings against the insurer.",
+      "id": 99,
+      "headline": "Asian Insurance Regulators Focus on Customer Value and Resilience",
+      "summary": "Insurance regulators from across Asia convened at the IRDAI-hosted AFIR annual meeting in Hyderabad. Discussions centered on health insurance affordability, fair customer treatment, technology integration, and shifting from solvency to resilience.",
       "category": "Regulatory",
-      "why_it_matters": "When a regulator penalizes an insurer for mis-selling and improper payments, compliance and bancassurance oversight could face stricter internal audits across the industry.",
-      "source": "Moneylife",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYUlETXQySDZsV1RpdDE4ZUJLVzV5bThZWXhnR25Xc2FBVzBnSE9USmFrSi1tbE5ueXF1OFZ1ZFRyR184b1Z5VE5NMmZNbGVJT1B3ZHBTVzZOZzVXWW5XM2hGcmNPQW5wWHFkc1pZS19rTGdGdVhWOGttSnBjajBSdFhjM3JOLTNjSHZMQ3NOWndJS0FvVXQ2UGVXNnNldGpNQ3BBNUIyeWxJZ1k0akt6T1dxNlM4N1hheVg5TXYzM3o2VUlIS0Z4aWJqYVNqRUhFSGpDS1pGNlI5NXFuTlU3cm1EUQ?oc=5"
-    },
-    {
-      "id": 90,
-      "headline": "IRDAI to Host 21st AFIR Annual Meeting in Hyderabad",
-      "summary": "In Hyderabad, the 21st annual meeting and conference of the Asian Forum of Insurance Regulators will be hosted by the Insurance Regulatory and Development Authority of India. Regional insurance regulators will gather under the leadership of Ajay Seth, chairman of the Insurance Regulatory and Development Authority of India.",
-      "category": "Regulatory",
-      "why_it_matters": "International regulatory meetings can shape cross-border standards, so insurance supervisors may adjust domestic oversight frameworks to align with regional developments.",
+      "why_it_matters": "When regional regulatory bodies deliberate on solvency and customer value, compliance expectations for insurers can shift toward enhanced financial resilience and better consumer protection frameworks.",
       "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87031"
+      "link": "https://asiainsurancepost.com/archives/87053"
     },
     {
-      "id": 81,
-      "headline": "Bima Sugam to Launch Motor Insurance on Dec 15",
-      "summary": "Motor insurance policies are anticipated to be provided by roughly 18 to 19 insurers via the Bima Vahan platform of Bima Sugam. Compliance with the new four-tier motor insurance framework guides this planned launch.",
+      "id": 21,
+      "headline": "Bima Sugam Launches Motor Insurance on Digital Marketplace",
+      "summary": "Bima Sugam has gone live with its motor insurance platform, featuring policies from 18 to 19 insurers through Bima Vahan. The rollout aligns with the IRDAI's new four-layer framework designed to streamline vehicle policy purchases.",
       "category": "General",
-      "why_it_matters": "Digital distribution platforms can alter customer acquisition channels, so insurers must adapt their underwriting and distribution processes to meet new marketplace standards.",
-      "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/insurance/bima-sugam-likely-to-launch-motor-insurance-with-18-19-insurers-on-dec-15-126121401266_1.html"
-    },
-    {
-      "id": 84,
-      "headline": "Demand for ₹10-Crore-Plus Term Insurance Doubles in Two Years",
-      "summary": "Demand for term insurance covers of ₹10 crore and above surged 97% over a two-year period. Affluent millennials are driving this growth by opting for covers worth 7 to 8 times their annual income.",
-      "category": "Life",
-      "why_it_matters": "Shifting consumer demographics toward high-value policies could increase underwriting risks and alter reinsurance strategies for life insurance providers.",
-      "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/personal-finance/term-insurance-demand-for-rs-10-crore-plus-covers-jumps-97-in-2-years-126121400710_1.html"
-    },
-    {
-      "id": 100,
-      "headline": "India's Health Insurance Premiums Cross ₹1.2 Lakh Crore",
-      "summary": "India's health insurance premiums crossed ₹1.2 lakh crore, with the sector recording a growth rate of 9%. DD News highlighted the milestone for the health insurance industry.",
-      "category": "Health",
-      "why_it_matters": "Expanding premium volumes may increase claims management pressures, requiring health insurers to carefully monitor their loss ratios and pricing adequacy.",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb0YtTkNOQ0RyZjBpQlQyVm5LNGZzemZySjdwNVZqZWZIZmlRblpHWnlDeTdNUklCdkFaRnBEaDJXZUZVREZCMVlIZS1TSVFBeENFdVNXM2dqZ3RFUWNIYTJVQkdpTFlxWDU0RnI3UEc3Q0N6cFV6SlB5OTFJVTdINk9Cbml3S2ZEeDl5STlPbVQ1REVXcExCM2k5WUNmN2FPUy16c0FXbDhqdw?oc=5"
-    },
-    {
-      "id": 102,
-      "headline": "India's Out-of-Pocket Health Spending Falls to 42.7%",
-      "summary": "Between 2013-14 and 2023-24, India experienced a drop in out-of-pocket health spending from 64.2% down to 42.7%. Documentation of this drop in out-of-pocket medical expenditure was provided by Asia Insurance Review.",
-      "category": "Health",
-      "why_it_matters": "Reducing out-of-pocket expenses can reflect broader health insurance adoption, which may encourage insurers to design more accessible retail health products.",
-      "source": "Asia Insurance Review",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWUQ3UG04bXJ0SGgtUmRsajIxVlNVTmdRM2hFb1VHS3ljdzZPb3VEaktZWkl1YlZmNTdRb0gzWS1ubEdyblZReE1oZUlRekdqVVN2clpjeEg2Y3lTclo1N2xZS0pCVklEVTZZcEVpZ0V1NXZIYVgzWHlGcTFLLXZfLW80QWM2d0tsc3NKWkhjcnRJNXZYam9STWFkRFlQR2NJcVdoekFRRFo3dXJSaTNpUnZtZGV2UzB1SEZqTDhrT1Npd3Z1aUtsZlFySl9mSUtZdmQyekExY0FTMnZ1V0NBNWFFZnlvSHg4OG1zWllxeElYN2tHMXNJ?oc=5"
-    },
-    {
-      "id": 86,
-      "headline": "RBI Proposes ₹50 Lakh Wilful Default Limit",
-      "summary": "The Reserve Bank of India proposed a ₹50 lakh limit for classifying wilful defaults by borrowers. The draft rules clarify when a missed repayment constitutes wilful default and outline the associated penalties.",
-      "category": "Banking",
-      "why_it_matters": "Clearer default definitions could improve asset quality recognition, prompting banks to strengthen their risk management and credit monitoring frameworks.",
-      "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/personal-finance/rbi-proposes-rs-50-lakh-wilful-default-limit-what-changes-for-borrowers-126121400518_1.html"
-    },
-    {
-      "id": 23,
-      "headline": "Indian Fintechs Raise $2.65 Billion in Equity Funding in 2026",
-      "summary": "Across 181 funding rounds between January 1 and December 8, 2026, equity funding for India's fintech sector reached $2.65 billion. Major fundraisers included CRED, which topped the charts with a $539.6 million Series H round.",
-      "category": "Fintech",
-      "why_it_matters": "Continued venture capital inflows can accelerate digital lending innovation, forcing traditional banks to enhance their own technology offerings to retain customers.",
+      "why_it_matters": "Digital distribution marketplaces can alter acquisition costs and distribution dynamics for general insurers participating in standard motor insurance lines across India.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/year-ender-2026-indian-fintechs-raise-2-65-billion-in-equity-funding-in-2026-181-rounds-recorded/136726436"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/bima-sugam-goes-live-with-motor-insurance-how-the-platform-works-and-what-it-means-for-vehicle-owners/136755838"
+    },
+    {
+      "id": 116,
+      "headline": "LIC Loses Over 27,000 Individual Agents as Life Insurers Expand",
+      "summary": "LIC lost over 27,000 individual agents as exits outpaced new additions during the reporting period. Meanwhile, the broader life insurance sector added 7.48 lakh individual agents.",
+      "category": "Life",
+      "why_it_matters": "Shifts in agency force retention can influence renewal ratios and persistency rates for life insurance companies operating in a competitive agency market.",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxObjZWdWNGa2xqS1huWnBHYWNOZG10NEdsQWZydlFTUGpJQjBKWEttMnM0R0VRS2lBWG5hcV9QZWpMTXlXQUxBeHhuenltVDNITWloOG1kMk8zemJ4Ti1yUzc1a2YyWU5wZXRTSHdlcmZqb3FLV3lxVjFBOTVzbGtBNUlQSmdqY25mTW96MmEzNGpvOG1SYTJqVF9IbFZDRXZFcVdqYkRXM0VXdURjS00tdy0xajdhTVlMTncwTmtDel9Va3R0SDJRSWJyU1ExUXRabllrY2xkMTFSV3YxVDRCUUVNbnlzcUpTcklGVnFIUXBkT3B6c3VXaVRQWkRYLTJva3RqOElZaW96U3BPNjNoSjRrMW9qOENfUHVhalFDbjJhM2VRRUUxLVdONnI5aTg5UVHSAbcCQVVfeXFMUFAzNzhjZDlROHhZb1h3ckhYQTE1SnJxU3RURmtLbExQWjRKYVpybkR0MkN5bXdocy0yTE5EZlVtQjZ5RDhtMDZ5bzc3V2RJc1hONWFHaEZreHh6Z0RIZklhbk5ULVV4Y0tfRG4zMENDQzlaT3U2OEs1Rk9DWVNuUERLOXF5QkVsWGJ4eG1sblZkdjE4dUxNb1lYb20zcmZfTzFIcDA3Q09nQVY2NXJGZ3prOHhqdXdkdXdNS09sZHJKTWllYktJYmFLZmdMQ1BqVGVKT1QybHAwRW0xM0lMam05WEVDX2tPTE1VcFZzS2czSkEtM0lUVEFfaVFrQmdXdHdaZW9GQXR0MHRJQUJmb2FJank1b2VNd0h5WVZuOWp4TjZUQzY3YVN4OE9OZHdFYUlmVXMwZU0?oc=5"
+    },
+    {
+      "id": 112,
+      "headline": "SBI Life and Muthoot MCred Partner to Enhance Insurance Access",
+      "summary": "To strengthen insurance accessibility for customers across India, Muthoot MCred Limited and SBI Life Insurance have partnered. Partner networks will be utilized by this collaboration to widen distribution reach.",
+      "category": "Life",
+      "why_it_matters": "Bancassurance and corporate partnerships can help life insurers improve distribution efficiency and expand their customer acquisition footprints into underpenetrated segments.",
+      "source": "TheWire.in",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQVGkyRkxKYjhzQ3UzcExMOTFfNXlSVTl6QURvd0R3R19rcWRwM3hqM0ZJSVVvVDQ3R2t5aWQzWE9EQmdIQVNhV1l6c0oybnp3c1FpM0FnQTBaYXhMc0pRRmdXWXZja1NNR0dYT19obkFUaGpGRl9qc3BkWUZjaVpiVVBkOEZ1MXdTUmRmNWM3dGlTOWpWUnVDNWZhS3ZOek0yb1hZbEtYR1o4MW9sUGU2TWo4eWJGT0IwazRzYTNPYk10NXlpZzB3NC1sUWxseWVLZkt2cXpzX3JHTXAzNXdJT1BCdUEzSlZoOTZnOUNfWGt3WHV6TXIzaS1Nc082T2oyMkg0Q09lVnRpcF9tSHhwOdIBkAJBVV95cUxQVGkyRkxKYjhzQ3UzcExMOTFfNXlSVTl6QURvd0R3R19rcWRwM3hqM0ZJSVVvVDQ3R2t5aWQzWE9EQmdIQVNhV1l6c0oybnp3c1FpM0FnQTBaYXhMc0pRRmdXWXZja1NNR0dYT19obkFUaGpGRl9qc3BkWUZjaVpiVVBkOEZ1MXdTUmRmNWM3dGlTOWpWUnVDNWZhS3ZOek0yb1hZbEtYR1o4MW9sUGU2TWo4eWJGT0IwazRzYTNPYk10NXlpZzB3NC1sUWxseWVLZkt2cXpzX3JHTXAzNXdJT1BCdUEzSlZoOTZnOUNfWGt3WHV6TXIzaS1Nc082T2oyMkg0Q09lVnRpcF9tSHhwOQ?oc=5"
+    },
+    {
+      "id": 82,
+      "headline": "RBI Overhauls Business Correspondent Norms and Prohibits Risk-Sharing",
+      "summary": "The Reserve Bank of India revised its business correspondent framework, effective April 1, 2027. The updated rules mandate fixed and variable remuneration for outlets and prohibit credit risk-sharing with lenders.",
+      "category": "Banking",
+      "why_it_matters": "Banks must realign their operational networks and cost structures to comply with new remuneration mandates and risk-sharing prohibitions by the effective date.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/news/rbi-overhauls-business-correspondent-norms-prohibits-credit-risk-sharing-126121501443_1.html"
+    },
+    {
+      "id": 12,
+      "headline": "CCI Clears Bank of America Investment in Jio Credit",
+      "summary": "An investment of up to Rs 18,268.22 crore in Jio Financial Services' lending subsidiary Jio Credit by Bank of America group entity NB Holdings Corporation has been cleared by the Competition Commission of India. Becoming a joint venture partner in the NBFC is now paved for the US lender through this clearance.",
+      "category": "Fintech",
+      "why_it_matters": "Major foreign equity infusions into non-banking financial companies can intensify competitive pressures and alter capital adequacy profiles within the lending sector.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/cci-approves-bank-of-americas-18268-crore-investment-for-up-to-49-9-stake-in-jio-credit/136767701"
+    },
+    {
+      "id": 40,
+      "headline": "UIDAI Sets January 15 Deadline for Quantum Security Measures",
+      "summary": "Post-quantum security measures have been ordered by UIDAI for Aadhaar Authentication Service Agencies to adopt by January 15, 2027. Future quantum threats will be better protected against through this upgrade which mandates ML-KEM with TLS 1.3 and IPsec VPNs.",
+      "category": "Regulatory",
+      "why_it_matters": "Mandatory cryptographic upgrades can require authentication agencies and partner banks to update their digital infrastructure before the strict compliance deadline.",
+      "source": "Mint Money",
+      "link": "https://www.livemint.com/money/uidai-moves-to-shield-aadhaar-authentication-from-future-quantum-cyberattacks-sets-jan-15-deadline-what-did-it-say-11797330160868.html"
+    },
+    {
+      "id": 30,
+      "headline": "RBI Announces Premature Redemption for Sovereign Gold Bonds",
+      "summary": "The Reserve Bank of India announced the premature redemption price for Sovereign Gold Bond 2020-21 Series III due on December 16, 2026. Investors stand to gain up to 173 percent in addition to fixed annual interest earnings of 2.5 percent.",
+      "category": "Markets",
+      "why_it_matters": "Premature redemption payouts can influence retail investor cash flows and alter portfolio allocations away from sovereign gold schemes toward other financial instruments.",
+      "source": "Mint Money",
+      "link": "https://www.livemint.com/money/personal-finance/sgb-2020-21-series-iii-gold-bond-investors-to-gain-up-to-173-as-rbi-announces-premature-redemption-11797381060586.html"
     }
   ]
 }
