@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "stories": [
     {
-      "id": 97,
-      "headline": "IRDAI Allows Prudential Reclassification in ICICI Life",
-      "summary": "Prudential Corporation Holdings has been permitted by the Insurance Regulatory and Development Authority of India to change its classification to an investor in ICICI Life. Within 12 months of the approval letter, Prudential must lower its stake to under 14 per cent, and within 18 months, reduce it further to under 10 per cent, according to the regulator's conditions.",
+      "id": 99,
+      "headline": "IRDAI penalises IndiaFirst Life and HDFC Sales for policy violations",
+      "summary": "The Insurance Regulatory and Development Authority of India fined IndiaFirst Life Rs 1 crore for allowing backdating of insurance policies without board-approved rules. The regulator also took action against HDFC Sales, the financial distribution arm of HDFC Bank.",
       "category": "Regulatory",
-      "why_it_matters": "When a regulator mandates ownership restructuring, insurers must adjust their shareholder mix within strict timelines, so the decision requires careful compliance planning.",
+      "why_it_matters": "When regulators penalize insurers and distributors for underwriting breaches, compliance teams must review their internal approval processes to avoid regulatory sanctions.",
       "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87063"
+      "link": "https://asiainsurancepost.com/archives/87090"
     },
     {
-      "id": 93,
-      "headline": "IRDAI Chief Calls for Resilient Insurance Markets",
-      "summary": "Stronger regional cooperation and resilient insurance markets were urged by Ajay Seth, Chairman of the Insurance Regulatory and Development Authority of India, while speaking at the AFIR conference. Customer-oriented business conduct and private health insurance affordability experiences from various nations were highlighted by him during the event.",
-      "category": "Regulatory",
-      "why_it_matters": "Regulatory leaders focusing on regional cooperation can drive significant policy shifts in customer conduct, which may alter compliance standards for domestic insurers.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87074"
-    },
-    {
-      "id": 94,
-      "headline": "Global Insured Catastrophe Losses Fall Below $100 Billion",
-      "summary": "According to Swiss Re, global insured natural catastrophe losses in 2026 dropped below $100 billion for the first time in seven years. Balz Grollimund noted that severe thunderstorms alone caused at least $53 billion in insured losses globally.",
-      "category": "General",
-      "why_it_matters": "Lower overall catastrophe losses can improve property and casualty loss ratios, allowing insurers to reassess underwriting margins and reinsurance pricing strategies.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87072"
-    },
-    {
-      "id": 106,
-      "headline": "India Life Insurance Policy Volumes Sink 13.7% in November",
-      "summary": "Policy volumes for India's life insurance sector declined by 13.7% in November. This drop reflects a noticeable slowdown in new business acquisitions across life insurers during the month.",
-      "category": "Life",
-      "why_it_matters": "Falling policy volumes can increase acquisition costs per policy, forcing life insurers to re-evaluate their distribution channels and product sales targets.",
-      "source": "Insurance Asia",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQnFQZk1NRHgwSGRPV3BHQjlua0pidDRrU01PUlNGR05kUDBxaWdtX0RrWmRrN0lTV2E2R0dHMmFobW45dENRZUxxb2tyV2ZDQmU2MDdVMVJONmxrM2Y3eXZWbTN1blV5WU9ZVFdKLTN1ZmVPcFZBNVJtNUV1MlFWODNkb2Q0NVhKQUtGR3RWUFhib2s3eVhUeHhxRXROQQ?oc=5"
-    },
-    {
-      "id": 113,
-      "headline": "Allahabad HC Orders Payout for Withheld Kisan Bima Claim",
-      "summary": "The Allahabad High Court ordered a payout of Rs 6 lakh to a widow after an insurer withheld her Kisan Bima claim for 8 years. The court penalized the prolonged delay in settling the agricultural insurance claim.",
-      "category": "General",
-      "why_it_matters": "Judicial penalties for delayed payouts can increase litigation expenses and force general insurers to streamline their claims settlement workflows to avoid severe penalties.",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOUTJ6dW80UkxLLVJMR1RWNW1mOWsxQ3dLaENIV0JKTG9ENWZaWHNGaDB1eVY2eUtIUWdSY0ZuTXpza2d6anNTam4wNVpfSTZ0Nm9lQ3BMYWx1OUJCTkdDRHZjTlAtOE1Hdl9aSmduZmp1eTdnZFhxWGVHaTk3QVlobDF3RFJIVmJJTUozQ3pIS1V4d3NCUEp5RUdtc2lZVXBYbUplUXRlcE5zNkpjRktHT1RlZk1jMTdxUlVael8xTlUtUThVMWpFOXhRSV94TVVGRk95TWF4NWhVdW9ENGRheF84QXpSWDZXeHM1OEFzR1BpQ19sWDg2c1JKYzFYU1podHFOVHU5MThtbVBuVGp1aFBNRUQ4dUJqbkMtOG9oWG50b080MmVWZ0NOR3TSAbICQVVfeXFMUGFwNVFFYmRhZVEtQVktOFpaMXJTYVB0Sk9pN3NqYUhNaFZIRlBaNlZQRUFYTlhEUG1kOWlSakJXQV9hVlA4QVhRdTUtMkF4TklxZXFBMVdlY3V4UkVMQTIxcXplM3p4MW1UNldxSDdEa3FsUTZiY043SzZZQzVCaGkzVzBDTVV0enNSUEt3SzZWdVR2Rm1tUHhzQmxaWjJoSmp2azlhNGNMdnRvbFJpS1FEbktsNFo0MXRxa2ZOTDdGSmJvci15RGp4THRsbnI2Rl9SUzROeTFNeExNZjBLQXRidlVrTVlEbXpYa2tGS3RhNW5UcVlnVnVaVzNXSFk3bzV2V1FnNEpiRDd5TkhQNkEwaUJuUlIybkJVd1JwWE1sN2ZJV21QYjJpdnJXQ3JrVEpB?oc=5"
-    },
-    {
-      "id": 100,
-      "headline": "Dark Patterns Affect Over 4 in 5 Online Insurance Users",
-      "summary": "In India, online insurance users are impacted by dark patterns in more than 4 out of 5 cases. Significant hurdles for consumers navigating these insurance platforms are created by deceptive digital design practices.",
-      "category": "Health",
-      "why_it_matters": "Widespread use of dark patterns in digital journeys could invite strict regulatory scrutiny, compelling digital insurers to overhaul user interfaces for transparency.",
-      "source": "Insurance Asia",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjNUR1d0Qk5JQTVtNW1zUHV5djNTaGxfeklIRkRpanVDbmo1VlBIMGFGemNRdEd1MWt0Sm1lX2R1Z1pqWVRocm42SmFPdHIySUpmd3JVaktka1FGR0YzbXg1bUVFZlktMk5TdmY1bDR1ODI1R1RVb0M4UEYtMEFEZW4wQ0F4Tm5aM2laSDR2UXktLTIxaEs0UVNYcGpuOUZGWjdTUHZrYWNJVldMS2c?oc=5"
-    },
-    {
-      "id": 6,
-      "headline": "RBI Issues Amendment Directions on Branch Authorisation",
-      "summary": "Draft amendment directions regarding branch authorization were issued on April 06, 2026, by the Reserve Bank following a review of the Business Correspondent framework for banks. Stakeholder feedback regarding those draft directions has now been examined by the central bank.",
-      "category": "Banking",
-      "why_it_matters": "Transitioning from draft to final branch authorization rules will alter how banks manage their banking correspondent networks and physical expansion plans.",
-      "source": "RBI Press Releases",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201"
-    },
-    {
-      "id": 59,
-      "headline": "Ramp Valuation Soars to $78 Billion in Fintech Funding",
-      "summary": "As investors made major bets on AI fintech, the valuation of Ramp climbed to $78 billion. Surging investor appetite for automated financial services is underscored by this funding milestone.",
+      "id": 101,
+      "headline": "Plutas.ai secures seed funding to build climate insurance infrastructure",
+      "summary": "Next Bharat Ventures led a seed funding round of Rs 12.5 crore for Plutas.ai. Insurers, lenders, and parametric insurance product development will benefit from the deployed capital.",
       "category": "Fintech",
-      "why_it_matters": "Surging valuations in AI fintech firms can increase competitive pressures on traditional banks, driving them to accelerate their own digital transformation investments.",
-      "source": "Mint Companies",
-      "link": "https://www.livemint.com/companies/ramps-valuation-soars-to-78-billion-as-investors-bet-big-on-ai-fintech-11797447201525.html"
+      "why_it_matters": "New technological investments in parametric insurance could help underwriters manage climate risk more efficiently across agricultural and property sectors.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/87085"
+    },
+    {
+      "id": 40,
+      "headline": "Bajaj Life Insurance launches focused midcap growth fund via ULIPs",
+      "summary": "Bajaj Life Insurance has introduced the Bajaj Life Focused Midcap Growth Fund through its Unit Linked Insurance Plans. The New Fund Offer opened on December 17 and runs until December 30.",
+      "category": "Life",
+      "why_it_matters": "Expanding equity fund options in unit linked insurance plans may influence how insurers manage customer acquisition and investment risk in volatile markets.",
+      "source": "Mint Money",
+      "link": "https://www.livemint.com/money/personal-finance/bajaj-life-insurance-launches-focused-midcap-growth-fund-through-ulips-nfo-opens-december-17-11797510637021.html"
+    },
+    {
+      "id": 24,
+      "headline": "General insurers navigate claims inflation and regulatory shifts in 2026",
+      "summary": "Structural changes, rising claims costs, and double-digit health growth challenged India's general insurance sector in 2026. Proposed distribution reviews and the Bharat Maritime Insurance Pool marked key developments.",
+      "category": "General",
+      "why_it_matters": "Rising claims inflation and evolving distribution economics could impact the loss ratio and profitability of non-life underwriters going forward.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/year-ender-2026-claims-inflation-regulatory-overhaul-and-new-risks-test-general-insurers/136815116"
+    },
+    {
+      "id": 92,
+      "headline": "Survey highlights gap between health insurance awareness and ownership",
+      "summary": "While 90% of surveyed individuals understand the importance of health insurance, 80% lack coverage. Industry reports emphasize that medical bills can drain household savings.",
+      "category": "Health",
+      "why_it_matters": "Low policy ownership despite high awareness indicates that health insurers may need to rethink their underwriting and distribution strategies to improve penetration.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/personal-finance/indians-know-insurance-matters-so-why-are-8-in-10-without-health-cover-126121700438_1.html"
+    },
+    {
+      "id": 17,
+      "headline": "Indian banks face severe cash crunch as tax outflows drain liquidity",
+      "summary": "Corporate tax payments drained funds from accounts, causing a liquidity deficit for Indian banks on December 16. During trading, overnight borrowing costs exceeded the Reserve Bank of India policy rate.",
+      "category": "Banking",
+      "why_it_matters": "Tightening banking system liquidity can increase the cost of funds and impact short-term interest rates across financial institutions.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/indian-banks-face-worst-cash-crunch-in-21-months-on-tax-outflows/136821220"
+    },
+    {
+      "id": 18,
+      "headline": "Gen Z accounts for 25% of India credit-active population",
+      "summary": "Nearly seven crore young borrowers contribute to Gen Z representing 25% of India credit-active population. A second credit product is accessed in an average of 18 months, according to TransUnion CIBIL data.",
+      "category": "Banking",
+      "why_it_matters": "Changing borrowing habits among young demographics could alter retail loan portfolios and asset quality metrics for lenders.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/gen-z-accounts-for-25-of-indias-credit-active-population-small-ticket-loan-delinquencies-stand-at-7-4-report/136819859"
+    },
+    {
+      "id": 122,
+      "headline": "SEBI mandates full insurance for gold stored in ETF vaults",
+      "summary": "Securities and Exchange Board of India has mandated full insurance coverage for gold stored in vaults for gold exchange-traded funds. The directive aims to protect investor holdings against asset risks.",
+      "category": "Markets",
+      "why_it_matters": "Stricter vault insurance rules may increase operational expenses for fund houses managing commodity-backed investment products.",
+      "source": "India Today",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObW1fb0Z4a2Myc3M4TDBFajFQRTdxMUFzdHZROE5PNVd3OWR4RTNHLTVoYWpfNkJFT1NUb3lZT0hub290SE5pM2w5LVNSUzVRQU5WeXlOajBoUTVxeGJVenQ4TmR3TDBBd3E4SWlsbi1OZDZlcDVDWW1NeWRfcmowSGVLamJMNTRnNF9VV3BJV2xFdnc5YVd6TVUzeWZWYW8tcy1YTmhQRlBzTkIxV3BVNWcwVXYxT1nSAbwBQVVfeXFMTjJJZXl5T1hPRXgzNFFBYnZ4ekJJTjdzNHdFdFBQbTg4VXBJcTc4TGFBUUpoNDdrYWYzYlpzazhLYlMwNVJ1M2dfX2tRZHI1YnhXdkV5V21jWS12Z3ZjZnp6a0xVOXh5U29aOWtMbzdJbTVIOFE3bmR2RnN0TU94azJuTlJIR1NINTZyMXFXRWJuQ215SWMzR0thalVVV1NpMzE2d0Y3NGhJcm9RbmhIT2hzb0thNEtmUjlrelo?oc=5"
     }
   ]
 }
