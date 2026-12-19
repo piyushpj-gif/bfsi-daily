@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "stories": [
     {
-      "id": 99,
-      "headline": "IRDAI penalises IndiaFirst Life and HDFC Sales for policy violations",
-      "summary": "The Insurance Regulatory and Development Authority of India fined IndiaFirst Life Rs 1 crore for allowing backdating of insurance policies without board-approved rules. The regulator also took action against HDFC Sales, the financial distribution arm of HDFC Bank.",
+      "id": 93,
+      "headline": "IRDAI Imposes Rs 3 Crore Penalty on Bajaj General Insurance",
+      "summary": "Rule breaches resulted in a penalty of three crore rupees being levied on Bajaj General Insurance by the Insurance Regulatory and Development Authority of India. Without obtaining regulatory approval, the insurer had altered premium rates for new business under its Group Mediclaim Policy, as discovered by the regulator.",
       "category": "Regulatory",
-      "why_it_matters": "When regulators penalize insurers and distributors for underwriting breaches, compliance teams must review their internal approval processes to avoid regulatory sanctions.",
+      "why_it_matters": "When insurers alter policy terms without prior clearance, regulatory penalties can impact compliance budgets and underwriting strategies across the broader general insurance market.",
       "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87090"
+      "link": "https://asiainsurancepost.com/archives/87121"
     },
     {
       "id": 101,
-      "headline": "Plutas.ai secures seed funding to build climate insurance infrastructure",
-      "summary": "Next Bharat Ventures led a seed funding round of Rs 12.5 crore for Plutas.ai. Insurers, lenders, and parametric insurance product development will benefit from the deployed capital.",
-      "category": "Fintech",
-      "why_it_matters": "New technological investments in parametric insurance could help underwriters manage climate risk more efficiently across agricultural and property sectors.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87085"
+      "headline": "HDFC Sales Penalised ₹2 Crore by IRDAI for Multiple Regulatory Violations",
+      "summary": "The Insurance Regulatory and Development Authority of India penalized HDFC Sales two crore rupees. The action follows multiple regulatory violations discovered by the insurance sector regulator during its examination.",
+      "category": "Regulatory",
+      "why_it_matters": "Enforcement actions against distributors highlight how intermediaries must adhere strictly to compliance standards to protect their licenses and avoid severe financial penalties.",
+      "source": "Moneylife",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcUN3ejllY3dqeW5NQmxJaHhGQUFrd1RXYTFVS1ozazBjTmRPZy1PcHFoWVBEVWFzSTI4RGk4VEE5WktiYzlORi0wM2dHVEs1dkx2STYwby1vVWVtUDZ3OWtBdk8wTktYemlmTjl3cXJjTFVKWFF5UXFISnVrTlRDakJYY1VQcmt6NEM2dkJIaXJKX1lzdFlkWktvbzNyTHFUaVJHaUh1T1ZGY3Jqc2Z5MVZFZEZzQzg?oc=5"
     },
     {
-      "id": 40,
-      "headline": "Bajaj Life Insurance launches focused midcap growth fund via ULIPs",
-      "summary": "Bajaj Life Insurance has introduced the Bajaj Life Focused Midcap Growth Fund through its Unit Linked Insurance Plans. The New Fund Offer opened on December 17 and runs until December 30.",
+      "id": 98,
+      "headline": "IRDAI Imposes Rs 1 Crore Penalty on India First Life Insurance",
+      "summary": "The Insurance Regulatory and Development Authority of India levied a one crore rupee fine on India First Life Insurance. The regulatory penalty addresses underwriting and refund lapses found by the authority.",
       "category": "Life",
-      "why_it_matters": "Expanding equity fund options in unit linked insurance plans may influence how insurers manage customer acquisition and investment risk in volatile markets.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/personal-finance/bajaj-life-insurance-launches-focused-midcap-growth-fund-through-ulips-nfo-opens-december-17-11797510637021.html"
+      "why_it_matters": "Underwriting and refund errors can damage consumer trust, prompting life insurers to strengthen internal controls and governance frameworks to avoid regulatory sanctions.",
+      "source": "TaxGuru",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY0FVZFJvVmYxZk9jcVpsLTVxUnNEb3RPclV4ekdBTUJCVjZrcFM2RE44U1c3NE1wTzl2bi1fXzl5bTc4X3U3Z3FtY0d6RjdJb1Zlc2tyTDNkX2Y5NEpXbVVUZURiY1oxWEppZmJDd3lTUzYzNXdiQlJ0SzI4azEwY01RUWFoWWhNeHoyOWpQczFDRkhDdHk0OUJha2hEYW8zU0ZfaFlXZlJTTE9uRWFzenpuY2FOMUJsRUE?oc=5"
     },
     {
-      "id": 24,
-      "headline": "General insurers navigate claims inflation and regulatory shifts in 2026",
-      "summary": "Structural changes, rising claims costs, and double-digit health growth challenged India's general insurance sector in 2026. Proposed distribution reviews and the Bharat Maritime Insurance Pool marked key developments.",
-      "category": "General",
-      "why_it_matters": "Rising claims inflation and evolving distribution economics could impact the loss ratio and profitability of non-life underwriters going forward.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/year-ender-2026-claims-inflation-regulatory-overhaul-and-new-risks-test-general-insurers/136815116"
+      "id": 106,
+      "headline": "ICICI Life Insurance’s Annuity Business Grows in Delhi",
+      "summary": "ICICI Life Insurance recorded an 89.85 per cent growth in its annuity business in Delhi during the first half of financial year 2027. The strong expansion highlights rising consumer demand for retirement income products in the region.",
+      "category": "Life",
+      "why_it_matters": "Rapid growth in annuity portfolios can improve long-term business diversification for life insurers while addressing demographic demands for guaranteed retirement cash flows.",
+      "source": "Fortune India",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHRaSVc2OEpPSXMzMXA1TmVsUUk2ajEwaU1lV2ltaTZfbEpqUG9uZVpmd3lZYVlydEltNHZLZm5rbkZsSFV4XzEyTjdEeDVxaEE4ZV9BeHRCenk5STIwRVRRakFNdVJrak8yRENuNHBDZ3RZMHQ4UU52MjRhb2RGMHNybXBPMzdmc3ZzRzM0UkRiaHVONFYxUlpCalk3c2p1Zmh5OFVmbDBpaHhQdFllaFlLa2lMMjFsVThyMnd3WdIBzAFBVV95cUxOSmkzdWMySmxMdWx2b0NUTDZSOFRKVmRVUGdXdmFXS051Wl9XODRNRnVUYUlHY3hrdm1KRXppNk5KbmpUMVBSR1lrdEtWdnFrTDhSUDRKMkhCZExnZkVvR0JlWUhvSmhLVXBVUzQ5Z29EdF9hNnlPSHAzam5Xb3p3TldlZWc1OHg4WHFvU1NOb3ROMlF2c2NBTVZqLW1pMWVWSklfdkxSU19weERrdzZYb1BSSTA3TlpKMHV5V21qeGZxYVJ3WmRLdWszMmQ?oc=5"
     },
     {
-      "id": 92,
-      "headline": "Survey highlights gap between health insurance awareness and ownership",
-      "summary": "While 90% of surveyed individuals understand the importance of health insurance, 80% lack coverage. Industry reports emphasize that medical bills can drain household savings.",
+      "id": 82,
+      "headline": "Insurance Awareness Fails to Translate Into Ownership: Policybazaar Report",
+      "summary": "A Policybazaar report revealed that although 87.9 per cent of respondents knew about health insurance, only 20.3 per cent actually owned a policy. The study noted that this awareness-to-ownership gap is even wider for term insurance products.",
       "category": "Health",
-      "why_it_matters": "Low policy ownership despite high awareness indicates that health insurers may need to rethink their underwriting and distribution strategies to improve penetration.",
+      "why_it_matters": "Persistent protection gaps can limit market penetration for health and life insurers, requiring companies to rethink distribution strategies and consumer education efforts.",
       "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/personal-finance/indians-know-insurance-matters-so-why-are-8-in-10-without-health-cover-126121700438_1.html"
+      "link": "https://www.business-standard.com/finance/insurance/insurance-awareness-ownership-gap-health-term-home-insurance-policybazaar-report-126121801065_1.html"
     },
     {
-      "id": 17,
-      "headline": "Indian banks face severe cash crunch as tax outflows drain liquidity",
-      "summary": "Corporate tax payments drained funds from accounts, causing a liquidity deficit for Indian banks on December 16. During trading, overnight borrowing costs exceeded the Reserve Bank of India policy rate.",
+      "id": 104,
+      "headline": "India’s Insured Population Jumps to Nearly 40 Crore",
+      "summary": "India's insured population has expanded to nearly 40 crore over the past decade, according to a recent report. The milestone reflects broader penetration across various insurance segments in the country.",
+      "category": "General",
+      "why_it_matters": "A growing insured base indicates expanding addressable markets for insurers, though managing loss ratios across diverse customer segments remains a key underwriting challenge.",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMixwZBVV95cUxPeVF2QXhZQUFqcTJyc0JJVUs4QkY2d3ZIcXBLN0pWSDU2S2RyWGx5WndCS2pnX3FxMFRaZ096TnprV3hJVTZGS2ExY2d2U2FVb3MzdFpKQ1ZYTk5lREYwTFR4UnJYNnpibXR0UW5Vc3drU05mWDdFRlNoaGtVZy02MzlHbWMxNGVBQ3BFN2pXVVlscm05SXZybHliY09TbzkydHpEZ3I2aEIyMWxkSWhDaWtoREJmaFVkYlFxWmV3OTNPcTVuOVNqN3d5enRYT05RV0FlamFFVW1vOEtkUHFKYXd5ajBlcmVBRGtmazM2QWhkTjN1OVYteU5mUWdzYWdyUDFaVTBJbXQwQnRZcjZvcl9Sb1BNRFRCb0xvd2V5N3VOa0hnWVdKMDliN3J5eDY2c3A0aFJIQ3g0Wm1HdGJSZktJRjU0UlB5OVhmOUx5cFd3bzN5S3ZOUk14Qjk1RTZGcS1paThpajNITkJ3MUt2OFkxNzFqRGdSVW81MU5La3lEVUVxeXdGdmg4aDlXbGFGYU9RSkJDeVBTWUtOa2tLclFNYkhxYjNxNG9wR3JkWWV1S085WTRUMEtzWWFRYjNjS2FDQllTc0tZV0pyX2FwcWdrMF81cXhtVVRteEVael9tS0h2YjRTWGRkVHU2Y3VwaXBGMWxpMkJhdjhicV9SZjdMdXh5WnVBQ2tJTnN6V2FLaFdxZmJ0WXJlVHZGVzhQRnVFaXJoZmlxQlJyZDZOWGdKd3hTTDdMdlVTZ3pfNmVYTC1vMFNjVVRaMjF3YUdHUl9vWmhhaTlZbm96TEhfbnNrYW5PMW51QmkzNU8zLVBLd2VReDRPQlNwWGJURTZDN2pGV2dVMHlfTnNoemt6QzJzSENaQVpOOUtKXzM3VUlwemowWko0MEVTbklsR3l0OUVwWWtrdGJVLVpOQkJCbDMzWFFRaU5mb3dQazNzMnFMQkViSXdCYWpkRHFWMTE2YjFrUy02OXl2c1hBbjlfTkx1TEpqR3ZwX0tEZkY2RFhxeXppX1F4RHMwVlVqUXkzYjhMdExnZWlpWlVLTGxEeUVIeEZCT2pXcWJUbkN1WVk5cUJNUmhOdWlkRk1IZTFPc1l6b2NkNA?oc=5"
+    },
+    {
+      "id": 85,
+      "headline": "RBI Conducting Due Diligence on IDBI Bank's Potential Buyer Fairfax",
+      "summary": "Due diligence is currently being carried out by the Reserve Bank of India regarding the subsidiary of Canada's Fairfax Financial Holdings, which is the prospective purchaser of a 60.72 per cent stake in IDBI Bank. On Friday, an official mentioned that a specific completion timeline has not been provided.",
       "category": "Banking",
-      "why_it_matters": "Tightening banking system liquidity can increase the cost of funds and impact short-term interest rates across financial institutions.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/indian-banks-face-worst-cash-crunch-in-21-months-on-tax-outflows/136821220"
+      "why_it_matters": "Thorough regulatory scrutiny of bank ownership changes helps safeguard financial stability and ensures that prospective buyers meet stringent banking sector fit-and-proper criteria.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/news/rbi-conducting-due-diligence-on-idbi-bank-s-potential-buyer-fairfax-126121800822_1.html"
     },
     {
-      "id": 18,
-      "headline": "Gen Z accounts for 25% of India credit-active population",
-      "summary": "Nearly seven crore young borrowers contribute to Gen Z representing 25% of India credit-active population. A second credit product is accessed in an average of 18 months, according to TransUnion CIBIL data.",
-      "category": "Banking",
-      "why_it_matters": "Changing borrowing habits among young demographics could alter retail loan portfolios and asset quality metrics for lenders.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/gen-z-accounts-for-25-of-indias-credit-active-population-small-ticket-loan-delinquencies-stand-at-7-4-report/136819859"
-    },
-    {
-      "id": 122,
-      "headline": "SEBI mandates full insurance for gold stored in ETF vaults",
-      "summary": "Securities and Exchange Board of India has mandated full insurance coverage for gold stored in vaults for gold exchange-traded funds. The directive aims to protect investor holdings against asset risks.",
-      "category": "Markets",
-      "why_it_matters": "Stricter vault insurance rules may increase operational expenses for fund houses managing commodity-backed investment products.",
-      "source": "India Today",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObW1fb0Z4a2Myc3M4TDBFajFQRTdxMUFzdHZROE5PNVd3OWR4RTNHLTVoYWpfNkJFT1NUb3lZT0hub290SE5pM2w5LVNSUzVRQU5WeXlOajBoUTVxeGJVenQ4TmR3TDBBd3E4SWlsbi1OZDZlcDVDWW1NeWRfcmowSGVLamJMNTRnNF9VV3BJV2xFdnc5YVd6TVUzeWZWYW8tcy1YTmhQRlBzTkIxV3BVNWcwVXYxT1nSAbwBQVVfeXFMTjJJZXl5T1hPRXgzNFFBYnZ4ekJJTjdzNHdFdFBQbTg4VXBJcTc4TGFBUUpoNDdrYWYzYlpzazhLYlMwNVJ1M2dfX2tRZHI1YnhXdkV5V21jWS12Z3ZjZnp6a0xVOXh5U29aOWtMbzdJbTVIOFE3bmR2RnN0TU94azJuTlJIR1NINTZyMXFXRWJuQ215SWMzR0thalVVV1NpMzE2d0Y3NGhJcm9RbmhIT2hzb0thNEtmUjlrelo?oc=5"
+      "id": 44,
+      "headline": "PhonePe Launches Credit Score Pro on Mobile App",
+      "summary": "To assist users in comprehending their credit profile and enhancing their score, PhonePe has introduced Credit Score Pro. By paying a subscription amount, customers are able to access this feature through the mobile application.",
+      "category": "Fintech",
+      "why_it_matters": "Fintech platforms offering credit health tools can empower retail borrowers to manage debt better, potentially improving credit quality for partner lending institutions.",
+      "source": "Mint Money",
+      "link": "https://www.livemint.com/money/personal-finance/phonepe-launches-credit-score-pro-check-subscription-amount-steps-how-customers-can-avail-feature-mobile-app-11797582594977.html"
     }
   ]
 }
