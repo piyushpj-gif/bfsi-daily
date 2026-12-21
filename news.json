@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "stories": [
     {
-      "id": 78,
-      "headline": "IRDAI Imposes Rs 3 Crore Penalty on Bajaj General Insurance",
-      "summary": "For regulatory violations, a Rs 3-crore penalty has been slapped on Bajaj General Insurance by IRDAI. Compliance requirements enforced by the insurance sector watchdog are highlighted by this regulatory action.",
+      "id": 80,
+      "headline": "IRDAI to issue guidelines for India's public insurance registry",
+      "summary": "IRDAI plans to issue guidelines for a public insurance registry in India. The initiative will create a centralized database for the insurance sector.",
       "category": "Regulatory",
-      "why_it_matters": "When regulators penalize insurers for compliance failures, companies must tighten internal controls to protect their solvency margins and avoid further regulatory censure.",
-      "source": "The Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWUJIT1phc25qN1FidGg5Z1d3NEFtakNydkdPTWxST1RSZUpjYlhfcnROSGRvUkJ2RWpWWFY5RFhMOWNxMDhVXzk4Z0pmX19MSTA5QUppM1ExYnpyWUxGUU9pSlktTUpnVGVGcklWOFgyNmp6SUhmWGd1bHd6ZE5ZaERQeWMyV3lyOEE4MjlfV216emhSWEg5TF9uMmNLQVBaanlFdEJxam96SWNaNFAzUnFHLWxLRGt0TGt4bHBzRTYtVFJDMk5jcTRB?oc=5"
-    },
-    {
-      "id": 82,
-      "headline": "ESIC Notifies Employees State Insurance General Regulations",
-      "summary": "ESIC has notified the Employees’ State Insurance General Regulations, introducing revised requirements for registration, contributions, claims, and benefit administration. These changes formalize updated administrative procedures under the ESI framework.",
-      "category": "Regulatory",
-      "why_it_matters": "Updated statutory regulations require employers and administrators to adapt their compliance processes to avoid disputes during claims settlement.",
-      "source": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPbWRVVUVncjNRN1E0VW8yNmNFVHNiYzNyTFlOT0tJajNHQlpCZlZOWWx5a0hCelB1WkF5NnBqQWFnb2Q2SWdrZE9DXzFVZ0g1cTVBa1NqLTNCV2EzdHdyMjEwZFQtTl9HYzEwT2RRVzc5ZVRxZXdhTVRtSThmaFN0SDU4VFdXbDRMVGI1OXltcnQ4c0FCTHFGRE9oSlJjWkFzdFliODVjZWFleHMyYlRfV3JDNUY3Q182U3VJc2hCUGRCVWlhd1czeHg4Rjk0OTYyMTdUdUNkTEtJOGJlNjJFeENKay1nRjNQcExsaE9KZnpwYzhMR2VWVXZxX0VUQlY0Z1lWTXpNYk9jNzNON1UxWl9nVDlLc1RFNU1oYXAwZ3pMR3NhUWtpSnczX1JfT09PY3FmOXpTaXo?oc=5"
-    },
-    {
-      "id": 77,
-      "headline": "LeadsConnect, UNDP India, and Digit Launch Farm-Level Crop Insurance Pilot",
-      "summary": "A farm-level crop insurance pilot covering 10,000 farmers has been launched by LeadsConnect, UNDP India, and Digit. Addressing localized losses, the product treats every insured farm as an independent unit, unlike conventional area-based schemes.",
-      "category": "General",
-      "why_it_matters": "Adopting farm-level unit assessments can alter underwriting risk models and improve loss ratio accuracy for agricultural insurers.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87136"
-    },
-    {
-      "id": 83,
-      "headline": "Himachal Pradesh to Launch Rs 10 Lakh Health Insurance Scheme on January 1",
-      "summary": "Himachal Pradesh will launch a health insurance scheme offering coverage of Rs 10 lakh starting January 1. The initiative aims to expand financial protection for beneficiaries in the state.",
-      "category": "Health",
-      "why_it_matters": "Expanded state-backed health coverage schemes could increase claims volumes for network hospitals and alter regional healthcare underwriting trends.",
-      "source": "The Tribune",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd05Fb2pON2ZFbXFVX3ZwQkQwWnRhSVFZTWNHcUlyekVUTVd6SXRQalhoWWVIaHlsTTg5aF95MUNfLVBYUFh1WDVvWnlBSWNJSHMzREY2WHMtNzFoWkE3Z1hhVFhaRVFlZzllendPdG9PMFVNRzdET19ENHVPaGVHek9HaUFoOW9ERmtNYm03NGp0VmRWd3R4Y3JwQmdHZkdBN21jLXdGczl5REw2d3BJ0gGzAUFVX3lxTE1xdWdQY1JzN0hUdlliNVIwZGp1emFnME5XUnZ1RmxrMml3aEZHNlVpTzFZZk03dkJocG5TbzltZDlYT0lPX3FkZUZLRGtta3daZXVfQzh5Ti15NzAzWWcxU1ZpWXZiclRRRGdyNmJGZW9jQ2Y3LVBfZWp1UXY5V2ZOQldCaXl5bUhhbEdOaXp6ZkpEeDlDZlRua2pSemRHdno0QUNRV2xHQVotcnFyemljUE9z?oc=5"
+      "why_it_matters": "When regulators introduce new registries, insurers must adapt their data reporting systems to comply with the upcoming mandates.",
+      "source": "NewsBytes",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYm0wSS1fV3R5LTBncUM0NzBDTTRsZEFyOG5Pc000d3FnZDctUEY1TmlibTY0LWJ4R1dWLWV4MDM3d2tSN1BQbkpGZ0lybkcwdU1RcEE1elZwcjI0blJBWmJyZm9GaExkeHUwVXpmUm9qR1ZuNUJVT3V0ZXlpZ2ZRc2NxZDdSNWZXUFFVSXJKSHAtSEh2V3ZmaDFRZHBuWUNnME93V0JjenZSUC1uTGVF?oc=5"
     },
     {
       "id": 81,
-      "headline": "India's Insured Population Jumps to Nearly 40 Crore in a Decade",
-      "summary": "India's insured population has jumped to nearly 40 crore over a decade, according to a report. The growth reflects wider adoption of insurance products across the country.",
-      "category": "Life",
-      "why_it_matters": "Rapid expansion in the insured customer base can significantly boost market penetration and long-term premium growth for domestic insurers.",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRlBhanNuYWE4ZU85OUZVcDZZRkVURWxHTlFuMk1YYlN6X3FCU2lnMnlyV05XMW1ObWRFTUtTcGxhX2NMMGxieWZIMDZQTkVkRmRxRGRQWjk4VDFVeF9HaGY5enY5RVV4NkdNSE9FQlJ4a25aQ25IeFBWZTNlcEdZMkFyR0oycTVsVzJKNXAyaDZZelF3Q05INmZNbVpwRlFzeElMOG9qemFhM3A1VHpDRXA5ZHE2MFhtblFMVDluREpSMjFyUTA1aFQzZ2xtdUNPWndmMHdERC1ZVGc4REZwUExRX2VqMzdGOGhtazZwTXF2QWRPYWJUclpnZ1pvMXk3Z1Fj?oc=5"
+      "headline": "IRDAI's 10% premium hike cap and senior health insurance costs",
+      "summary": "Seniors face health insurance premium increases of up to 50% despite IRDAI imposing a 10% hike cap. Policyholders encounter higher renewal costs due to underlying medical inflation and age-based reclassifications.",
+      "category": "Health",
+      "why_it_matters": "Understanding how pricing caps interact with age-based risk pools can help underwriters design sustainable health products for aging demographics.",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU0M0a09rTm1uQ0JhdHRCRjJjOEQ2XzVEenBCX3ZOT21ydjZKS25vN1pqaWVnOEFWWUZfcWRnTFVBZEo0RnN0QUYzMFJKYmNWelNNM182dnc2WjREdElsWHlqQmMwSmxwckNsV095VFRBQV9JSnVrMnlpNEVtVnJyd1U2TEFNWjVPZHBodk1KUng0WmQ4MkxRa0luTWZLTkFySXp1czlDMllVd1R5RGVETGtRNm9lbVdHOEFodVdSd09GTWNLWU5jQzFWRVpHa01ScTE2ODNnZThDbkNKbGppN2ZrSlY3a0E?oc=5"
     },
     {
-      "id": 80,
-      "headline": "India Wins 2026 UN Small Island Developing States Partnerships Award",
-      "summary": "For a climate and disaster insurance project, India has been honored with the 2026 UN Small Island Developing States Partnerships Award. International appreciation for India's disaster risk financing initiatives is highlighted by this recognition.",
+      "id": 82,
+      "headline": "Commission cap could put 2.07m jobs at risk, study finds",
+      "summary": "A study warns that proposed insurance commission caps could put 2.07 million jobs at risk and slow premium growth. The regulatory change may disrupt traditional distribution models across the domestic insurance industry.",
+      "category": "Regulatory",
+      "why_it_matters": "Potential commission limits could force intermediaries to restructure their compensation models, affecting overall acquisition cost and distribution dynamics.",
+      "source": "Asia Insurance Review",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWVNsZWFralRqUk1GZzlmbERPSERZNHpyVGFHLWIzVGxseFF0Ulg1QXZZU21iY20xdVUxR3ZGWWhfWG14dF9CYkVwVGJXODN4dkJ0YnZVRkdUTUE5SlNoV2hDUVdUOUltcWVySWxEV0haRGtyT2tsc2xTNEg0U0lyUS00ZGZXb3otdm95ZlhDNFAyOXZyeU03b2ltbkQxQmpSOXFaZ0pGU092dTEwR0h5LXh5bzlQZ0RoejF2ME9DTlRidHNuNlBQTkNwV0wtUEVjQ0ZsM0REQTR4LXFFbUxOcHY2ZnN1b19jYVBJWElYRVNVTlVxZ0NEcU5GemxhRGJD?oc=5"
+    },
+    {
+      "id": 76,
+      "headline": "Bima Sugam: Transforming Insurance Distribution in India",
+      "summary": "Through Bima Sugam, New India Assurance aims to feature its most affordable rates throughout the majority of product segments. By utilizing this digital platform, the insurer seeks to transfer the advantages of lower distribution expenses straight to consumers.",
       "category": "General",
-      "why_it_matters": "Global recognition for climate insurance models may encourage local insurers to develop specialized catastrophe and disaster risk solutions.",
-      "source": "News On AIR",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMm5SVFZxMVZhUy1sajg3OEdtTWNmYmFOVlZlMnpNMXNQWFlJVzk0RWczaW5JY1VmVV9JN2hXWWU0VGJXUHE3WThiU2otY1JVdmRaYzJnXzU3MllTd0FfcFV6WDhKX0FISGQ2SnA4NHpyTlA0T1VxWTZaX2FsM3JHWGIyTElDSGowaHd3aWdfZFJuS3g5YkRhOXlNVTY4Sk5kdEdPMTJyNWpxdGtnVnZ2dmRKWWJWZURQV1NhM0JBUjFWSURkRGx6WnZTWHdfZGpXUzk0?oc=5"
+      "why_it_matters": "Adopting low-cost digital distribution channels can reduce acquisition cost and reshape pricing strategies for general insurers across the market.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/87157"
     },
     {
-      "id": 24,
-      "headline": "Kotak Mahindra Bank Receives RBI Approval for IndusInd Bank Stake",
-      "summary": "Acquiring up to 9.99% of IndusInd Bank has been approved for Kotak Mahindra Bank by the Reserve Bank of India in a letter dated December 18, 2026. Within a year, Kotak must build a significant shareholding, otherwise the permission will lapse.",
-      "category": "Banking",
-      "why_it_matters": "Bank equity acquisitions authorized by the central bank can trigger strategic consolidation and shift ownership patterns across the banking sector.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/kotak-mahindra-bank-gets-rbi-approval-to-acquire-up-to-9-99-pc-stake-in-indusind-bank/136867407"
+      "id": 78,
+      "headline": "Retirement Plans: The Annuity Advantage and Pension Trends",
+      "summary": "IndiaFirst Life Insurance CFO Kedar Patki notes that the population aged 60 and above is projected to reach about 34.7 crore by 2050. The data highlights that 18.7% of older people currently lack an independent source of income.",
+      "category": "Life",
+      "why_it_matters": "Demographic shifts toward an aging population can expand the market for retirement and annuity products, influencing long-term product planning for life insurers.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/87149"
     },
     {
-      "id": 26,
-      "headline": "RBI's New Business Correspondent Framework May Raise Rural Banking Costs",
-      "summary": "Banks must organize their business correspondent networks into BC-Banking Outlets and BC-Banking Touchpoints under the revised framework effective April 1, 2027. The operational viability of agent networks could be tested by this structural change.",
+      "id": 83,
+      "headline": "India’s insured population jumps to nearly 40 crore in a decade",
+      "summary": "According to a report, India's insured population has expanded significantly to reach nearly 40 crore over the past decade. This growth reflects broader financial inclusion and greater awareness of risk protection.",
+      "category": "General",
+      "why_it_matters": "An expanding insured base can improve loss ratio stability and broaden the risk pool for property and casualty underwriters.",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOVkk0NEprSW5iTlFlbGxHMFliZEc1MldZUmtBdkttWlpxVXVsc0VsdU1QblBnWnZvRHJEc18tUS1OSHZuaFMzLTJUSkpWQ3AydllJNHJoc3Z4dXByWHk5REN2eTg0MGRkYUdPRzZYWUc3TzNreDVmTE0xb05LdXE1b2duNS00N1dzVDBFZWtLNnZzWVRtTG0zOTFFNkV1RXlRZDNmMkh1ZjJqTW9aaXphMnZXRDc0aVpaUDc4Q3JacHZSZldtX0VyNTYyUWhCaDhhTmJYWXBxZG5vTTYxZWRSUktneWVfSmU2eFF1eGd5MlVFRElUNm11LXZKNVEyZGdHN1JPNnB1em5aTFhCamZCQW9TVTYwM0F1dTN2ODRSVGg5M1QtMFJxTVJwWVlLSHRWODhUbEdVYlc0R1dRY2FsVFoxWjJpcnhu?oc=5"
+    },
+    {
+      "id": 73,
+      "headline": "India's digital lending and insurance markets set for strong growth",
+      "summary": "Razorpay reports that India's digital financial ecosystem is poised for substantial expansion through FY31. Digital personal loans are expected to exceed Rs 7.1 lakh crore, while online insurance premiums could surpass Rs 5.48 lakh crore.",
+      "category": "Fintech",
+      "why_it_matters": "Rapid digitization in financial services can accelerate digital underwriting adoption and alter traditional credit and insurance distribution channels.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/news/india-s-digital-lending-insurance-markets-set-for-27-28-growth-razorpay-126122000247_1.html"
+    },
+    {
+      "id": 13,
+      "headline": "Bank of Maharashtra reports Rs 92.54 crore cyber fraud",
+      "summary": "A cyber fraud amounting to Rs 92.54 crore, encompassing 1,113 illicit transactions spanning 57 banks, has been disclosed by Bank of Maharashtra. Between December 14 and 17, 2026, accounts associated with both the BCCI and the Maharashtra government were reportedly targeted.",
       "category": "Banking",
-      "why_it_matters": "New structural mandates for agent networks can increase operational expenditure and affect net interest margins for banks relying on rural outreach.",
+      "why_it_matters": "Such cyber breaches highlight vulnerabilities in transaction approval systems, prompting banks to strengthen cybersecurity and authentication controls.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbis-new-bc-framework-could-raise-costs-of-rural-banking-test-agent-network-viability/136866829"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rs-92-5-crore-bank-of-maharashtra-fraud-bcci-and-maharashtra-government-accounts-targeted-by-hackers/136892187"
     }
   ]
 }
