@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "stories": [
     {
-      "id": 102,
-      "headline": "IRDAI to Clarify Data Scope and Access Rules in Upcoming PIR Guidelines",
-      "summary": "Data scope and access rules will be clarified by IRDAI within its upcoming PIR guidelines. Regulatory compliance for insurers will be impacted by these changes, according to the publication source.",
-      "category": "Regulatory",
-      "why_it_matters": "When a regulator issues new guidelines, insurers must adjust their data frameworks to ensure full compliance before the effective date.",
-      "source": "The 420.in",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYUZsSmdLT2lVQzNvQkd3VXloSWJOazMybjdkc2NSX3ZnTTIwQlhkMjRzQy1pb3ZuS2ZQZUYwV05ibXJLenk3N2Y2dG9OejlNNllncmJmS2RETHB3MW55MWFleXNVU0dVUkVjbGt5cW1UMGpUSzZackFnSjlZNFdRRlU4RzNSdEVBVkxjVkFpbkNERkcz?oc=5"
+      "id": 11,
+      "headline": "Acko General flags EOM breaches, cybersecurity incident and losses in IPO papers",
+      "summary": "Pending its request for regulatory relief for FY26, Acko's general insurance arm exceeded expenses of management limits in consecutive financial years. Continued consolidated losses and a cybersecurity incident were also flagged in the DRHP.",
+      "category": "General",
+      "why_it_matters": "When a digital insurer breaches expense of management limits, it can face regulatory scrutiny that impacts its acquisition cost structure and compliance planning ahead of an initial public offering.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/ackos-ipo-papers-flag-continued-losses-eom-breaches-and-cybersecurity-incident/136952590"
     },
     {
-      "id": 106,
-      "headline": "LeadsConnect, UNDP India & Digit Insurance Launch Tech-Backed Crop Insurance",
-      "summary": "LeadsConnect, UNDP India, and Digit Insurance have launched a tech-backed individual farm-level crop insurance product. The offering brings new risk solutions to agricultural markets.",
+      "id": 107,
+      "headline": "Jio Financial Services and Allianz infuse Rs 200 crore into reinsurance JV",
+      "summary": "To support the scaling up of its operations, Rs 200 crore of fresh capital has been infused into a reinsurance joint venture by Jio Financial Services and Allianz. During its first six months of operations in FY27, Allianz Jio Re underwrote gross written premium of Rs 510 crore.",
       "category": "General",
-      "why_it_matters": "Innovative crop insurance models can expand market penetration and help general insurers manage systemic agricultural risks more effectively.",
-      "source": "AgroSpectrum India",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeUx3dXBIVjRjLUgwM3JNX0FrMkpnRU45WGVkZ0JzX1l4ZXI5X1I4NjY3WndTVmx4VGRxRHBWLUJNT05DTFBXa1dBMkNQRGJnR0J2emtpdU1sRTYxdGFEYzdTNmdZM29BX09xMms0aXh1WGh0NGgyYTlMSXBfSER5MFZHVE9LQ3VFOGtTaG5NSnBlY1psV2Zjb2thbXlOXzlhZFlZR3h4dG1LTTBTWFBvRllFMjNOWjhLQ3ZJR3ZmT0RWaHpqNTgxTmlTNEFfNGl0ekhfY3AwMlVmWnc?oc=5"
-    },
-    {
-      "id": 98,
-      "headline": "Allianz to Establish Syndicate 1891 at Lloyd's",
-      "summary": "Holger Tewes-Kampelmann, CEO of Allianz Re, announced the creation of Syndicate 1891 at Lloyd's to underwrite multi-line reinsurance. The initiative combines underwriting expertise with capital from investors like GIC and Gallatin.",
-      "category": "General",
-      "why_it_matters": "New reinsurance syndicates can alter capacity levels and pricing dynamics across the global underwriting cycle.",
+      "why_it_matters": "Additional capital infusion can strengthen solvency margins and underwriting capacity for reinsurers as they scale up operations in the competitive domestic market.",
       "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87173"
+      "link": "https://asiainsurancepost.com/archives/87214"
     },
     {
-      "id": 99,
-      "headline": "AXA Launches Reinsurance Syndicate 2030 at Lloyd's",
-      "summary": "Reinsurance Syndicate 2030 at Lloyd's has been launched by AXA to exclusively reinsure risks originating from the AXA Group. Over the agreement duration, total premiums ceded are projected to reach ca. Euro 1 billion.",
-      "category": "General",
-      "why_it_matters": "Internal reinsurance vehicles can improve capital efficiency for large insurance groups by centralizing risk transfer structures.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87171"
+      "id": 16,
+      "headline": "Acko files DRHP for IPO, seeking ₹1,250 crore fresh capital",
+      "summary": "A fresh issue of up to ₹1,250 crore alongside an offer for sale of up to 1.9 crore shares makes up Acko's proposed offering. Selling shareholders include Amazon and Lightspeed, while a pre-IPO placement of up to ₹250 crore may also be undertaken by the company.",
+      "category": "Markets",
+      "why_it_matters": "Digital insurers entering public markets must demonstrate scalable underwriting profitability, which can influence valuation metrics across the insurtech sector.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/acko-files-drhp-for-ipo-seeks-1250-crore-fresh-capital-amazon-lightspeed-among-sellers/136951820"
     },
     {
-      "id": 34,
-      "headline": "Aditya Birla SL Pension Fund Launches NPS Swasthya with Health Cover",
-      "summary": "NPS Swasthya has been introduced by Aditya Birla Sun Life Pension Fund, providing family health insurance cover of up to ₹30 lakh. For eligible medical expenses, subscribers have the option to withdraw up to 25% of their contributions.",
+      "id": 125,
+      "headline": "SBI Life Insurance and Muthoot MCred partner to expand insurance accessibility",
+      "summary": "Muthoot MCred Limited and SBI Life Insurance have partnered to enhance insurance accessibility for customers throughout India. Wider customer bases will be reached by leveraging distribution networks through this alliance.",
       "category": "Life",
-      "why_it_matters": "Integrating health benefits into pension offerings can enhance product attractiveness and influence customer acquisition strategies for life insurers.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/personal-finance/aditya-birla-sl-pension-fund-launches-nps-swasthya-with-30-lakh-health-cover-eligibility-and-benefits-explained-11797871576054.html"
+      "why_it_matters": "Strategic bancassurance and corporate partnerships can lower customer acquisition costs and expand insurance penetration into underserved tier-two and tier-three markets.",
+      "source": "Indiablooms",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWHkxWjk0dThXNzN4LTJEUWtIRGJJQ05lbUUyM1hvTndESFhOR01Qc1hua2tfVV9UTlhsYW9mYnpyNkF6NmlNbU56Y002bjVKMVRMb2NnMHl6U1lzVk9qQ0tYVHl3V1RSa0RpTkZ2MDRMV1cxRXlsUm5Bd1ZhXzJ2WFE5U0EtdHdTaXdyUkxuLTdzRHhrRHFnQnVPclFFR3MwRjR5NHRON3NCbHU4dnVXSmoyQzM1TFBnak9LY1Q4Q1czSDd0SHJRUjBwcDd1Y0ZPbm9HcVg1QkxrMnRBZkx4clQ5cVNueHhBNWwtejFuNndUd2F3QmpnYkNjTUg4dnJWSGpDd3l4MTdFZ255QkE?oc=5"
     },
     {
-      "id": 104,
-      "headline": "India Health Insurance Premium Collection Surges Over Four Years",
-      "summary": "According to Asia Insurance Review, health insurance premium collection in India surged during the last four years. Meanwhile, the growth in insurance claims remained relatively slow.",
+      "id": 110,
+      "headline": "PB Fintech subsidiary PB Health acquires 430-bed Jaipur hospital",
+      "summary": "A 430-bed hospital in Jaipur has been acquired by PB Health, which is backed by PB Fintech Ltd, the parent company of online insurance marketplace Policybazaar. Bridging the gap between healthcare delivery and health insurance was described by PB Fintech Chairman and Group CEO Yashish Dahiya as part of the company's effort behind the acquisition.",
       "category": "Health",
-      "why_it_matters": "Divergence between premium growth and claims payout trends can directly impact the loss ratio and underwriting profitability of health insurers.",
-      "source": "Asia Insurance Review",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNQW8xajN6aC16ZllzMjB1eUdLeDY4UnR6TWpLLWpzenNLdXdiWlRUS0pQakt1eGZ3ZmhyVkNScy1wVWRMZENLYUttU2p4MVRTc09ObDRTOThvS2tYdkl4LVk0c0RnNDg5cXF3VTJ2RGlzTzZiajROVlp3ZlBCOGZXbUlTc1pGTFFkYUcxNDBGQzhkWm1mMm5sS3JWbUwycDljNDRwV0h5OGF4RE1XMm5xeGZFRWtPOVV2anJMSmdEeDZkQWNORWVYb09ZME94MVc4VlpPclFTeXRIY2NKeEt2YUR4dENqcnZNQXZpUWlEb2s4b3pWWGM3TE5VZThEV2laNEhSdmZsSjBFUHZTWjZhaXRHSndKWE01?oc=5"
+      "why_it_matters": "Integrating healthcare delivery with digital insurance platforms can reshape claims settlement experiences and influence hospital network partnerships for health insurers.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/87201"
     },
     {
-      "id": 25,
-      "headline": "BharatPe Secures Final RBI Approval for Payment Aggregator Licences",
-      "summary": "Operating as a Payment Aggregator for offline and online businesses has received final RBI authorisation for RIPL. Its position within the regulated payments ecosystem is formalised by this approval.",
-      "category": "Fintech",
-      "why_it_matters": "Final regulatory authorisations can reduce operational uncertainty and allow fintech entities to scale their merchant acquisition operations securely.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/bharatpe-secures-rbis-final-approval-for-payment-aggregator-licences-physical-and-online/136917408"
+      "id": 90,
+      "headline": "RBI tightens governance framework for risk, compliance and audit functions",
+      "summary": "The Reserve Bank of India has tightened governance requirements for commercial banks, mandating greater independence for risk management, compliance and internal audit functions. The new framework bars linking pay to financial performance and widens prior approval requirements for key appointments at systemic banks.",
+      "category": "Regulatory",
+      "why_it_matters": "Stricter governance and compensation norms can alter operational risk management structures, affecting compliance costs and board-level oversight for scheduled commercial banks.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/news/rbi-extends-deadline-for-aifis-to-implement-control-norms-to-july-2027-126122200870_1.html"
     },
     {
-      "id": 27,
-      "headline": "Banks Changing UPI Transaction Alert Policy Starting January",
-      "summary": "Digital transactions worth Rs 500 or less will no longer trigger SMS alerts from several Indian banks starting January 2027 under RBI guidelines. For payments up to Rs 500, RBI rules render SMS notifications optional while mandating alerts for higher amounts.",
+      "id": 21,
+      "headline": "RBI strengthens bank control functions, requiring direct Board reporting for CROs and CCOs",
+      "summary": "Commercial banks face tightened governance requirements mandated by the Reserve Bank of India to ensure greater independence for compliance, risk management, and internal audit functions. Premature removal of their heads requires Board approval under the new framework, which also provides for minimum three-year tenures.",
       "category": "Banking",
-      "why_it_matters": "Modifying transaction alert thresholds can help banks reduce messaging expenses while altering customer communication flows for digital payments.",
+      "why_it_matters": "Mandating fixed tenures and direct board reporting lines can enhance the operational autonomy of key control functions, reducing institutional risk for lenders.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/hdfc-icici-axis-and-all-other-banks-are-changing-upi-transactions-alert-policy-starting-this-january-as-per-rbi-guidelines-what-the-changes-mean-for-you/136915958"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-strengthens-bank-control-functions-cros-ccos-to-report-directly-to-board/136948760"
+    },
+    {
+      "id": 53,
+      "headline": "RBI rules permit banks to omit debit SMS alerts for transactions up to ₹500",
+      "summary": "Banks will have the discretion to decide whether to send debit SMS alerts for electronic banking, card, and UPI transactions of ₹500 or less starting January 1, 2027. Transactions above ₹500 will still require mandatory SMS alerts under RBI rules, which also encompass email alerts.",
+      "category": "Fintech",
+      "why_it_matters": "Altering mandatory SMS notification thresholds can significantly reduce telecommunication overhead costs for retail banks while shifting consumer engagement toward app-based notifications.",
+      "source": "Mint Money",
+      "link": "https://www.livemint.com/money/personal-finance/paying-up-to-500-through-upi-you-may-not-get-debit-sms-alerts-from-your-bank-here-are-new-rbi-rules-from-january-2027-11797923172472.html"
     }
   ]
 }
