@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stories": [
     {
-      "id": 11,
-      "headline": "Acko General flags EOM breaches, cybersecurity incident and losses in IPO papers",
-      "summary": "Pending its request for regulatory relief for FY26, Acko's general insurance arm exceeded expenses of management limits in consecutive financial years. Continued consolidated losses and a cybersecurity incident were also flagged in the DRHP.",
-      "category": "General",
-      "why_it_matters": "When a digital insurer breaches expense of management limits, it can face regulatory scrutiny that impacts its acquisition cost structure and compliance planning ahead of an initial public offering.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/ackos-ipo-papers-flag-continued-losses-eom-breaches-and-cybersecurity-incident/136952590"
-    },
-    {
-      "id": 107,
-      "headline": "Jio Financial Services and Allianz infuse Rs 200 crore into reinsurance JV",
-      "summary": "To support the scaling up of its operations, Rs 200 crore of fresh capital has been infused into a reinsurance joint venture by Jio Financial Services and Allianz. During its first six months of operations in FY27, Allianz Jio Re underwrote gross written premium of Rs 510 crore.",
-      "category": "General",
-      "why_it_matters": "Additional capital infusion can strengthen solvency margins and underwriting capacity for reinsurers as they scale up operations in the competitive domestic market.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87214"
-    },
-    {
-      "id": 16,
-      "headline": "Acko files DRHP for IPO, seeking ₹1,250 crore fresh capital",
-      "summary": "A fresh issue of up to ₹1,250 crore alongside an offer for sale of up to 1.9 crore shares makes up Acko's proposed offering. Selling shareholders include Amazon and Lightspeed, while a pre-IPO placement of up to ₹250 crore may also be undertaken by the company.",
-      "category": "Markets",
-      "why_it_matters": "Digital insurers entering public markets must demonstrate scalable underwriting profitability, which can influence valuation metrics across the insurtech sector.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/acko-files-drhp-for-ipo-seeks-1250-crore-fresh-capital-amazon-lightspeed-among-sellers/136951820"
-    },
-    {
-      "id": 125,
-      "headline": "SBI Life Insurance and Muthoot MCred partner to expand insurance accessibility",
-      "summary": "Muthoot MCred Limited and SBI Life Insurance have partnered to enhance insurance accessibility for customers throughout India. Wider customer bases will be reached by leveraging distribution networks through this alliance.",
-      "category": "Life",
-      "why_it_matters": "Strategic bancassurance and corporate partnerships can lower customer acquisition costs and expand insurance penetration into underserved tier-two and tier-three markets.",
-      "source": "Indiablooms",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWHkxWjk0dThXNzN4LTJEUWtIRGJJQ05lbUUyM1hvTndESFhOR01Qc1hua2tfVV9UTlhsYW9mYnpyNkF6NmlNbU56Y002bjVKMVRMb2NnMHl6U1lzVk9qQ0tYVHl3V1RSa0RpTkZ2MDRMV1cxRXlsUm5Bd1ZhXzJ2WFE5U0EtdHdTaXdyUkxuLTdzRHhrRHFnQnVPclFFR3MwRjR5NHRON3NCbHU4dnVXSmoyQzM1TFBnak9LY1Q4Q1czSDd0SHJRUjBwcDd1Y0ZPbm9HcVg1QkxrMnRBZkx4clQ5cVNueHhBNWwtejFuNndUd2F3QmpnYkNjTUg4dnJWSGpDd3l4MTdFZ255QkE?oc=5"
-    },
-    {
-      "id": 110,
-      "headline": "PB Fintech subsidiary PB Health acquires 430-bed Jaipur hospital",
-      "summary": "A 430-bed hospital in Jaipur has been acquired by PB Health, which is backed by PB Fintech Ltd, the parent company of online insurance marketplace Policybazaar. Bridging the gap between healthcare delivery and health insurance was described by PB Fintech Chairman and Group CEO Yashish Dahiya as part of the company's effort behind the acquisition.",
-      "category": "Health",
-      "why_it_matters": "Integrating healthcare delivery with digital insurance platforms can reshape claims settlement experiences and influence hospital network partnerships for health insurers.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87201"
-    },
-    {
-      "id": 90,
-      "headline": "RBI tightens governance framework for risk, compliance and audit functions",
-      "summary": "The Reserve Bank of India has tightened governance requirements for commercial banks, mandating greater independence for risk management, compliance and internal audit functions. The new framework bars linking pay to financial performance and widens prior approval requirements for key appointments at systemic banks.",
+      "id": 15,
+      "headline": "Seven Insurers Face Penalties as IRDAI Tightens Oversight",
+      "summary": "Penalties totaling ₹13.89 crore have been levied on seven insurers over issues like governance failures, mis-selling to senior citizens, and unjustified health claims repudiations. Furthermore, four additional insurers have been handed six-month restrictions on opening new branches as part of enforcement actions by the insurance regulator during the year.",
       "category": "Regulatory",
-      "why_it_matters": "Stricter governance and compensation norms can alter operational risk management structures, affecting compliance costs and board-level oversight for scheduled commercial banks.",
-      "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/news/rbi-extends-deadline-for-aifis-to-implement-control-norms-to-july-2027-126122200870_1.html"
-    },
-    {
-      "id": 21,
-      "headline": "RBI strengthens bank control functions, requiring direct Board reporting for CROs and CCOs",
-      "summary": "Commercial banks face tightened governance requirements mandated by the Reserve Bank of India to ensure greater independence for compliance, risk management, and internal audit functions. Premature removal of their heads requires Board approval under the new framework, which also provides for minimum three-year tenures.",
-      "category": "Banking",
-      "why_it_matters": "Mandating fixed tenures and direct board reporting lines can enhance the operational autonomy of key control functions, reducing institutional risk for lenders.",
+      "why_it_matters": "When regulators penalize non-compliance, insurers must review their claims settlement and underwriting practices to avoid solvency and penalty risks.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-strengthens-bank-control-functions-cros-ccos-to-report-directly-to-board/136948760"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/seven-insurers-face-13-89-crore-in-penalties-as-irdai-tightens-regulatory-oversight/136988147"
     },
     {
-      "id": 53,
-      "headline": "RBI rules permit banks to omit debit SMS alerts for transactions up to ₹500",
-      "summary": "Banks will have the discretion to decide whether to send debit SMS alerts for electronic banking, card, and UPI transactions of ₹500 or less starting January 1, 2027. Transactions above ₹500 will still require mandatory SMS alerts under RBI rules, which also encompass email alerts.",
-      "category": "Fintech",
-      "why_it_matters": "Altering mandatory SMS notification thresholds can significantly reduce telecommunication overhead costs for retail banks while shifting consumer engagement toward app-based notifications.",
+      "id": 105,
+      "headline": "India's Health Insurance Premiums Cross ₹1.2 Lakh Crore",
+      "summary": "India's health insurance premiums crossed ₹1.2 lakh crore, with the sector growing at 9 percent. The data highlights expanding coverage as healthcare needs evolve across the country.",
+      "category": "Health",
+      "why_it_matters": "Strong premium growth can improve underwriting results for insurers while increasing demand for comprehensive health coverage among policyholders.",
+      "source": "DD News",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb0YtTkNOQ0RyZjBpQlQyVm5LNGZzemZySjdwNVZqZWZIZmlRblpHWnlDeTdNUklCdkFaRnBEaDJXZUZVREZCMVlIZS1TSVFBeENFdVNXM2dqZ3RFUWNIYTJVQkdpTFlxWDU0RnI3UEc3Q0N6cFV6SlB5OTFJVTdINk9Cbml3S2ZEeDl5STlPbVQ1REVXcExCM2k5WUNmN2FPUy16c0FXbDhqdw?oc=5"
+    },
+    {
+      "id": 109,
+      "headline": "Digit Insurance and UNDP Launch Farm-Level Crop Cover",
+      "summary": "Farm-level crop cover targeting 10,000 farmers across four states has been rolled out by Digit Insurance and UNDP. This collaborative initiative is designed to safeguard vulnerable agricultural producers against climate and crop risks.",
+      "category": "General",
+      "why_it_matters": "Expanding crop insurance into new rural segments can help general insurers diversify their portfolios while managing severe weather loss ratios.",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ3RDejA4eEQydEF3ZlFBYlpnRFVGTk5RN3pLa3NFazFROFlWUndLc0RIN3J4X0Mza1ZmYWk5dUNJLU43aUdkYnhIbWFHeFRoVFlEd015QU9MelBoZGxGejFPcGFvOWd0bHFtcVhxRGZLVVJ3NzRvV0xOQ2UzYkd3VHB4UGVRSHBpVFUwWEJtS2JGYUpNcnl3eXE5X3dEX1p4Q1l1OEk0cVVBNERiay1TdUVub0lsc3RYbUVmV0lxNzZfa0FLdHcyNzZIcnpBWEhEWmU2a0JRT2JiakhfSUZLR0h4QU51Z9IB6wFBVV95cUxOQVY0OHpwd3FCWHczNlBmR3JsZUJpYnNxTW1KQW1mbW5xd0t1Ui1YSmh3ZjRRUm1TQndHT2lBcFZlVDhyV0c0N29jb3NBS0NaV2tnN20yTFBGWndLbkZvZk5rSmJTdGw4NXVvbGI0UUlnc3ZXdDV0ZFN4YVhQMVg3WWpaTDVMQ3dGU1czWDhYMlQyTEJ6cjFYM1VQS1JpM1BhY2VGQnJzcVI5dFFndW9ERllpZWt4UmxvLW1meEtWOHlRbGZPbkpkR1ZZV3hHbm1IcUFJRi1LR1FrMjNVLVU1Y2RrSmZCTDVJdVo4?oc=5"
+    },
+    {
+      "id": 45,
+      "headline": "Bima Sugam Launches with Mixed Industry Reception",
+      "summary": "Questions regarding readiness have been raised due to higher premiums, unclear fees, and limited functionality, despite the new marketplace promising easier insurance comparisons. How the platform will impact existing distribution channels is currently being evaluated by stakeholders.",
+      "category": "Regulatory",
+      "why_it_matters": "Digital platforms can reshape distribution costs and acquisition dynamics for insurers operating in the competitive retail market.",
       "source": "Mint Money",
-      "link": "https://www.livemint.com/money/personal-finance/paying-up-to-500-through-upi-you-may-not-get-debit-sms-alerts-from-your-bank-here-are-new-rbi-rules-from-january-2027-11797923172472.html"
+      "link": "https://www.livemint.com/money/personal-finance/bima-sugam-is-live-what-works-what-doesnt-on-the-new-insurance-marketplace-11798001901494.html"
+    },
+    {
+      "id": 101,
+      "headline": "Fear of Earthquakes Drives Home Insurance in Eastern India",
+      "summary": "Home insurance interest in eastern India is being driven by the fear of earthquakes, as highlighted in a report. Protection against natural catastrophe risks is increasingly being sought by property owners.",
+      "category": "General",
+      "why_it_matters": "Rising demand for property cover can help general insurers expand disaster lines, though catastrophic loss exposure requires careful reinsurance planning.",
+      "source": "ThePrint",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW9JTHhTRXJvNlZiVlFNaUtVQWh3eXRhS3RUM0FpSWlNZFByaGk0X3ZGa21Qb2tUS1JmRThyYXB5d1Z3ZG5HWHNqOC1LMTJlNktuWWU1cFJoYWMxS2M0SXdlVllVWWxwaUd0OVo1RlpNM2lPMXNFdlZ6eVdmd1JHaFQ3UVcwWjNmWXVWa09GNTBheTRRS0xIYWpJWnVXSTR6QnlrRF9kOFBISER5YlFoQdIBtgFBVV95cUxPRjRtLTNjend6MExsYjQwdlBiNll0NDE4cV9qdVQteWhBNjdJZ25RRlQ2M1hzaVhySDlqSXVaLUVvVk42OTdpT3pvaDRhWlJmYi1CSzVKNzNEMldNb2UyYk41WHF6WVlXWVJtT3VZN3ZpaklSeDd2T0MyXy0zZlRTQTNNWmZaZkxVUDVmYlIyZlJPV3pZSm5waFJoU2daSkRDSnBRRVFST3NLVFVsU2lBeWVvY3pVUQ?oc=5"
+    },
+    {
+      "id": 112,
+      "headline": "ICICI Life Launches India-Focused Equity Fund for NRIs",
+      "summary": "ICICI Life launches an India-focused equity fund for non-resident Indians, offering investments in US dollars through GIFT City. The product targets overseas investors seeking exposure to domestic markets.",
+      "category": "Life",
+      "why_it_matters": "Cross-border product offerings can help life insurers diversify their asset management revenues and attract foreign capital inflows.",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWWhFWjdCTVMta1lxUWhaZlRJdFNHcGZPZGxkTzhmNGFqNmplejdMYXlXbnZUN1Q0UVZaTWRQaExhcmEzUXZYZHpweEhUbjZ4V05VY2h2ZXdHZ0NJZXNnNVBpekpTN0FxbmNva0Qxcld6TXlqS2FNRHZkdXQ3V0ZYYk1uNlRxVkJkTHZTSHZGNTVQNERyMzJMRWl5dTNwTmxiaGJER2VLNlBwNVVqdFphNllDNlNyQzFLZ2ZRaGxPemJaYWp0Qk13StIBzgFBVV95cUxOaDc3LWVHVHFHWm5lclNnUkkyNDB0UHY2MEloYWpFeXRBYkhEUDBKSk1LUWN0dm8zY0VUSDEtY3BxekJPMXZOaDI3aE9zbGtRZGxOR0o5Q0pmamw5aEo1aF9LZnYtanlheW80WVRBREFUUGtXSHR3dzRYN1lyUmE4bVZSQUo3d1RoZk9zcVJLZWRFN1dEQzN6Q3p6WUFkdTlmQ19WTVJiVjRENE5FY1FKZUYzMl9hX0RKYURybTM4cmVvYUhkXzlBOHVIQms2UQ?oc=5"
+    },
+    {
+      "id": 13,
+      "headline": "RBI Governance Rules Change Reporting for CROs and CCOs",
+      "summary": "Regarding reporting structures, the most significant governance change involves CROs, CCOs, and internal audit heads. While these roles will functionally report to the board or board committee, they will maintain an administrative reporting line to the managing director and chief executive officer or a whole-time director.",
+      "category": "Banking",
+      "why_it_matters": "Enhanced board oversight can alter internal risk management and compliance reporting lines across regulated banking institutions.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbis-new-governance-rules-what-changes-for-cros-ccos-and-internal-audit-heads/136995944"
+    },
+    {
+      "id": 79,
+      "headline": "BharatPe Receives RBI Nod for Online and Offline Payments",
+      "summary": "Operating as an online and offline Payment Aggregator is now permitted for BharatPe following RBI authorisation, which allows the firm to manage transactions and settlements and onboard partners. Across its network of more than 2 crore merchants in 450 cities, the company anticipates that these approvals will support growth.",
+      "category": "Fintech",
+      "why_it_matters": "Formal regulatory authorization can help payment aggregators scale merchant acquisition while complying with strict central bank guidelines.",
+      "source": "Mint Companies",
+      "link": "https://www.livemint.com/companies/news/bharatpe-gets-rbi-nod-for-offline-and-online-payments-what-it-means-for-its-2-crore-merchants-11798006676855.html"
     }
   ]
 }
