@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "stories": [
     {
-      "id": 15,
-      "headline": "Seven Insurers Face Penalties as IRDAI Tightens Oversight",
-      "summary": "Penalties totaling ₹13.89 crore have been levied on seven insurers over issues like governance failures, mis-selling to senior citizens, and unjustified health claims repudiations. Furthermore, four additional insurers have been handed six-month restrictions on opening new branches as part of enforcement actions by the insurance regulator during the year.",
+      "id": 102,
+      "headline": "Acko flags IRDAI proposed distribution reforms as business risk in IPO filing",
+      "summary": "Acko has highlighted proposed distribution reforms by the insurance regulator as a potential business risk in its IPO filing. The digital insurer noted that changes in rules could affect its business model and growth trajectory.",
       "category": "Regulatory",
-      "why_it_matters": "When regulators penalize non-compliance, insurers must review their claims settlement and underwriting practices to avoid solvency and penalty risks.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/seven-insurers-face-13-89-crore-in-penalties-as-irdai-tightens-regulatory-oversight/136988147"
+      "why_it_matters": "When regulators propose distribution overhauls, digital insurers can face immediate compliance risks that could alter their acquisition cost structures and distribution partnerships significantly.",
+      "source": "MediaNama",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb1RpQnlxU242X1BZOExRNjhvMmJGakxKV21kSW9JTUd3WGhTTWRQakVsQWF6Ym5GNWkwWGNtV3dnNE5ENU55S0ZWdTlxZ2RpN1VmZzhNN2tnOTR5UzFSV051Xy0xRTNnRGxIdE04Tmh6a3Z5TWZETzVHb2RNbDhETjI4UVdkSWttZE0w?oc=5"
     },
     {
-      "id": 105,
-      "headline": "India's Health Insurance Premiums Cross ₹1.2 Lakh Crore",
-      "summary": "India's health insurance premiums crossed ₹1.2 lakh crore, with the sector growing at 9 percent. The data highlights expanding coverage as healthcare needs evolve across the country.",
-      "category": "Health",
-      "why_it_matters": "Strong premium growth can improve underwriting results for insurers while increasing demand for comprehensive health coverage among policyholders.",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb0YtTkNOQ0RyZjBpQlQyVm5LNGZzemZySjdwNVZqZWZIZmlRblpHWnlDeTdNUklCdkFaRnBEaDJXZUZVREZCMVlIZS1TSVFBeENFdVNXM2dqZ3RFUWNIYTJVQkdpTFlxWDU0RnI3UEc3Q0N6cFV6SlB5OTFJVTdINk9Cbml3S2ZEeDl5STlPbVQ1REVXcExCM2k5WUNmN2FPUy16c0FXbDhqdw?oc=5"
-    },
-    {
-      "id": 109,
-      "headline": "Digit Insurance and UNDP Launch Farm-Level Crop Cover",
-      "summary": "Farm-level crop cover targeting 10,000 farmers across four states has been rolled out by Digit Insurance and UNDP. This collaborative initiative is designed to safeguard vulnerable agricultural producers against climate and crop risks.",
+      "id": 96,
+      "headline": "BOI, SBI Life and CSB Bank report cyber incidents amid rising threats",
+      "summary": "Bank of India, SBI Life Insurance and CSB Bank have reported cyber incidents involving unauthorised transactions or suspended digital channels. These developments highlight growing cybersecurity challenges across the Indian financial sector.",
       "category": "General",
-      "why_it_matters": "Expanding crop insurance into new rural segments can help general insurers diversify their portfolios while managing severe weather loss ratios.",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ3RDejA4eEQydEF3ZlFBYlpnRFVGTk5RN3pLa3NFazFROFlWUndLc0RIN3J4X0Mza1ZmYWk5dUNJLU43aUdkYnhIbWFHeFRoVFlEd015QU9MelBoZGxGejFPcGFvOWd0bHFtcVhxRGZLVVJ3NzRvV0xOQ2UzYkd3VHB4UGVRSHBpVFUwWEJtS2JGYUpNcnl3eXE5X3dEX1p4Q1l1OEk0cVVBNERiay1TdUVub0lsc3RYbUVmV0lxNzZfa0FLdHcyNzZIcnpBWEhEWmU2a0JRT2JiakhfSUZLR0h4QU51Z9IB6wFBVV95cUxOQVY0OHpwd3FCWHczNlBmR3JsZUJpYnNxTW1KQW1mbW5xd0t1Ui1YSmh3ZjRRUm1TQndHT2lBcFZlVDhyV0c0N29jb3NBS0NaV2tnN20yTFBGWndLbkZvZk5rSmJTdGw4NXVvbGI0UUlnc3ZXdDV0ZFN4YVhQMVg3WWpaTDVMQ3dGU1czWDhYMlQyTEJ6cjFYM1VQS1JpM1BhY2VGQnJzcVI5dFFndW9ERllpZWt4UmxvLW1meEtWOHlRbGZPbkpkR1ZZV3hHbm1IcUFJRi1LR1FrMjNVLVU1Y2RrSmZCTDVJdVo4?oc=5"
+      "why_it_matters": "Cyber incidents can trigger sudden operational disruptions and increase loss ratios for insurers and banks, making robust risk management crucial for loss mitigation.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/87291"
     },
     {
-      "id": 45,
-      "headline": "Bima Sugam Launches with Mixed Industry Reception",
-      "summary": "Questions regarding readiness have been raised due to higher premiums, unclear fees, and limited functionality, despite the new marketplace promising easier insurance comparisons. How the platform will impact existing distribution channels is currently being evaluated by stakeholders.",
-      "category": "Regulatory",
-      "why_it_matters": "Digital platforms can reshape distribution costs and acquisition dynamics for insurers operating in the competitive retail market.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/personal-finance/bima-sugam-is-live-what-works-what-doesnt-on-the-new-insurance-marketplace-11798001901494.html"
-    },
-    {
-      "id": 101,
-      "headline": "Fear of Earthquakes Drives Home Insurance in Eastern India",
-      "summary": "Home insurance interest in eastern India is being driven by the fear of earthquakes, as highlighted in a report. Protection against natural catastrophe risks is increasingly being sought by property owners.",
+      "id": 104,
+      "headline": "Plutas.ai raises Rs 12.5 crore to expand weather-linked insurance",
+      "summary": "Plutas.ai has raised Rs 12.5 crore in funding to scale up its weather-linked insurance offerings. The fresh capital will support the firm's expansion into new agricultural and climate risk markets.",
       "category": "General",
-      "why_it_matters": "Rising demand for property cover can help general insurers expand disaster lines, though catastrophic loss exposure requires careful reinsurance planning.",
-      "source": "ThePrint",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW9JTHhTRXJvNlZiVlFNaUtVQWh3eXRhS3RUM0FpSWlNZFByaGk0X3ZGa21Qb2tUS1JmRThyYXB5d1Z3ZG5HWHNqOC1LMTJlNktuWWU1cFJoYWMxS2M0SXdlVllVWWxwaUd0OVo1RlpNM2lPMXNFdlZ6eVdmd1JHaFQ3UVcwWjNmWXVWa09GNTBheTRRS0xIYWpJWnVXSTR6QnlrRF9kOFBISER5YlFoQdIBtgFBVV95cUxPRjRtLTNjend6MExsYjQwdlBiNll0NDE4cV9qdVQteWhBNjdJZ25RRlQ2M1hzaVhySDlqSXVaLUVvVk42OTdpT3pvaDRhWlJmYi1CSzVKNzNEMldNb2UyYk41WHF6WVlXWVJtT3VZN3ZpaklSeDd2T0MyXy0zZlRTQTNNWmZaZkxVUDVmYlIyZlJPV3pZSm5waFJoU2daSkRDSnBRRVFST3NLVFVsU2lBeWVvY3pVUQ?oc=5"
+      "why_it_matters": "Venture funding in climate risk products can help insurers expand crop cover offerings, which may improve underwriting performance against extreme weather events.",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPandETnJZQ1RVNzFCSlQwUDlpeDREWS1ZdU5fMmJXZy05TndCdmVJbVpxWTNmMUg4T3RJcmU4SWs2MGZKNWZPSU5oRnFFVFJBbi03WlRNZXQzb0dmV0MzdkxRX21NZFFic1Q5T2twcUFBcUctNUJBLTdYQ2U3M2RKbEFQbnVZTE5GVmlJQ2k2MVQ0TG9lZHpJSHRTTFhfZUVaODVXaGpnb0hGcENUTzZDWVVyc195V0xvci11SUhkeHppUFlVTVRLY1g1Y1Z3NEtvOUJzTXlqYUlucmo0WGkzMlBpZ2E1UdIB6wFBVV95cUxQTHhqR1ItbjNnckJoMXdMNzl3N3FUR0NWclRCX1RCRzcxSkFKajRTaXNfS19EVjB2eUhTR1ZfZXYyd2lJcFRNaWlIYThvSHFvcVktcU1NLXlZYWdFQXRHcnVaYVFIT0h1cDhsQUl6MUF5dThpY2habDZpZTQzdHl6UXhUNFAyTXRuc09nV25xZVhzeGQ2SlBmYTh2NXgzNjc2NWwyYkhZejd0cXZoajkyNG13aExHR203NjAxekExT01WY0NaRWRnN0ROS2tKNUVLZ3VxTnhVTFZTb1IwOEpCWWMteDladnVNanJj?oc=5"
     },
     {
-      "id": 112,
-      "headline": "ICICI Life Launches India-Focused Equity Fund for NRIs",
-      "summary": "ICICI Life launches an India-focused equity fund for non-resident Indians, offering investments in US dollars through GIFT City. The product targets overseas investors seeking exposure to domestic markets.",
-      "category": "Life",
-      "why_it_matters": "Cross-border product offerings can help life insurers diversify their asset management revenues and attract foreign capital inflows.",
-      "source": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWWhFWjdCTVMta1lxUWhaZlRJdFNHcGZPZGxkTzhmNGFqNmplejdMYXlXbnZUN1Q0UVZaTWRQaExhcmEzUXZYZHpweEhUbjZ4V05VY2h2ZXdHZ0NJZXNnNVBpekpTN0FxbmNva0Qxcld6TXlqS2FNRHZkdXQ3V0ZYYk1uNlRxVkJkTHZTSHZGNTVQNERyMzJMRWl5dTNwTmxiaGJER2VLNlBwNVVqdFphNllDNlNyQzFLZ2ZRaGxPemJaYWp0Qk13StIBzgFBVV95cUxOaDc3LWVHVHFHWm5lclNnUkkyNDB0UHY2MEloYWpFeXRBYkhEUDBKSk1LUWN0dm8zY0VUSDEtY3BxekJPMXZOaDI3aE9zbGtRZGxOR0o5Q0pmamw5aEo1aF9LZnYtanlheW80WVRBREFUUGtXSHR3dzRYN1lyUmE4bVZSQUo3d1RoZk9zcVJLZWRFN1dEQzN6Q3p6WUFkdTlmQ19WTVJiVjRENE5FY1FKZUYzMl9hX0RKYURybTM4cmVvYUhkXzlBOHVIQms2UQ?oc=5"
+      "id": 106,
+      "headline": "EVs top car insurance claims with highest payout, says Policybazaar",
+      "summary": "Electric vehicles account for the highest claim payouts in car insurance, while luxury cars remain the costliest to repair, according to a Policybazaar report. The data highlights unique risk profiles associated with emerging vehicle segments.",
+      "category": "General",
+      "why_it_matters": "Higher claim payouts for electric vehicles can force motor insurers to adjust their pricing models and underwriting criteria to protect their operating margins.",
+      "source": "ET Auto",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMXpMUVRQRUpQSWJXY1dQMHdhNXMyYTViYnU3NFFUMFNUbjdiSGZ2aXI0VEc1WTlSRmpRUDZCcW1obVZLNnE2dHNVcjVRSWZrOFE1WHY2YmRXczFhdVl0U0FDTVRaekxidU9QajJ6MkxsUzVpVWVxc1lwVVMxdzNIaEE4ZTV2Z0M2N0hVbk9mRTJKRnYxeElISTZMdHhKeS0wM0kwdkVFZWRjLXZ3bzZDT1JfeTBadkwxTEpPT0h5Tms3djBPcTlRRUdXN0RWaUZueWVkTXp4RHFwdFNXNXVhVWtnWGtJRFczalRxZVR4SjFONEExc2pwalZ30gH_AUFVX3lxTE1VOW9xRHJESWlfZ2hwQ09BY3dULW5CcmkwSWZLQk16M0lfbEswWkZHbVdhYUVMSTgzcUZ4WjFrMUJvNWxHMmxZX292Q0Q5SnR3SDFJSTZyWWZlcVNVUDdHbmZXNzRVNjZpV1hMYnowYmZtSEpCM25QNmRTUjRuOW1MRUt4MFIwTzhrRkdydDdZblQwTDdwRXFBQlpyMDFOU2VYOWMwTHpEMkFENFFkQWwzMUlleHN3MWlEZkVEVndBcEpGeWc3RjJiWUNyNHF0UW5GZ3JFTzliYXlnYm5yNHVwVU1UbDktczZQZHFNeUFVc3FJM3EzNjczMHJuczdqcw?oc=5"
     },
     {
-      "id": 13,
-      "headline": "RBI Governance Rules Change Reporting for CROs and CCOs",
-      "summary": "Regarding reporting structures, the most significant governance change involves CROs, CCOs, and internal audit heads. While these roles will functionally report to the board or board committee, they will maintain an administrative reporting line to the managing director and chief executive officer or a whole-time director.",
+      "id": 17,
+      "headline": "RBI bars exclusivity in cross border remittances and mandates fraud reporting",
+      "summary": "Exclusivity arrangements between overseas money transfer firms and their local agents have been prohibited by the Reserve Bank of India. Furthermore, payment operators are directed to report all payment frauds within seven calendar days.",
       "category": "Banking",
-      "why_it_matters": "Enhanced board oversight can alter internal risk management and compliance reporting lines across regulated banking institutions.",
+      "why_it_matters": "Stricter reporting rules and open competition could reshape remittance partnerships, requiring banks and fintechs to upgrade their compliance and fraud monitoring frameworks.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbis-new-governance-rules-what-changes-for-cros-ccos-and-internal-audit-heads/136995944"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-bars-exclusivity-in-cross-border-remittances-mandates-seven-day-fraud-reporting/137019584"
     },
     {
-      "id": 79,
-      "headline": "BharatPe Receives RBI Nod for Online and Offline Payments",
-      "summary": "Operating as an online and offline Payment Aggregator is now permitted for BharatPe following RBI authorisation, which allows the firm to manage transactions and settlements and onboard partners. Across its network of more than 2 crore merchants in 450 cities, the company anticipates that these approvals will support growth.",
-      "category": "Fintech",
-      "why_it_matters": "Formal regulatory authorization can help payment aggregators scale merchant acquisition while complying with strict central bank guidelines.",
-      "source": "Mint Companies",
-      "link": "https://www.livemint.com/companies/news/bharatpe-gets-rbi-nod-for-offline-and-online-payments-what-it-means-for-its-2-crore-merchants-11798006676855.html"
+      "id": 100,
+      "headline": "Indian banks seek to enhance cyber insurance coverage as AI risks mount",
+      "summary": "Major lenders including SBI, Bank of Baroda, ICICI Bank and Axis Bank are in talks to bolster their cyber insurance coverage. The move comes as financial institutions face rising artificial intelligence and cybersecurity risks.",
+      "category": "Banking",
+      "why_it_matters": "Enhanced cyber cover can help large financial institutions protect their balance sheets against rising digital threats, influencing how commercial insurers underwrite systemic technology risks.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/87268"
+    },
+    {
+      "id": 111,
+      "headline": "Report shows 75% women farmers report crop damage, 26% have insurance",
+      "summary": "A recent report reveals that 75 percent of women farmers experienced crop damage from extreme weather events. However, only 26 percent of those surveyed reported having crop insurance coverage.",
+      "category": "General",
+      "why_it_matters": "Low insurance penetration among vulnerable demographics indicates that rural insurers could tap significant growth potential through targeted agricultural risk awareness campaigns.",
+      "source": "The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTGtYNzRSQ2ZkYXhNOGp5SDlLUHVjR0RVOEdqMHRzRm5GRWNjXzBoYWJzRkpKMDREUC14dWpJQVpRbkZacmo0SXJOOFVLeklueDl0eEhBV2kzQ2U3OElhSkJ3REtmQXBsNWJjdE1MS0RNU0ZsSlVvdjBVb3c2OG9uNEtoZDVWTzk5RGp5bDJGanluVnBoQWNxSlRZdlZNRkktM29uYVJUTFN3VWVianZYM2ppZG05Zi1QQ1RMeFh2YVZoa29HaldYOHd2X2TSAdABQVVfeXFMTTVYWUVyMzNBWEdYdTRNNWxkaXIxakxzb3NJeTVLOXFiYUlnZkdQTVlNV2xXaTVDWER0ZUtPQzVLWWU5enVhMzI3ZklIMkxxbVUzSC04Y3dDSHpHODdDMjc4dW1kemZxUHktLUdvakE0ekUzbjBJeGpQQVhfQUFUN0hyaHkwSHRZeXV4aHZGRWh3bVNwdjR2QTNQVWdVTkxzZlk3MVI4UTZDLXFyQXZ2QXJmNG42TzdyWGliVkRXWTg1ZkVHQV9RWlduUFBueUxGTQ?oc=5"
+    },
+    {
+      "id": 113,
+      "headline": "Consumer commission directs insurer to pay rejected Rs 3.34 lakh claim",
+      "summary": "An Amritsar consumer commission ruled against an insurer that rejected a man's Rs 3.34 lakh hospital claim over pre-existing disease clauses. The dispute highlights ongoing friction between policyholders and insurers regarding claim settlements.",
+      "category": "Health",
+      "why_it_matters": "Consumer disputes over pre-existing conditions can increase legal expenses and influence claims settlement ratios for health insurers operating in the retail market.",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxQZzY5Y3hlbGZ2WU8yNFlGN2t0Z3hqQkFhbzBaREQwTXJOUWdCVU8xV2tRa0lTYno0dEU5dG9wTlVwZ3VXNU9WUzRoTFpYNGVIekxmS0V2ZHI2UXREcFBlOHZKVno5Tkt0ZUhOWVM0VlF0dlJPNEdnWjcydmJxTHVONTZyMTd5c2tHRS1SaTIxY2NrbTFHV0hOQ3pZUlVfNG5OQlZVSXlESEg1czAxQ2VPUFpWUEFVUzhLNjJYMUg5Sk9mSll0cVFXaEJEdERoSVV0bVlEa0VUdF9rNTVDOEJ2aV9ZTGx4LVRUMFNkWFl3bTZqUlFkdDN2WEZFMjQ3Q0ktTDRBbks3aDIxeFA5LWhzYzROUURNanl3OGdvQXNnSi1pWUNKbktnekRPS1VlRVVBeDh3bjZSd2g1VVNiSjROUVVuY1FLcG1BV2JqYWxuMDZWRkZIbGtIcmlCYURLMnBqQWlsNkY1ZDFCNENXRDM1UG9ja2dOQUc4TTRxWVRRazJZTFZlZ0pZSDJ3Ty1USENW0gGWA0FVX3lxTE5JSDE5cUhZVVZFa2lEa2RFUkVBd2UzTDZFRTBFQW9rSVpKN0RHNU9EYXhuTlFXRS1zNU0xbE1HaVVKYW5fQnJOTVZSWGtPdVdBU3VUOGpmUUJGWm15cmY5c0FNYTJVZ2tDRXVhSEVhdEg5dXdkdHhjTENQTUw0MlhRRXY4d3lkMGJhdl91b3RxNGpJU2Qyc0x1dHN0SVhhWVdWM3FQQ0dNdzE3YV9fR1J3YVBiUmRUNC00QmgzZ1lMbC1mcHJ2Yno1R0lYUzB4VGhBdXRxakw0bjY3dTZQNmJBRzlLaHRrR0w2RFd0MUtZYUpfb2dFMTBkQnRIbW5kTjhUM3phcGNHc1B4ZkItRlBtbHY4RTVpR1RSODd2dG9WMDhueUw5ZG45RW02bGlqOGc5d1otaHRmSGktSHBFMzJWaG1Kdl90U1lXOTljZ1ZhREpZWmRYZ3BZM0k4OXYzcWNhZWFLLTU2ODdkSUo4TWkzaDJITGlPazREV01VNUZZemhiVTdlSFNIZUpnMlZDQmZfTmVaRnc?oc=5"
     }
   ]
 }
