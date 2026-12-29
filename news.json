@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "stories": [
     {
-      "id": 89,
-      "headline": "Stashfin gets IRDAI corporate agency licence for insurance",
-      "summary": "Stashfin has secured a corporate agency licence from the Insurance Regulatory and Development Authority of India. The fintech firm plans to enter into insurance distribution following this regulatory approval.",
-      "category": "Regulatory",
-      "why_it_matters": "When a lending platform expands into bancassurance, insurers can access wider distribution networks, which could lower acquisition costs across the industry.",
-      "source": "Elets BFSI",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hUzhNV1RjTHNoeW9NdTBDNzRjN2o5TG1TYS1NWTI5UV9OcVhDRUZIR0NlV25SdDQzdDZ0WFM0Vk5oUkZRMHFWQ0FfU1JoTXZDTGRuWHJiWWpRZVdKRG14NlBkNEtoTUJzU0Q4bjJFY0tOU1NPdzZmRg?oc=5"
-    },
-    {
-      "id": 97,
-      "headline": "Cyber insurance premiums may rise as breaches, claims mount",
-      "summary": "Cyber insurance premiums may rise as security breaches and claims mount. Increased loss frequency could force insurers to reassess pricing models for digital risk cover.",
+      "id": 117,
+      "headline": "DFS Launches USD 1.5 Billion Bharat Maritime Insurance Pool",
+      "summary": "The Department of Financial Services has launched the Bharat Maritime Insurance Pool with USD 1.5 billion and a sovereign guarantee of USD 1.4 billion. This initiative aims to facilitate continuous maritime insurance coverage amid current Middle East tensions.",
       "category": "General",
-      "why_it_matters": "Rising claim frequency and severe loss ratios may compel underwriters to adjust premium rates and tighten terms for cyber insurance policies.",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdGxxNzhUbHN6aUZ6S01KTnQ4aUZQWnpRUkdKQ2V5UDhzOEE5Rmxab3E0NEp0cl9nYzlISFlMZkNrSWhpTjZBQkpDakt6X2pyem5CWlR6eUNfUC1HYTEtNUh5ZHRxc1JpWjdvU3NHbVdjdVVLSlU5RFVKSDNKMng0M0RDU3BRYmJqRWNVLTlQNW9SQmR2dndTZm9rZ1p5eHBrQk5KdFhTWTNHWEhiNWRyNWhPbWdTUDBYYS0wMUgzMWd5ZHBxMmRj0gHMAUFVX3lxTE5BVlM1WDRXTGk3WnU5NGM3aWtOaDI0V2NsY1UtZmVybERncFg4V2JWQnl0RmpjdzhGTHVlUC1sMFlJNFhFM0pLLW9BQ0hjV1oxVE5YNHJXRU9LQm1kbXBLSTlIVm91cG1heEJzXzdDLVRFb0t5bnpGRno3WFhYNHdtZHJydEZ0b0tveXJ0U09SR1lXUGpTMVJ2RFItMHNuVndfaU52bEF1RVh3dnBkdW9JUzZKUEdLMlc5LXZjbkxKSkZSUVJXRDZpZ2VYYg?oc=5"
+      "why_it_matters": "When government backstops are introduced, general insurers can underwrite higher-risk shipping routes without taking on unmanageable catastrophic loss ratios.",
+      "source": "Press Information Bureau",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FbmNwWThVMzFZaGFQYnRVY0NSS1d0dWN4azZJdUoxaWt5U0RseGRJWGgzOXZZYWNBbk4zTWl2enU4dDBKWnhFcjc1SmdRbVFYOWxxSi1fd0J5Z0ZCRVFBLWphV2VCUGNRRWJsRHhUanA?oc=5"
     },
     {
-      "id": 96,
-      "headline": "Banks raise cyber cover, but sub-limits and exclusions could leave fraud losses uninsured",
-      "summary": "Banks are increasing their cyber insurance coverage to mitigate digital risks. However, policy sub-limits and strict exclusions could leave certain fraud losses uninsured.",
+      "id": 104,
+      "headline": "Marsh Re Reports Property Prices Fall and Cyber Reinsurance Demand Rises",
+      "summary": "Marsh Re reports that property prices fell by 15 percent for January 1 renewals alongside a significant rise in demand for cyber reinsurance. Abundant alternative capital and a benign catastrophe loss year helped create an innovative and competitive market.",
       "category": "General",
-      "why_it_matters": "Financial institutions must carefully review policy exclusions and sub-limits because unexpected coverage gaps could severely impact their loss reserves during cyber incidents.",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMUk5UHBUWVNLLUgtdXRtZkpEd0otTTg2QUtyeTdqQ3F2ZG9DSUxYMlloRU9zNWRoYVlRVWwxVUs2MHY0cThwbEh0WFd3NFhnWks0cTItZDAtcEhmdUdPT0lXSlJzRk1RRVdJb3JpN3dheEF6aF9iMDc1M0R4WHd4dmpJNHpUSm84cktJWU5NMW5SX0NIMG9VVmU3WUtaZjAzZkVMMWg1Ry1LZ2ZaZ2JiOXcxTFdqWVRWMnRsaVJGSllIb2Q4Q0RJTHhjeDEtWmVqb3F1LVc0QW5lSWpra3lzRGU1OFB0VEVyYUEyNlJ30gHzAUFVX3lxTE1XZWgzMDBIN1Jrckc2N2hKRFZhakk0dWtKazFkVDFyczNzME9vS3MxNHl3cW9xa29fQzRUQ1ExaHJnODh6c0NQVkp2amR3cEN0bXZhSy1sY3U0aDhjeHIyUk5mRzM0aXl0QXozcWlTTEUyN0JPNVBjcEN2SzFNT3BUdlpfS2dWS1NQTG1RQ3BKeXhCaXM2azVGYkhYbjhKVk1zcVBYMURGUFQ5MEdUN0VQSGhvOXltNTJNNHVOVTJ1YVpJRl9PVF8tWnhPVTFnbkcxSFhOczk1TTczMmtiT0lfbmFxRWZONFNlTkUybWhuRmg5TQ?oc=5"
+      "why_it_matters": "Changes in reinsurance capacity and falling property prices can alter underwriting margins and modify how insurers price commercial risks.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/87347"
     },
     {
-      "id": 98,
-      "headline": "Earthquake fears drive home insurance interest in eastern India",
-      "summary": "Earthquake fears have driven rising interest in home insurance across eastern India. A Policybazaar report noted that only 1 per cent of Indians currently own a property insurance policy.",
-      "category": "General",
-      "why_it_matters": "Low property insurance penetration indicates that general insurers have significant room to expand property coverage if consumer awareness improves.",
-      "source": "PropNewsTime",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbkNjZ0RYYmhZbmdtOG5HZThxcElKSlYzUDNPS1ZDck8yakxuczlWRUl6VHNwUDlqdzRKVEQyODVqVWVwWWJEaU40QlpfU2V0TWVwdmVJY2FiWHVQMmdJY09GRk1JYjlfY3k1UVZjNGhoMC1FSVFwc1g1U3BmRGdvM0l3MmphT1BVVjFlbG84a3FHcjQtY3ZiWGZrcXpvTkVxcGl6bmtsZEhHcnFLQkVnam0zeHBtVmdPcXZ1eHk4dTdFU2dqY0lhbF9LT0VRUmlMc1BPMXQySDNXNUs4WGptUE1jOUNiRVk0RjQyOHpVNEl5TDVLQ3RWZ2VnYlJ0SnVZZ0k1VG05aVRiMXZZeVM4?oc=5"
-    },
-    {
-      "id": 93,
-      "headline": "India's health insurance premiums cross ₹1.2 lakh crore",
-      "summary": "India's health insurance premiums have crossed ₹1.2 lakh crore as the sector expanded at 9 per cent. DD News reported this milestone reflecting robust growth in medical cover demand.",
-      "category": "Health",
-      "why_it_matters": "Steady premium growth in medical insurance could improve underwriting scale for health insurers while heightening competition in the retail segment.",
-      "source": "DD News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb0YtTkNOQ0RyZjBpQlQyVm5LNGZzemZySjdwNVZqZWZIZmlRblpHWnlDeTdNUklCdkFaRnBEaDJXZUZVREZCMVlIZS1TSVFBeENFdVNXM2dqZ3RFUWNIYTJVQkdpTFlxWDU0RnI3UEc3Q0N6cFV6SlB5OTFJVTdINk9Cbml3S2ZEeDl5STlPbVQ1REVXcExCM2k5WUNmN2FPUy16c0FXbDhqdw?oc=5"
-    },
-    {
-      "id": 47,
-      "headline": "Nidhi Aapke Nikat 2.0 camp holds district outreach",
-      "summary": "Nidhi Aapke Nikat 2.0 camp serves as EPFO's district outreach programme offering assistance with online services. Attendees can seek grievance resolution for claims and provident fund issues.",
+      "id": 85,
+      "headline": "Term Insurance Demand Rises 1.5x as High-Value Policies Jump 80 Percent",
+      "summary": "Term insurance demand grew 1.5 times while policies exceeding ₹10 crore jumped by 80 percent according to a report. Women buyers rose by 46 percent and demand for additional riders climbed 40 percent in the life protection market.",
       "category": "Life",
-      "why_it_matters": "Active grievance resolution can improve operational efficiency for pension administrators and enhance service delivery for retirement fund subscribers.",
-      "source": "Mint Money",
-      "link": "https://www.livemint.com/money/promised-12-returns-lost-3-29-lakh-ncdrc-upholds-8-72-lakh-payout-to-retiree-s-family-over-mis-sold-ulips-11798379845686.html"
+      "why_it_matters": "Growing demand for high-value term policies and riders could improve new business margins and expand the risk pool for life insurers.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/personal-finance/term-insurance-demand-rises-1-5x-10-crore-plus-policies-jump-80-report-126122900269_1.html"
     },
     {
-      "id": 13,
-      "headline": "Digital lending app complaints rise to 8,936 till November",
-      "summary": "Finance Minister Nirmala Sitharaman informed the Lok Sabha that current financial year complaints concerning digital lending applications jumped to 8,936 by November. As a result, eight NBFCs have had their licences revoked.",
+      "id": 129,
+      "headline": "HDFC Pension and Aditya Birla Health Insurance Partner for NPS Swasthya",
+      "summary": "To combine pension savings with medical coverage for subscribers, NPS Swasthya has been introduced through a collaboration. Health protection is now integrated with retirement planning via this partnership between HDFC Pension and Aditya Birla Health Insurance.",
+      "category": "Life",
+      "why_it_matters": "Product integrations like NPS Swasthya can expand distribution channels and influence the underwriting strategy for combined retirement and health offerings.",
+      "source": "The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNTRMQ2dfWVRJSjhxM2dXTXV1OEhGOWR0TWlMazN3bTdXeEZobVRaZXF5TnAyNlREVTVtT1ZHWlV1dTA1dXhvQ0VkWC1nM2p0UUNIVGV0d09XT0F5SDBrWVlVbUltT2ViYkx6MEoxMFdrU25vV1VlWWtWMEtIMjR5Zlk1MVgzcm9tOG95UnVMSjdOS1RObk15aFdlYnpmNzB3UVB0ZV8wQlNIYm1JcVp4OTUydGNUb0ZpR1FmMS0zSmxXM1RQUGNiYjdLc3FDYVo0RFJuR3h1M0h6YWdybXFRR05fOEpKV0p5TWJfYkV5ejNLTGJadTVMTWdiZGUyNXZ6RFU0bEpfQmHSAYwCQVVfeXFMTkw3a2ExQkVCZ3BTd3VTTGEtUzJxQUhSVnpIcEd3SE5CZlV4NTh1OXJFSkV6RnBWRG5mN3YtdjA2U0VTcE1fckIzcms2SjJXdmNWVDcxcHBBY0Nxdm9fRlJwdnByX0pXUjYxbVJiUjdEQVpiVjFFUjFxUW5IOEVHdkJBaHBGM3ZIVEVvNWFFOVE0NUhEbnhfWW5qWkh5aHMyRnE3UDhKd2h0cWpOQnZSS0wtNGl1YUJBdGJuLXlxMHhpLUc0bzA3UUk4OTV0LU8zbkJpaXVMZlNhQ0VUMDNyMmp0QlYtaHN0aWM3WUxwVWV5N1dJeE92WWVPcEdQYkhzdW5nOGpSbnhpdEVsMg?oc=5"
+    },
+    {
+      "id": 119,
+      "headline": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount",
+      "summary": "Indian banks are seeking to expand their cyber insurance coverage as artificial intelligence risks continue to grow. Financial institutions are looking for broader policies to protect against increasingly sophisticated digital threats.",
       "category": "Banking",
-      "why_it_matters": "Stricter regulatory enforcement against non-compliant digital lenders may increase compliance costs for fintech firms operating credit platforms.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/digital-lending-app-complaints-rise-to-8936-till-november-eight-nbfcs-lose-licences-fm/137102062"
+      "why_it_matters": "Increased adoption of cyber insurance by lenders can mitigate operational loss exposures and support financial stability across the banking sector.",
+      "source": "Insurance Journal",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FOXFvYUZrUVQ3ejdBUklWMjEtaGYzMGJzNlowWEtvUkptRmstRDRJZ2QtU3FDaFhoZXdWd0o3aGpEdXl5YWpNNmtJd0pielhEV1Rmb3ZpV2JHa0cyQkN1Wm9ZZGhLMzJVMGFOTVFpa29fWDJvQ2E2YVFETTZFdw?oc=5"
     },
     {
-      "id": 76,
-      "headline": "CRED to take 100% control of Newtap Finance after RBI nod",
-      "summary": "CRED is set to take 100 per cent control of Newtap Finance following an RBI nod. This move grants CRED direct ownership over a regulated balance sheet to support its lending operations.",
-      "category": "Fintech",
-      "why_it_matters": "Direct ownership of a regulated balance sheet can help fintech platforms streamline credit delivery and manage regulatory compliance more effectively.",
-      "source": "Mint Companies",
-      "link": "https://www.livemint.com/companies/news/cred-to-take-100-control-of-newtap-finance-after-rbi-nod-what-does-it-mean-for-its-23-000-crore-lending-aum-11798372146987.html"
+      "id": 95,
+      "headline": "Banks' Gross NPAs Fall to Multi-Decadal Low of 1.5 Percent",
+      "summary": "Data from the RBI indicates that by September 2026, the gross non-performing asset ratio of commercial banks dropped to a multi-decadal low of 1.5 percent. Supporting this asset quality improvement, capital buffers and profitability both remained strong.",
+      "category": "Banking",
+      "why_it_matters": "Lower gross non-performing assets can strengthen bank balance sheets and reduce provisions, thereby improving overall net interest margins and lending capacity.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/news/banks-gross-npas-fall-to-multi-decadal-low-of-1-5-at-end-september-rbi-126122800857_1.html"
+    },
+    {
+      "id": 92,
+      "headline": "RBI AI Tool Deployed in 31 Banks to Detect Mule Accounts",
+      "summary": "The artificial intelligence-based tool MuleHunter.ai developed by the Reserve Bank of India has been deployed in 31 banks. Efforts are currently underway to extend the verification system to urban and rural cooperative banks.",
+      "category": "Banking",
+      "why_it_matters": "Automated detection tools can help banks identify fraudulent mule accounts earlier, reducing compliance risks and mitigating potential losses from financial scams.",
+      "source": "Business Standard Finance",
+      "link": "https://www.business-standard.com/finance/news/rbi-s-ai-tool-to-detect-mule-accounts-deployed-in-31-banks-says-report-126122800932_1.html"
+    },
+    {
+      "id": 26,
+      "headline": "RBI SACHET Portal Receives Thousands of Complaints Against Lending Apps",
+      "summary": "Finance Minister Nirmala Sitharaman told Parliament that the RBI's SACHET portal received 8,936 complaints between April and November 2026 regarding digital lending apps. The central bank also revoked the licences of eight non-banking financial companies over guideline violations and fraud.",
+      "category": "Banking",
+      "why_it_matters": "Heightened regulatory scrutiny on digital lenders can increase compliance costs and prompt non-banking financial companies to tighten credit appraisal procedures.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbis-sachet-portal-gets-8936-complaints-between-april-nov-against-digital-lending-apps-sitharaman/137125895"
     }
   ]
 }
