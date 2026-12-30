@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stories": [
     {
-      "id": 117,
-      "headline": "DFS Launches USD 1.5 Billion Bharat Maritime Insurance Pool",
-      "summary": "The Department of Financial Services has launched the Bharat Maritime Insurance Pool with USD 1.5 billion and a sovereign guarantee of USD 1.4 billion. This initiative aims to facilitate continuous maritime insurance coverage amid current Middle East tensions.",
-      "category": "General",
-      "why_it_matters": "When government backstops are introduced, general insurers can underwrite higher-risk shipping routes without taking on unmanageable catastrophic loss ratios.",
-      "source": "Press Information Bureau",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FbmNwWThVMzFZaGFQYnRVY0NSS1d0dWN4azZJdUoxaWt5U0RseGRJWGgzOXZZYWNBbk4zTWl2enU4dDBKWnhFcjc1SmdRbVFYOWxxSi1fd0J5Z0ZCRVFBLWphV2VCUGNRRWJsRHhUanA?oc=5"
-    },
-    {
-      "id": 104,
-      "headline": "Marsh Re Reports Property Prices Fall and Cyber Reinsurance Demand Rises",
-      "summary": "Marsh Re reports that property prices fell by 15 percent for January 1 renewals alongside a significant rise in demand for cyber reinsurance. Abundant alternative capital and a benign catastrophe loss year helped create an innovative and competitive market.",
-      "category": "General",
-      "why_it_matters": "Changes in reinsurance capacity and falling property prices can alter underwriting margins and modify how insurers price commercial risks.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87347"
+      "id": 29,
+      "headline": "IRDAI Grants Licence to Jio Allianz General Insurance",
+      "summary": "The Insurance Regulatory and Development Authority of India has granted a certificate of registration to Jio Allianz General Insurance Limited. Backed by Jio Financial Services Limited and Allianz Europe B.V., the newly registered entity marks a fresh entry into the non-life insurance market.",
+      "category": "Regulatory",
+      "why_it_matters": "When a new insurer enters the market, existing participants may face heightened competition, potentially influencing pricing strategies and distribution models across the sector.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/jio-allianz-general-insurance-gets-irdai-registration/137156626"
     },
     {
       "id": 85,
-      "headline": "Term Insurance Demand Rises 1.5x as High-Value Policies Jump 80 Percent",
-      "summary": "Term insurance demand grew 1.5 times while policies exceeding ₹10 crore jumped by 80 percent according to a report. Women buyers rose by 46 percent and demand for additional riders climbed 40 percent in the life protection market.",
-      "category": "Life",
-      "why_it_matters": "Growing demand for high-value term policies and riders could improve new business margins and expand the risk pool for life insurers.",
-      "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/personal-finance/term-insurance-demand-rises-1-5x-10-crore-plus-policies-jump-80-report-126122900269_1.html"
-    },
-    {
-      "id": 129,
-      "headline": "HDFC Pension and Aditya Birla Health Insurance Partner for NPS Swasthya",
-      "summary": "To combine pension savings with medical coverage for subscribers, NPS Swasthya has been introduced through a collaboration. Health protection is now integrated with retirement planning via this partnership between HDFC Pension and Aditya Birla Health Insurance.",
-      "category": "Life",
-      "why_it_matters": "Product integrations like NPS Swasthya can expand distribution channels and influence the underwriting strategy for combined retirement and health offerings.",
-      "source": "The Tribune",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNTRMQ2dfWVRJSjhxM2dXTXV1OEhGOWR0TWlMazN3bTdXeEZobVRaZXF5TnAyNlREVTVtT1ZHWlV1dTA1dXhvQ0VkWC1nM2p0UUNIVGV0d09XT0F5SDBrWVlVbUltT2ViYkx6MEoxMFdrU25vV1VlWWtWMEtIMjR5Zlk1MVgzcm9tOG95UnVMSjdOS1RObk15aFdlYnpmNzB3UVB0ZV8wQlNIYm1JcVp4OTUydGNUb0ZpR1FmMS0zSmxXM1RQUGNiYjdLc3FDYVo0RFJuR3h1M0h6YWdybXFRR05fOEpKV0p5TWJfYkV5ejNLTGJadTVMTWdiZGUyNXZ6RFU0bEpfQmHSAYwCQVVfeXFMTkw3a2ExQkVCZ3BTd3VTTGEtUzJxQUhSVnpIcEd3SE5CZlV4NTh1OXJFSkV6RnBWRG5mN3YtdjA2U0VTcE1fckIzcms2SjJXdmNWVDcxcHBBY0Nxdm9fRlJwdnByX0pXUjYxbVJiUjdEQVpiVjFFUjFxUW5IOEVHdkJBaHBGM3ZIVEVvNWFFOVE0NUhEbnhfWW5qWkh5aHMyRnE3UDhKd2h0cWpOQnZSS0wtNGl1YUJBdGJuLXlxMHhpLUc0bzA3UUk4OTV0LU8zbkJpaXVMZlNhQ0VUMDNyMmp0QlYtaHN0aWM3WUxwVWV5N1dJeE92WWVPcEdQYkhzdW5nOGpSbnhpdEVsMg?oc=5"
-    },
-    {
-      "id": 119,
-      "headline": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount",
-      "summary": "Indian banks are seeking to expand their cyber insurance coverage as artificial intelligence risks continue to grow. Financial institutions are looking for broader policies to protect against increasingly sophisticated digital threats.",
-      "category": "Banking",
-      "why_it_matters": "Increased adoption of cyber insurance by lenders can mitigate operational loss exposures and support financial stability across the banking sector.",
-      "source": "Insurance Journal",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FOXFvYUZrUVQ3ejdBUklWMjEtaGYzMGJzNlowWEtvUkptRmstRDRJZ2QtU3FDaFhoZXdWd0o3aGpEdXl5YWpNNmtJd0pielhEV1Rmb3ZpV2JHa0cyQkN1Wm9ZZGhLMzJVMGFOTVFpa29fWDJvQ2E2YVFETTZFdw?oc=5"
-    },
-    {
-      "id": 95,
-      "headline": "Banks' Gross NPAs Fall to Multi-Decadal Low of 1.5 Percent",
-      "summary": "Data from the RBI indicates that by September 2026, the gross non-performing asset ratio of commercial banks dropped to a multi-decadal low of 1.5 percent. Supporting this asset quality improvement, capital buffers and profitability both remained strong.",
-      "category": "Banking",
-      "why_it_matters": "Lower gross non-performing assets can strengthen bank balance sheets and reduce provisions, thereby improving overall net interest margins and lending capacity.",
-      "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/news/banks-gross-npas-fall-to-multi-decadal-low-of-1-5-at-end-september-rbi-126122800857_1.html"
-    },
-    {
-      "id": 92,
-      "headline": "RBI AI Tool Deployed in 31 Banks to Detect Mule Accounts",
-      "summary": "The artificial intelligence-based tool MuleHunter.ai developed by the Reserve Bank of India has been deployed in 31 banks. Efforts are currently underway to extend the verification system to urban and rural cooperative banks.",
-      "category": "Banking",
-      "why_it_matters": "Automated detection tools can help banks identify fraudulent mule accounts earlier, reducing compliance risks and mitigating potential losses from financial scams.",
-      "source": "Business Standard Finance",
-      "link": "https://www.business-standard.com/finance/news/rbi-s-ai-tool-to-detect-mule-accounts-deployed-in-31-banks-says-report-126122800932_1.html"
+      "headline": "Govt Clarifies Position on Insurance Policyholder Guarantee Scheme",
+      "summary": "The Minister of State for Finance Pankaj Chaudhary stated in a written reply that the government has no plans for an insurance policyholder guarantee scheme. He noted that existing statutory provisions within the Insurance Act, 1938, already offer safeguards to protect policyholders if an insurer encounters financial distress.",
+      "category": "Regulatory",
+      "why_it_matters": "Clarifications on statutory safeguards can shape how policyholders perceive the security of their long-term savings and maturity benefits during distress.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/87377"
     },
     {
       "id": 26,
-      "headline": "RBI SACHET Portal Receives Thousands of Complaints Against Lending Apps",
-      "summary": "Finance Minister Nirmala Sitharaman told Parliament that the RBI's SACHET portal received 8,936 complaints between April and November 2026 regarding digital lending apps. The central bank also revoked the licences of eight non-banking financial companies over guideline violations and fraud.",
-      "category": "Banking",
-      "why_it_matters": "Heightened regulatory scrutiny on digital lenders can increase compliance costs and prompt non-banking financial companies to tighten credit appraisal procedures.",
+      "headline": "LIC Receives Tax Demand Notice of Rs 505.91 Crore",
+      "summary": "Life Insurance Corporation of India received a demand notice from Maharashtra tax authorities totaling Rs 505.91 crore for the financial year 2024-25. The authorities cited issues involving input tax credit non-reversal under specific rules and cross-charge practices.",
+      "category": "Life",
+      "why_it_matters": "Substantial tax demands can impact an insurer's financial buffers and solvency margins, requiring closer scrutiny of compliance procedures.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbis-sachet-portal-gets-8936-complaints-between-april-nov-against-digital-lending-apps-sitharaman/137125895"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/lic-gets-rs-506-cr-gst-demand-notice/137157722"
+    },
+    {
+      "id": 27,
+      "headline": "Public Sector Banks Face Cyber Insurance Coverage Concerns",
+      "summary": "Senior Insurance Expert Samir Thakker stated that public sector banks relying on L1-based tendering for cyber insurance risk securing inadequate protection. He explained that private lenders maintain greater flexibility to negotiate policy terms and sub-limits compared to state-owned institutions.",
+      "category": "General",
+      "why_it_matters": "Inadequate coverage terms can leave lenders vulnerable to severe financial losses when navigating complex cyber incidents and evolving digital threats.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/psu-banks-l1-bidding-for-cyber-insurance-risks-inadequate-protection-aons-samir-thakker/137156717"
+    },
+    {
+      "id": 86,
+      "headline": "Panel Urges Ease of Ayush Visas and Health Insurance Portability",
+      "summary": "A parliamentary committee tabled a report in the Lok Sabha advising the home ministry to ease Ayush visa rules and promote international health insurance portability. The panel supported the Ministry of Ayush in facilitating medical value travel and tourist visits for foreign nationals.",
+      "category": "Health",
+      "why_it_matters": "Expanded international portability can boost medical tourism inflows, prompting health insurers to adapt their cross-border product offerings.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/87372"
+    },
+    {
+      "id": 14,
+      "headline": "RBI Directs Lenders to Simulate Cyberattacks Amid AI Threats",
+      "summary": "The Reserve Bank of India instructed lenders to conduct cyberattack simulations and fraud scenarios, demanding follow-up reports after testing. The advisory covered banking credentials, one-time passwords, payment systems, and institutional capacity to protect customer funds.",
+      "category": "Banking",
+      "why_it_matters": "Proactive testing requirements could compel banks to upgrade operational resilience, influencing risk management budgets and IT security frameworks.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-report/137161845"
+    },
+    {
+      "id": 12,
+      "headline": "Jio Payments Bank Reports Cyber Incident at Vendor System",
+      "summary": "Jio Financial Services disclosed a cyber incident affecting its wholly owned subsidiary Jio Payments Bank. The company stated that the impacted vendor system was shut down within 32 minutes of identification.",
+      "category": "Fintech",
+      "why_it_matters": "Vendor-related security breaches can trigger immediate regulatory scrutiny, forcing financial institutions to strengthen third-party risk oversight.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/jio-financial-flags-cyber-incident-at-payments-bank-amid-rising-security-concerns-across-lenders/137162519"
+    },
+    {
+      "id": 18,
+      "headline": "PE/VC Investments Rise in November Despite Deal Volume Drop",
+      "summary": "According to an EY-IVCA report, private equity and venture capital investments in India increased 4 per cent year-on-year to USD 5.9 billion in November 2026. The number of transactions declined by 25 per cent over the same period.",
+      "category": "Markets",
+      "why_it_matters": "Concentrated funding rounds can alter capital availability for early-stage firms, shifting valuation benchmarks across the broader investment ecosystem.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/india-pe/vc-investments-rise-4-to-usd-5-9-billion-in-november-despite-25-fall-in-deal-volume-report/137159814"
     }
   ]
 }
