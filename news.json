@@ -1,77 +1,77 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stories": [
     {
-      "id": 29,
-      "headline": "IRDAI Grants Licence to Jio Allianz General Insurance",
-      "summary": "The Insurance Regulatory and Development Authority of India has granted a certificate of registration to Jio Allianz General Insurance Limited. Backed by Jio Financial Services Limited and Allianz Europe B.V., the newly registered entity marks a fresh entry into the non-life insurance market.",
+      "id": 81,
+      "headline": "Indu Bhushan panel may seek more time for insurance distribution reforms",
+      "summary": "The IRDAI expert committee chaired by Indu Bhushan may request an extension to submit its report. The delay stems from extensive discussions and the high volume of public consultation responses regarding the proposed reforms.",
       "category": "Regulatory",
-      "why_it_matters": "When a new insurer enters the market, existing participants may face heightened competition, potentially influencing pricing strategies and distribution models across the sector.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/jio-allianz-general-insurance-gets-irdai-registration/137156626"
+      "why_it_matters": "When a distribution panel delays its recommendations, insurers and intermediaries must wait longer for final regulatory clarity on commission and distribution structures.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/87443"
     },
     {
-      "id": 85,
-      "headline": "Govt Clarifies Position on Insurance Policyholder Guarantee Scheme",
-      "summary": "The Minister of State for Finance Pankaj Chaudhary stated in a written reply that the government has no plans for an insurance policyholder guarantee scheme. He noted that existing statutory provisions within the Insurance Act, 1938, already offer safeguards to protect policyholders if an insurer encounters financial distress.",
-      "category": "Regulatory",
-      "why_it_matters": "Clarifications on statutory safeguards can shape how policyholders perceive the security of their long-term savings and maturity benefits during distress.",
+      "id": 92,
+      "headline": "IRDAI grants registration to Jio Allianz General Insurance",
+      "summary": "The Insurance Regulatory and Development Authority of India has granted an operational licence to Jio Allianz General Insurance. This addition brings the total count of general insurers operating in India to 30.",
+      "category": "General",
+      "why_it_matters": "New entrants entering the general insurance market can increase competition and force existing underwriters to reevaluate pricing strategies and customer acquisition costs.",
+      "source": "Cafemutual",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNFlNSG1DV3p6eW5WbVlSTFRGVnpmeGQzbEVaMHBLcmlQa0xiSHFLVElkaWYtTFdQTVBXYldjREJRVHFZM2NxOWNTZXloQWlaZm9MYkVhT3c4d1JLcE9NM25GbmZZeVlmdmk0ZXJVVUt2YmxpSnQ4VkE0OWozRGhTVEU5a05pVWNGZHVGR2Z5Y01JaEFrZWpiazBEQTAtUS05czlGTw?oc=5"
+    },
+    {
+      "id": 88,
+      "headline": "GIC Re Syndicate 1947 completes first catastrophe bond issuance",
+      "summary": "GIC Re's Syndicate 1947 has successfully launched its debut catastrophe bond, securing $125 million in protection. Hitesh Joshi stated that accessing alternative capital sources serves as a lever for capital optimization alongside existing reinsurance arrangements.",
+      "category": "General",
+      "why_it_matters": "Diversifying into alternative capital markets through catastrophe bonds can help reinsurers manage peak catastrophe risks and stabilize their overall solvency margins.",
       "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87377"
+      "link": "https://asiainsurancepost.com/archives/87410"
     },
     {
       "id": 26,
-      "headline": "LIC Receives Tax Demand Notice of Rs 505.91 Crore",
-      "summary": "Life Insurance Corporation of India received a demand notice from Maharashtra tax authorities totaling Rs 505.91 crore for the financial year 2024-25. The authorities cited issues involving input tax credit non-reversal under specific rules and cross-charge practices.",
-      "category": "Life",
-      "why_it_matters": "Substantial tax demands can impact an insurer's financial buffers and solvency margins, requiring closer scrutiny of compliance procedures.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/lic-gets-rs-506-cr-gst-demand-notice/137157722"
-    },
-    {
-      "id": 27,
-      "headline": "Public Sector Banks Face Cyber Insurance Coverage Concerns",
-      "summary": "Senior Insurance Expert Samir Thakker stated that public sector banks relying on L1-based tendering for cyber insurance risk securing inadequate protection. He explained that private lenders maintain greater flexibility to negotiate policy terms and sub-limits compared to state-owned institutions.",
+      "headline": "Rising cyber claims could make reinsurance costlier for insurers",
+      "summary": "According to senior industry expert Samir Thakker, increasing cyber insurance claims could drive up reinsurance costs at treaty renewals. While global reinsurance capacity remains sufficient, higher payouts may raise premiums for insurers and banks.",
       "category": "General",
-      "why_it_matters": "Inadequate coverage terms can leave lenders vulnerable to severe financial losses when navigating complex cyber incidents and evolving digital threats.",
+      "why_it_matters": "Escalating cyber reinsurance costs can squeeze underwriting margins and compel general insurers to adjust premium rates for corporate policyholders.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/psu-banks-l1-bidding-for-cyber-insurance-risks-inadequate-protection-aons-samir-thakker/137156717"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rising-cyber-claims-could-make-reinsurance-costlier-for-indian-insurers-push-up-banks-premiums-samir-thakker/137186415"
     },
     {
-      "id": 86,
-      "headline": "Panel Urges Ease of Ayush Visas and Health Insurance Portability",
-      "summary": "A parliamentary committee tabled a report in the Lok Sabha advising the home ministry to ease Ayush visa rules and promote international health insurance portability. The panel supported the Ministry of Ayush in facilitating medical value travel and tourist visits for foreign nationals.",
+      "id": 61,
+      "headline": "LIC receives Rs 506 crore GST demand notice from Maharashtra",
+      "summary": "Maharashtra authorities issued a Goods and Services Tax demand notice of Rs 505.91 crore to Life Insurance Corporation of India regarding alleged short payments and input tax credit issues. Contesting the order through an appeal is an option, the insurer stated, adding that it carries no material operational or financial impact.",
+      "category": "Life",
+      "why_it_matters": "Unexpected tax demands can create contingent liabilities for life insurers, influencing their net retention and short-term financial provisioning.",
+      "source": "Mint Companies",
+      "link": "https://www.livemint.com/companies/news/lic-gets-506-crore-gst-demand-notice-what-is-the-tax-dispute-about-11798692802949.html"
+    },
+    {
+      "id": 104,
+      "headline": "ManipalCigna Health Insurance paid claims worth Rs 1,390 crore in FY26",
+      "summary": "ManipalCigna Health Insurance settled claims totaling Rs 1,390 crore during the financial year 2026. The insurer processed an average of over 1,500 claims each day across its portfolio.",
       "category": "Health",
-      "why_it_matters": "Expanded international portability can boost medical tourism inflows, prompting health insurers to adapt their cross-border product offerings.",
-      "source": "Asia Insurance Post",
-      "link": "https://asiainsurancepost.com/archives/87372"
+      "why_it_matters": "Tracking daily claim volumes and payout totals helps health insurers monitor their incurred loss ratio and maintain adequate reserves for medical underwriting.",
+      "source": "The Tribune",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRUNLSFZYY29Kb3NVamZ4SGR1M0lZcFlkQXZlcmhKU0VzV0JCVTdtcjZHUHJMNEo0NHZMdG5tbDN6dy01YXVLOWcyRjJaY2doVXpYR2g4U1I1bHdiX2kyUl82dHRSUVB3RmhnOEwzTVc1T3c1RHNydW0xQ3pUaXFINlljZ0YwSWs2Y204OFp1aUliOTh0V2M4NmEwOHZ5eUs1eUs0QkpVdFFNSHJZLWJnY0c1RTVXWXdqN3RMUGJfNHdLOTFnbmtBWVUtckFSakptWnRHa2thU0lCRVByWXhNWmxqY05EVG9ZSDZTQWtIX2xBOFRKZzRmX2kxeHMzYUXSAf8BQVVfeXFMUEVDS0hWWGNvSm9zVWpmeEhkdTNJWXBZZEF2ZXJoSlNFc1dCQlU3bXI2R1ByTDRKNDR2THRubWwzenctNWF1SzlnMkYyWmNnaFV6WEdoOFNSNWx3Yl9pMlJfNnR0UlFQd0ZoZzhMM01XNU93NURzcnVtMUN6VGlxSDZZY2dGMElrNmNtODhadWlJYjk4dFdjODZhMDh2eXlLNXlLNEJKVXRRTUhyWS1iZ2NHNUU1V1l3ajd0TFBiXzR3SzkxZ25rQVlVLXJBUmpKbVp0R2trYVNJQkVQcll4TVpsamNORFRvWUg2U0FrSF9sQThUSmc0Zl9pMXhzM2FF?oc=5"
+    },
+    {
+      "id": 25,
+      "headline": "RBI asks banks to simulate cyberattack scenarios amid AI threats",
+      "summary": "According to a Reuters report, the Reserve Bank of India has instructed banks to simulate over two dozen cyberattack and fraud scenarios. This directive shifts red-teaming exercises from voluntary tests to mandated stress tests requiring reporting within 10 days.",
+      "category": "Banking",
+      "why_it_matters": "Mandated cyber stress tests require banks to allocate dedicated resources to technology audits, which can temporarily increase operational overheads for compliance departments.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report/137187604"
     },
     {
       "id": 14,
-      "headline": "RBI Directs Lenders to Simulate Cyberattacks Amid AI Threats",
-      "summary": "The Reserve Bank of India instructed lenders to conduct cyberattack simulations and fraud scenarios, demanding follow-up reports after testing. The advisory covered banking credentials, one-time passwords, payment systems, and institutional capacity to protect customer funds.",
-      "category": "Banking",
-      "why_it_matters": "Proactive testing requirements could compel banks to upgrade operational resilience, influencing risk management budgets and IT security frameworks.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-report/137161845"
-    },
-    {
-      "id": 12,
-      "headline": "Jio Payments Bank Reports Cyber Incident at Vendor System",
-      "summary": "Jio Financial Services disclosed a cyber incident affecting its wholly owned subsidiary Jio Payments Bank. The company stated that the impacted vendor system was shut down within 32 minutes of identification.",
-      "category": "Fintech",
-      "why_it_matters": "Vendor-related security breaches can trigger immediate regulatory scrutiny, forcing financial institutions to strengthen third-party risk oversight.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/jio-financial-flags-cyber-incident-at-payments-bank-amid-rising-security-concerns-across-lenders/137162519"
-    },
-    {
-      "id": 18,
-      "headline": "PE/VC Investments Rise in November Despite Deal Volume Drop",
-      "summary": "According to an EY-IVCA report, private equity and venture capital investments in India increased 4 per cent year-on-year to USD 5.9 billion in November 2026. The number of transactions declined by 25 per cent over the same period.",
+      "headline": "Yes Bank shares fall 7 percent after board approves SMBC deal",
+      "summary": "Following board approval for Japan's Sumitomo Mitsui Banking Corporation to invest up to Rs 53,180 crore, shares of Yes Bank dropped nearly 7 percent. Majority control of the private lender would be acquired by the foreign banking major through this transaction.",
       "category": "Markets",
-      "why_it_matters": "Concentrated funding rounds can alter capital availability for early-stage firms, shifting valuation benchmarks across the broader investment ecosystem.",
+      "why_it_matters": "A majority acquisition by an international bank can significantly alter the capital structure, ownership composition, and competitive positioning of a major domestic lender.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/india-pe/vc-investments-rise-4-to-usd-5-9-billion-in-november-despite-25-fall-in-deal-volume-report/137159814"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/yes-bank-shares-fall-7-pc-after-board-approves-smbc-deal/137191257"
     }
   ]
 }
