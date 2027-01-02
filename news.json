@@ -1,77 +1,77 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "stories": [
     {
-      "id": 69,
-      "headline": "IRDAI extends deadline for insurance distribution reforms panel report to January 31",
-      "summary": "January 31, 2027 is now the new target date set by the Insurance Regulatory and Development Authority of India for its insurance distribution reforms panel report. One additional month has been granted to experts to finalize recommendations following significant progress.",
+      "id": 64,
+      "headline": "IRDAI proposes sweeping reforms for insurance products, claims and grievance redressal",
+      "summary": "Issuing a consultation paper and exposure drafts of regulations was approved by the insurance regulator during its meeting on December 29, 2026. Improving rules covering insurance products, sales, claims and grievance redressal measures is the goal of these proposals.",
       "category": "Regulatory",
-      "why_it_matters": "When regulators extend committee deadlines, insurers and distributors must adjust their compliance planning timelines for upcoming distribution reforms and rules.",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0dBSmNvX0xpbUdBNVdIanpGeGRkWjI4cUJxT0hTNEthOEx3c2R2X3lSZkd0Z3lwTFFDU3hYZ0FkMzdrU0FfM01HOVd4bDJDeGxTcHhMYVlxNk1fN21sdGp3YkE5RmtzXzR2alVlNEdaYUFjMzRaVjR2Rm1oajFIc3ZPeEI5UTRPNkQzWE9DaEMtTEVQVlUzVkJpWXFraUlvNElQUkVZVWtUUXVLUWZyZWZRR2poQTJ5c29sdkRvRTRrdmlfbUJvOFlYQUU3UmdxamZDVFp3eGEtXy01UmfSAeMBQVVfeXFMUFB6X01PSUJVdGZtX1BuMFJrVlA4WjJya2d3S3hTaXZSTEFkZno2UWVJa2d6dzhmcTV2eXRlMkFScVhDOHltYzhnanFiUVR0UEU4bUh5Qkh4bFNwdkRrMEhYa1ZRMFNtZUNubVhJQTRNWEdYS05qb0MzZFcyMlF5N1dZWThHalZCanBGWlZRZjNTRGU5dTdLX0hNenVPaUhuNDNVYWNzdWFTODFtYThlVEVkcW1VRFpXZ0JETXZ3a2lCd2hNNkFpUWIwVW10VEhoV0s2eWhOTUJKZVNmc0pMQUVWU3c?oc=5"
+      "why_it_matters": "When a regulator moves from draft to final rules, insurers must change their compliance processes by the effective date, so the difference matters for planning.",
+      "source": "Asia Insurance Post",
+      "link": "https://asiainsurancepost.com/archives/87514"
     },
     {
-      "id": 70,
-      "headline": "IRDAI penalizes Bajaj General with ₹4 crore for governance and accounting lapses",
-      "summary": "The Insurance Regulatory and Development Authority of India has imposed a ₹4 crore penalty on Bajaj General. The penalty is due to various governance and accounting lapses identified by the regulator.",
+      "id": 4,
+      "headline": "Government proposes linking motor insurance premiums to traffic violations starting in April",
+      "summary": "Policies could cost more for motorists with recorded offences, whereas discounts might be given to drivers without recorded offences. A one percent increase in rates would result from up to five violations out of the 13 offences listed in the draft.",
       "category": "General",
-      "why_it_matters": "Such enforcement actions could force non-life insurers to strengthen internal controls, compliance frameworks, and corporate governance standards to avoid penalties.",
-      "source": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVFo3N3NPUW1Ob0I2R29RWHA2TGk3TXprc0tTNzlTWGpTWjc4NmtwTG1LSlZlN0kxS1k2ZVREUkR3LTFTeGVYaXhQc1g1QzVIMG9UQ0E4THl6LTRXeHphZGFrekVVRmpXQ2NiWHhsQ0xJa3otbDQyd2R6UUdFOGg1Ym0wREJLcnR6SkdMTVQyYVJ5LWxLN05ydFV4VEp1YjVpbzNEQWhkUUJ3R3lkaGE1N29aaXFMVXAzU3M2NmI1YXF0UGxfWWhaOHVR0gHPAUFVX3lxTFBEOUtuV2NqaDZPUlp5dU9IdTVEazlXdmg1REdlSUlvODJnTy1yWGtlQ1lGN2lMYWJ6ZWJPcVQweWlhYXFaRGM5UVlLNnAtTE1UbWlSWWJXUHczVXFGenhWNUFja3otZGRsbGo3c1Brc3RTSFk0ajN5cHpNV0JrclJ6eXZJUDV1UU9CU3RpcHZGVi05Zkd6cy0waTFNcERscGw4SElOejlRcTlsSWlWYmY2Y1I3RXRCVlYwTnFGNk1oTmhUZ2lKYTlIakdnb2owYw?oc=5"
-    },
-    {
-      "id": 97,
-      "headline": "ManipalCigna Health Insurance paid claims worth Rs 1,390 crore in FY26",
-      "summary": "ManipalCigna Health Insurance settled claims totaling Rs 1,390 crore during the fiscal year 2026. The insurer averaged a settlement volume of over 1,500 claims per day during this period.",
-      "category": "Health",
-      "why_it_matters": "High daily claims settlement volumes could impact the loss ratio and claims payout management of standalone health insurance firms operating in India.",
-      "source": "The Tribune",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeGM5VDJWTGpqNlBZM1ZGamtNY0lpMlRBOUhHZUNCUFBxeHg2eGppRXFCSHhMRE1zSUd6NmxSdmg0SDdQRDRVZDl4VkJTNmVqSXl1YWRvNzFfWi05TVNRS3JnNy1hbmdxSUw3WTFyMDZIbFZudndTYkdJR25XZW9saU82bC0tVXNLZlhOU0tQNzMzTTZCWk5sV2RmRmVtLXhQdEJ6VVh5WVdrWlloaE0tRGdFR2NCMUJmd0Q5c1UxY0FQVm9hLVdyZ01MU1JPcHYyd2FrcjUyVllLd2tmT1VzZW5TZFDSAegBQVVfeXFMUFc1X1Fwd19xMlpscFdXR2VHSUtoOW1CdkpSczBDQjVpSGJoQkVQUHhmZ1c5Z1k4bTdxX29NbVQ0a2IwQzljSzNRMlpUTU9vU2ptSTMwQUtLNkdvS3VCWVdQUm44YUgtSEppbVlJRDl4NHFnSmJvS1Vsem9zM0NPLU5LNDEwTmtzRkZKQzNqMHFrRTZVVVRLVGxSOWUyNzRjOFdFUDllN0kzTkc2QTREaHU5aE9NREkwUVNaTE1CZGJBd2xlVWdqMk1LMW8ybGxlYXluc3RNaGFuSmFHTGVwN2t4ZVdYYnRmZQ?oc=5"
-    },
-    {
-      "id": 8,
-      "headline": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
-      "summary": "April 5, 2028 is the new one-year extension set by Axis Bank for listing Axis Max Life Insurance. Additional time to finish proposed amalgamation and regulatory filings is thus provided by this extension to Max Financial Services.",
-      "category": "Life",
-      "why_it_matters": "Extended timelines for life insurance amalgamations and public listings can alter capital planning strategies for bancassurance partners and parent financial groups.",
+      "why_it_matters": "Insurers may need to adjust their underwriting systems and pricing models to incorporate traffic violation data into third-party motor insurance premium calculations.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/137214778"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/drive-safe-pay-less-government-links-insurance-premiums-to-traffic-violations/137237839"
+    },
+    {
+      "id": 74,
+      "headline": "IRDAI imposes ₹1 crore penalty on Canara HSBC Life Insurance over outsourcing activities",
+      "summary": "The insurance regulator penalised Canara HSBC Life Insurance with a fine of ₹1 crore. The regulatory action addresses compliance failures related to the company's outsourcing activities.",
+      "category": "Life",
+      "why_it_matters": "Life insurers could face stricter scrutiny of their vendor agreements, increasing compliance costs and forcing tighter oversight of third-party outsourcing operations.",
+      "source": "ETLegalWorld",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRnhCUHhqRWRYWUYzUWNnM2h1MG04TXVrOWxPWnV3SzlWMXh0ZHJIb1U0UF9OR0FPQzhrY2ozcXdkSk1mSlNvQjM2OWROaHZDVzA3dWZfWW9qaWdTenM1ZW1aVU5WX3puOHZFcnpmdE9jUkhmQTZHN1NnNXpnU1BkYWk1N1RzM29WS3lNc1o0NmV5TzZ1Mndmakd5WS1FVU9ZbEU2TDBLNmtxYnRPNlYwYjNBb3UxRGd2TU94Q09IbTRubDRZMHVrQzFUMXA3ZFZuX1BEYlFCYzhjalNsa1NBTkhZU1k0Q3YxejQyd9IB8gFBVV95cUxQaklJdkpzY09WTUdsc3BxLXVSMmFheWNGcXJ6TFlxeGFjcFRlQTI4eWZtaU9uRnJwcGxYVUJJSmJiVjhlcFVieGxCcGRwRExFc2JGaDRrR0ZRTVZYYTYzeXJXTENDVGIzV2ZFQ2lDaXQxOHQ4bTZPSDlNT2Y2V2k0TU9LRkxNR0tpck1mOXI4Si1rRWZRMWtsODF4eWJwaDRaMDNUWklWa0VfZVltUmJQR3NoUi1ReU5GSUZ3X2l2dEN6WFRhSFhLTzQ2akRaS0ZXcjVpdy0zbjQwVXBjc0o4Y0RxODhHWTctQWg3WWRqak4tQQ?oc=5"
+    },
+    {
+      "id": 75,
+      "headline": "Irdai imposes ₹4 crore penalty on Bajaj General Insurance for regulatory violations",
+      "summary": "The insurance regulator issued a ₹4 crore financial penalty against Bajaj General Insurance. The punitive action follows identified breaches of existing insurance rules and regulations.",
+      "category": "General",
+      "why_it_matters": "General insurers may review internal controls and risk management frameworks to avoid severe penalties arising from non-compliance with regulatory standards.",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbEN0TXVRWWhjelktVWFnamZwV2k0NFlqdnlJeWgxVml1aVNwajd2ZUgtb1lTcHcxb1laRGJ6TUl5clM3dU5USFZwQkc2eThpN2p0c3VPdlgybUtjcUVaR1NuTW9RdGZPb2dqcXVCX0JfMVl4VVpDWlhEbGhCNktWZG15bnhrN0ZMMjdTTWEtVWp1QU9CTWxSWlM5ZTE4aDJCRk9keElSaHZFSmxzWWhSLWo0NFY1M0x0Um5HdEppbnE1eThzNmJESVdPWG82Mmd1a0ZyTFBILWQyemxVaF9YU0FZc21GTkZVTjVF0gHwAUFVX3lxTE5WbGdBaHdWWlFJLWJxVDgyU0U4cHB6STJRc1ZsaUZLVTg4czJ5U3lKWW5GQjhuV3RZLW53WU9sMzl1VjF3Tms4X1BNLXpaNWNXNVFWQV8ycFJ5c3hYYjc3MUFSc0pWSm1VSFNWenFOOV9BbTF5czA4Vl9FU1ZZT2F2aU1BN3FXRzdVNkdfdXlxdDd2Yy03V0xNaFVqNzNoQlpSaUZyMGxPbTFCbUo3ZUNwMkEyU3NpSHZnMURvTjBGTGFBcjJOdVJQeldjYWZoRjhDR0lYOTBqMDdPQUpIdjBhM19iT2JTQXdyZmcwUnJvNA?oc=5"
+    },
+    {
+      "id": 84,
+      "headline": "India's PINC Insurance names Kunal Lalvani as chief business officer and head of outward reinsurance",
+      "summary": "PINC Insurance has appointed Kunal Lalvani to serve as its chief business officer. He will also take on the role of head of outward reinsurance for the firm.",
+      "category": "General",
+      "why_it_matters": "Leadership changes in reinsurance management could alter treaty placements, affecting how general insurers handle risk transfer and capital allocation.",
+      "source": "InsuranceAsia News",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1lsZDBEWDBlUVNHUE05M1FNdW9ETW5uUmUyYVFVSGNvQmY1ZUxGUnhGdklJTmM4OGJreHE1WThKN0xPemdBbGJkQ3E0TTFqX0ZWTDJLdWpMSGN6blp1RVRCYXNWV2dJNUNfTVRhSmJoT3YwcnVCaVpVZlR2S3FsRERqYjlINzg4UDJRVnJ3NHpSb0syWC1MVThNNFBpdWxWTDBKcFNZY2hsazBmRXZxTzFXZGU0ek9fSnZIRkpyOFZ1OUVj?oc=5"
     },
     {
       "id": 95,
-      "headline": "UGRO Capital shares rise up to 8% on entering insurance premium financing",
-      "summary": "UGRO Capital stock surged by up to 8 percent following its official entry into insurance premium financing. The non-banking financial company expanded its product suite to offer specialized financing solutions for policy buyers.",
-      "category": "General",
-      "why_it_matters": "New financing options in insurance can influence customer acquisition costs and premium collection dynamics across general and health insurance segments.",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTA3WUNMbG5tdUF5Q3RTMTNJRHpMaFd6djFBSHZXRmpNREtrOFk4Z2I5VUZFZDhsSmI0eHRXQ2NvQkNibFN3c251MkNzNE16Rkptdk9CU2lPc1NkQTg1YWM2RHc4SllCM0pMcTNvSktNWnFWemh2NUFvbHpFaGlVNjkxVVJpTG81OUgzbUtPbFg2R0FqdDR3eHVpREtBMi14d09rdVg5QTZ0cWN4WEUyRVdpSlNtUC1wY3UzZzdqRU40OGxk0gHKAUFVX3lxTE94OXlXN3BoMkdJaGJET1BoeFpJNC0zWVUxWDZWOVJYOUpMQkpycGI5clJMMGUzaHRyMDJNU2ZVZ3hvYmNnSHliWlc5VVdUR2hSSnVCN3Y1MmFhWjBpRllxeWwxbVZNQVQzV1RJckZqYkJLM1BnRElrRFdjMERQdkNfOUphX2VFdHQ2QW5LY1ZEc212cDJveVk0WVlDRm9JSEEyMEQxRV9ZOVYyd1NFVmZRVkJOM2thN2lPbldHa1B4RTdhUDhULW5ORlE?oc=5"
+      "headline": "Himachal launches 10-lakh cashless health insurance scheme for five lakh families",
+      "summary": "The Himachal government has launched a cashless health insurance scheme providing ₹10-lakh cover for five lakh families. Chief Minister Sukhu also announced an expansion to cover additional beneficiaries.",
+      "category": "Health",
+      "why_it_matters": "Health insurers and empaneled hospitals participating in state schemes must manage increased patient claims volumes while ensuring timely settlement processes.",
+      "source": "https://www.indiagazette.com/",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNaVdsWUpsSG9DQzBQZHRIS3lNUjRvbXVieTBYSlB4cW9KazMxaUl6Q09OMnBWb1lNZE5QXzFUZVRfYTVqc0RmMFBFR24xUllPT2Z5aTNwZFE4QU1ZeFBNUHcwSkxTSUNnVG1QS2xjRnI4SXZLeTlfRWFGY3R0MUtUMVVMUVhPQjdZYlNGd3AtWFpzb0JWbDk3UzFrNy00TGdwRGtIYnNTSUZybnk1SkdmZWU2YWZrZTI5aXVvOXRIbDhHbE5jX01fdGJUTmxoNlR5c2RZN2x1RWZYcFR3aUJkTkQ5a3dFTFBTZEtwbDhQS2M2Z0FRQjNNMlBFQzg4UXNkX18ycjFRV1pPY3hVNHF3?oc=5"
     },
     {
-      "id": 88,
-      "headline": "Bima Sugam launches motor insurance renewal facility for existing owners",
-      "summary": "Bima Sugam has rolled out an online motor insurance renewal facility for existing car and two-wheeler owners. The platform now permits policyholders to manage their vehicle insurance renewals digitally.",
-      "category": "General",
-      "why_it_matters": "Digital platforms simplifying renewals can improve distribution efficiency and alter customer engagement metrics for motor insurance providers across the market.",
-      "source": "Asia Insurance Post",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1bmwyblNiTDdLUldXY0cySC01TUtPX0c3Uk1WMndwcm16bzdLZ3UtV2Q4dTNVanFRQ1ZlVGJ3Z0lDUm1zLXVSNW5RMlBaNm5VNkJLWUQxYw?oc=5"
-    },
-    {
-      "id": 3,
-      "headline": "India delays UPI market-share cap by another year, easing path for giants",
-      "summary": "India has delayed the enforcement of a market-share cap for digital payment applications by an additional year. The regulatory delay provides temporary relief to dominant market participants Walmart-backed PhonePe and Alphabet's Google Pay.",
-      "category": "Fintech",
-      "why_it_matters": "Delaying transaction volume caps allows dominant payment apps to maintain their current market share without immediate restructuring or forced distribution curbs.",
-      "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/india-delays-upi-market-share-cap-easing-path-for-phonepe-google-pay/137218252"
-    },
-    {
-      "id": 19,
-      "headline": "DCB Bank detects cyber security incident, confirms no impact on services",
-      "summary": "DCB Bank announced the detection of a cyber security incident and promptly initiated necessary precautionary and remedial actions. The lender stated that customer accounts suffered no financial impact and all digital services remain functional.",
+      "id": 5,
+      "headline": "RBI imposes Rs 66 lakh penalty on The Karnataka Bank for contravention of KYC norms",
+      "summary": "Regulatory non-compliance resulted in Karnataka Bank receiving a Rs 66 lakh penalty from the Reserve Bank. Breaches identified during an inspection as of March 31, 2026, included material risk takers and control staff lacking variable compensation in their compensation structure.",
       "category": "Banking",
-      "why_it_matters": "Recurring cyber security incidents across banks could compel financial institutions to increase spending on operational resilience and IT infrastructure audits.",
+      "why_it_matters": "Banks must strictly align executive compensation structures with regulatory guidelines to prevent supervisory penalties and maintain capital adequacy.",
       "source": "Economic Times BFSI",
-      "link": "https://bfsi.economictimes.indiatimes.com/articles/dcb-bank-detects-cyber-security-incident-says-no-impact-on-customer-accounts-or-banking-services/137204577"
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/rbi-imposes-rs-66-lakh-penalty-on-the-karnataka-bank-for-contravention-of-kyc-norms/137237797"
+    },
+    {
+      "id": 16,
+      "headline": "UPI transactions rise to 25.85 billion in December; daily volumes hit 834 million",
+      "summary": "India’s Unified Payments Interface recorded 25.85 billion transactions in December, representing a 4.6% increase from November and a 20% year-on-year rise. Average daily transactions reached 834 million, with total transaction value climbing to ₹32.37 lakh crore.",
+      "category": "Fintech",
+      "why_it_matters": "Banks and payment service providers must scale digital infrastructure to handle surging transaction volumes without compromising system uptime or security.",
+      "source": "Economic Times BFSI",
+      "link": "https://bfsi.economictimes.indiatimes.com/articles/upi-transactions-rise-to-25-85-billion-in-december-daily-volumes-hit-834-million/137226169"
     }
   ]
 }
